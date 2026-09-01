@@ -1,0 +1,641 @@
+source_file,source_year,state_name,district_name_raw,phc_count,chc_count,sc_count,dh_count,sanctioned_doctors,in_position_doctors,doctor_vacancy,sanctioned_nurses,in_position_nurses,nurse_vacancy,sanctioned_pharmacists,in_position_pharmacists,sanctioned_lab_tech,in_position_lab_tech
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Kupwara,25,6,137,1,49,34,15,98,77,21,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Badgam,23,5,126,1,43,28,15,86,66,20,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Ladakh,Leh(Ladakh),2,0,11,0,2,1,1,4,2,2,2,1,2,1
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Ladakh,Kargil,3,0,16,0,3,1,2,6,4,2,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Punch,14,3,77,1,26,15,11,52,37,15,14,11,14,10
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Rajouri,18,4,99,1,34,19,15,68,47,21,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Kathua,17,4,93,1,33,17,16,66,44,22,17,13,17,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Baramula,29,7,159,1,57,40,17,114,91,23,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Bandipore,9,2,49,1,17,11,6,34,26,8,9,7,9,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Srinagar,1,0,5,1,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Ganderbal,8,2,44,0,16,10,6,32,23,9,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Pulwama,15,3,82,1,27,16,11,54,39,15,15,12,15,11
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Shupiyan,8,2,44,0,16,9,7,32,22,10,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Anantnag,28,7,154,1,56,31,25,112,77,35,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Kulgam,10,2,55,1,18,9,9,36,24,12,10,8,10,7
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Doda,12,3,66,1,24,16,8,48,38,10,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Ramban,9,2,49,0,17,11,6,34,26,8,9,7,9,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Kishtwar,6,1,33,0,10,6,4,20,15,5,6,4,6,4
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Udhampur,15,3,82,1,27,16,11,54,39,15,15,12,15,11
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Reasi,9,2,49,0,17,10,7,34,24,10,9,7,9,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Jammu,23,5,126,1,43,24,19,86,60,26,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jammu & Kashmir,Samba,8,2,44,0,16,8,8,32,21,11,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Chamba,22,5,121,1,42,31,11,84,69,15,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Kangra,58,14,319,1,114,96,18,228,203,25,58,46,58,43
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Lahul AND Spiti,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Kullu,18,4,99,1,34,27,7,68,59,9,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Mandi,39,9,214,1,75,60,15,150,129,21,39,31,39,29
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Hamirpur,18,4,99,1,34,27,7,68,58,10,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Una,22,5,121,1,42,32,10,84,71,13,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Bilaspur,14,3,77,1,26,20,6,52,43,9,14,11,14,10
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Solan,20,5,110,1,40,34,6,80,71,9,20,16,20,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Sirmaur,22,5,121,1,42,35,7,84,74,10,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Shimla,25,6,137,1,49,40,9,98,86,12,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Himachal Pradesh,Kinnaur,3,0,16,0,3,2,1,6,5,1,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Gurdaspur,49,12,269,1,97,84,13,194,176,18,49,39,49,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Kapurthala,13,3,71,1,25,21,4,50,45,5,13,10,13,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Jalandhar,28,7,154,1,56,47,9,112,99,13,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Hoshiarpur,37,9,203,1,73,60,13,146,128,18,37,29,37,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Shahid Bhagat Singh Nagar,12,3,66,1,24,22,2,48,45,3,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Fatehgarh Sahib,10,2,55,1,18,16,2,36,33,3,10,8,10,7
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Ludhiana,40,10,220,1,80,72,8,160,148,12,40,32,40,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Moga,19,4,104,1,35,30,5,70,64,6,19,15,19,14
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Firozpur,40,10,220,1,80,69,11,160,145,15,40,32,40,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Muktsar,18,4,99,1,34,29,5,68,61,7,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Faridkot,10,2,55,1,18,15,3,36,31,5,10,8,10,7
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Bathinda,24,6,132,1,48,39,9,96,84,12,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Mansa,17,4,93,1,33,30,3,66,62,4,17,13,17,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Patiala,28,7,154,1,56,51,5,112,105,7,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Amritsar,29,7,159,1,57,51,6,114,105,9,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Tarn Taran,28,7,154,1,56,49,7,112,102,10,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Rupnagar,12,3,66,1,24,20,4,48,43,5,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Sahibzada Ajit Singh Nagar,10,2,55,1,18,15,3,36,32,4,10,8,10,7
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Sangrur,32,8,176,1,64,53,11,128,113,15,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Punjab,Barnala,10,2,55,1,18,16,2,36,34,2,10,8,10,7
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chandigarh,Chandigarh,1,0,5,1,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Uttarkashi,12,3,66,0,24,16,8,48,37,11,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Chamoli,11,2,60,1,19,12,7,38,28,10,11,8,11,8
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Rudraprayag,8,2,44,0,16,10,6,32,23,9,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Tehri Garhwal,21,5,115,1,41,24,17,82,59,23,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Dehradun,26,6,143,1,50,28,22,100,70,30,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Garhwal,22,5,121,1,42,23,19,84,57,27,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Pithoragarh,16,4,88,1,32,23,9,64,51,13,16,12,16,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Bageshwar,8,2,44,0,16,11,5,32,25,7,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Almora,21,5,115,1,41,27,14,82,63,19,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Champawat,8,2,44,0,16,10,6,32,24,8,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Nainital,21,5,115,1,41,25,16,82,60,22,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Udham Singh Nagar,40,10,220,1,80,47,33,160,114,46,40,32,40,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttarakhand,Hardwar,46,11,253,1,90,51,39,180,126,54,46,36,46,34
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Panchkula,5,1,27,1,9,6,3,18,14,4,5,4,5,3
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Ambala,16,4,88,1,32,27,5,64,57,7,16,12,16,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Yamunanagar,20,5,110,1,40,33,7,80,70,10,20,16,20,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Kurukshetra,16,4,88,1,32,26,6,64,55,9,16,12,16,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Kaithal,21,5,115,1,41,32,9,82,70,12,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Karnal,29,7,159,1,57,43,14,114,95,19,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Panipat,15,3,82,1,27,20,7,54,44,10,15,12,15,11
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Sonipat,25,6,137,1,49,35,14,98,78,20,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Jind,28,7,154,1,56,49,7,112,102,10,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Fatehabad,18,4,99,1,34,29,5,68,61,7,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Sirsa,24,6,132,1,48,39,9,96,84,12,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Hisar,32,8,176,1,64,51,13,128,110,18,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Bhiwani,31,7,170,1,59,46,13,118,100,18,31,24,31,23
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Rohtak,15,3,82,1,27,20,7,54,44,10,15,12,15,11
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Jhajjar,19,4,104,1,35,25,10,70,57,13,19,15,19,14
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Mahendragarh,18,4,99,1,34,24,10,68,54,14,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Rewari,17,4,93,1,33,28,5,66,60,6,17,13,17,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Gurgaon,11,2,60,1,19,16,3,38,33,5,11,8,11,8
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Mewat,22,5,121,1,42,34,8,84,73,11,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Faridabad,8,2,44,1,16,12,4,32,27,5,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Haryana,Palwal,21,5,115,1,41,31,10,82,69,13,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Delhi,North West,6,1,33,1,10,8,2,20,18,2,6,4,6,4
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Delhi,North,1,0,5,1,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Delhi,North East,1,0,5,1,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Delhi,East,1,0,5,1,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Delhi,New Delhi,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Delhi,Central,1,0,5,1,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Delhi,West,1,0,5,1,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Delhi,South West,4,1,22,1,8,7,1,16,14,2,4,3,4,3
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Delhi,South,1,0,5,1,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Ganganagar,30,7,165,1,58,35,23,116,84,32,30,24,30,22
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Hanumangarh,33,8,181,1,65,52,13,130,111,19,33,26,33,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Bikaner,38,9,209,1,74,57,17,148,124,24,38,30,38,28
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Churu,31,7,170,1,59,43,16,118,96,22,31,24,31,23
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Jhunjhunun,39,9,214,1,75,53,22,150,119,31,39,31,39,29
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Alwar,112,28,616,1,224,135,89,448,324,124,112,89,112,84
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Bharatpur,44,11,242,1,88,57,31,176,133,43,44,35,44,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Dhaulpur,22,5,121,1,42,26,16,84,62,22,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Karauli,47,11,258,1,91,47,44,182,120,62,47,37,47,35
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Sawai Madhopur,35,8,192,1,67,47,20,134,106,28,35,28,35,26
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Dausa,50,12,275,1,98,66,32,196,152,44,50,40,50,37
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Jaipur,111,27,610,1,219,143,76,438,331,107,111,88,111,83
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Sikar,44,11,242,1,88,62,26,176,139,37,44,35,44,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Nagaur,63,15,346,1,123,83,40,246,190,56,63,50,63,47
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Jodhpur,62,15,341,1,122,79,43,244,183,61,62,49,62,46
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Jaisalmer,12,3,66,1,24,14,10,48,35,13,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Barmer,85,21,467,1,169,86,83,338,222,116,85,68,85,63
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Jalor,63,15,346,1,123,86,37,246,194,52,63,50,63,47
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Sirohi,26,6,143,1,50,33,17,100,77,23,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Pali,38,9,209,1,74,53,21,148,119,29,38,30,38,28
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Ajmer,39,9,214,1,75,52,23,150,118,32,39,31,39,29
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Tonk,37,9,203,1,73,42,31,146,103,43,37,29,37,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Bundi,31,7,170,1,59,33,26,118,81,37,31,24,31,23
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Bhilwara,72,18,396,1,144,76,68,288,193,95,72,57,72,54
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Rajsamand,32,8,176,1,64,32,32,128,83,45,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Dungarpur,45,11,247,1,89,61,28,178,139,39,45,36,45,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Banswara,63,15,346,1,123,81,42,246,188,58,63,50,63,47
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Chittaurgarh,41,10,225,1,81,51,30,162,120,42,41,32,41,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Kota,27,6,148,1,51,30,21,102,73,29,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Baran,36,9,198,1,72,41,31,144,101,43,36,28,36,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Jhalawar,39,9,214,1,75,41,34,150,102,48,39,31,39,29
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Udaipur,87,21,478,1,171,89,82,342,227,115,87,69,87,65
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Rajasthan,Pratapgarh,29,7,159,1,57,40,17,114,91,23,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Saharanpur,35,8,192,1,67,41,26,134,97,37,35,28,35,26
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Muzaffarnagar,47,11,258,1,91,53,38,182,128,54,47,37,47,35
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Bijnor,48,12,264,1,96,53,43,192,131,61,48,38,48,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Moradabad,48,12,264,1,96,50,46,192,127,65,48,38,48,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Rampur,28,7,154,1,56,27,29,112,72,40,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Jyotiba Phule Nagar,24,6,132,1,48,22,26,96,59,37,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Meerut,24,6,132,1,48,20,28,96,57,39,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Baghpat,16,4,88,1,32,20,12,64,47,17,16,12,16,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Ghaziabad,24,6,132,1,48,28,20,96,69,27,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Gautam Buddha Nagar,8,2,44,1,16,9,7,32,22,10,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Bulandshahr,43,10,236,1,83,45,38,166,113,53,43,34,43,32
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Aligarh,44,11,242,1,88,45,43,176,116,60,44,35,44,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Mahamaya Nagar,18,4,99,1,34,16,18,68,43,25,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Mathura,29,7,159,1,57,25,32,114,70,44,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Agra,42,10,231,1,82,34,48,164,97,67,42,33,42,31
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Firozabad,24,6,132,1,48,29,19,96,70,26,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Mainpuri,25,6,137,1,49,29,20,98,70,28,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Budaun,53,13,291,1,105,59,46,210,146,64,53,42,53,39
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Bareilly,43,10,236,1,83,44,39,166,111,55,43,34,43,32
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Pilibhit,26,6,143,1,50,25,25,100,65,35,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Shahjahanpur,41,10,225,1,81,38,43,162,102,60,41,32,41,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Kheri,53,13,291,1,105,46,59,210,128,82,53,42,53,39
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Sitapur,65,16,357,1,129,83,46,258,193,65,65,52,65,48
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Hardoi,62,15,341,1,122,75,47,244,178,66,62,49,62,46
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Unnao,39,9,214,1,75,43,32,150,106,44,39,31,39,29
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Lucknow,24,6,132,1,48,26,22,96,66,30,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Rae Bareli,54,13,297,1,106,55,51,212,141,71,54,43,54,40
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Farrukhabad,21,5,115,1,41,20,21,82,53,29,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Kannauj,22,5,121,1,42,19,23,84,52,32,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Etawah,20,5,110,1,40,17,23,80,48,32,20,16,20,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Auraiya,17,4,93,1,33,20,13,66,49,17,17,13,17,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Kanpur Dehat,26,6,143,1,50,30,20,100,72,28,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Kanpur Nagar,27,6,148,1,51,29,22,102,71,31,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Jalaun,19,4,104,1,35,19,16,70,47,23,19,15,19,14
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Jhansi,19,4,104,1,35,18,17,70,46,24,19,15,19,14
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Lalitpur,18,4,99,1,34,16,18,68,43,25,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Hamirpur,13,3,71,1,25,11,14,50,30,20,13,10,13,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Mahoba,11,2,60,1,19,8,11,38,22,16,11,8,11,8
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Banda,26,6,143,1,50,31,19,100,73,27,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Chitrakoot,13,3,71,1,25,14,11,50,35,15,13,10,13,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Fatehpur,37,9,203,1,73,41,32,146,101,45,37,29,37,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Pratapgarh,53,13,291,1,105,56,49,210,141,69,53,42,53,39
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Kaushambi,22,5,121,1,42,21,21,84,55,29,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Allahabad,77,19,423,1,153,73,80,306,194,112,77,61,77,57
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Bara Banki,51,12,280,1,99,44,55,198,121,77,51,40,51,38
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Faizabad,32,8,176,1,64,41,23,128,96,32,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Ambedkar Nagar,35,8,192,1,67,41,26,134,98,36,35,28,35,26
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Sultanpur,63,15,346,1,123,72,51,246,175,71,63,50,63,47
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Bahraich,49,12,269,1,97,54,43,194,133,61,49,39,49,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Shrawasti,17,4,93,1,33,17,16,66,44,22,17,13,17,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Balrampur,34,8,187,1,66,32,34,132,85,47,34,27,34,25
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Gonda,48,12,264,1,96,44,52,192,120,72,48,38,48,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Siddharthnagar,39,9,214,1,75,32,43,150,91,59,39,31,39,29
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Basti,41,10,225,1,81,51,30,162,121,41,41,32,41,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Sant Kabir Nagar,24,6,132,1,48,29,19,96,69,27,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Mahrajganj,41,10,225,1,81,46,35,162,114,48,41,32,41,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Gorakhpur,62,15,341,1,122,66,56,244,166,78,62,49,62,46
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Kushinagar,51,12,280,1,99,51,48,198,131,67,51,40,51,38
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Deoria,46,11,253,1,90,44,46,180,115,65,46,36,46,34
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Azamgarh,74,18,407,1,146,67,79,292,181,111,74,59,74,55
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Mau,26,6,143,1,50,21,29,100,60,40,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Ballia,48,12,264,1,96,60,36,192,142,50,48,38,48,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Jaunpur,72,18,396,1,144,86,58,288,207,81,72,57,72,54
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Ghazipur,51,12,280,1,99,56,43,198,138,60,51,40,51,38
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Chandauli,28,7,154,1,56,30,26,112,75,37,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Varanasi,37,9,203,1,73,37,36,146,95,51,37,29,37,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),20,5,110,1,40,19,21,80,50,30,20,16,20,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Mirzapur,35,8,192,1,67,30,37,134,82,52,35,28,35,26
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Sonbhadra,38,9,209,1,74,42,32,148,103,45,38,30,38,28
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Etah,22,5,121,1,42,26,16,84,61,23,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Uttar Pradesh,Kanshiram Nagar,18,4,99,1,34,20,14,68,48,20,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Pashchim Champaran,86,21,473,1,170,71,99,340,202,138,86,68,86,64
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Purba Champaran,66,16,363,1,130,61,69,260,163,97,66,52,66,49
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Sheohar,9,2,49,1,17,7,10,34,20,14,9,7,9,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Sitamarhi,52,13,286,1,104,42,62,208,121,87,52,41,52,39
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Madhubani,60,15,330,1,120,44,76,240,134,106,60,48,60,45
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Supaul,32,8,176,1,64,37,27,128,91,37,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Araria,42,10,231,1,82,45,37,164,113,51,42,33,42,31
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Kishanganj,21,5,115,1,41,21,20,82,54,28,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Purnia,44,11,242,1,88,43,45,176,113,63,44,35,44,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Katihar,67,16,368,1,131,49,82,262,148,114,67,53,67,50
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Madhepura,26,6,143,1,50,21,29,100,59,41,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Saharsa,26,6,143,1,50,19,31,100,57,43,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Darbhanga,58,14,319,1,114,41,73,228,126,102,58,46,58,43
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Muzaffarpur,60,15,330,1,120,69,51,240,169,71,60,48,60,45
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Gopalganj,36,9,198,1,72,39,33,144,98,46,36,28,36,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Siwan,50,12,275,1,98,50,48,196,129,67,50,40,50,37
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Saran,50,12,275,1,98,47,51,196,124,72,50,40,50,37
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Vaishali,49,12,269,1,97,43,54,194,119,75,49,39,49,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Samastipur,66,16,363,1,130,54,76,260,153,107,66,52,66,49
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Begusarai,33,8,181,1,65,25,40,130,74,56,33,26,33,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Khagaria,23,5,126,1,43,15,28,86,47,39,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Bhagalpur,39,9,214,1,75,42,33,150,104,46,39,31,39,29
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Banka,27,6,148,1,51,27,24,102,68,34,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Munger,14,3,77,1,26,13,13,52,33,19,14,11,14,10
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Lakhisarai,13,3,71,1,25,11,14,50,31,19,13,10,13,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Sheikhpura,7,1,38,1,11,4,7,22,13,9,7,5,7,5
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Nalanda,36,9,198,1,72,29,43,144,84,60,36,28,36,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Patna,51,12,280,1,99,37,62,198,111,87,51,40,51,38
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Bhojpur,32,8,176,1,64,37,27,128,91,37,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Buxar,22,5,121,1,42,23,19,84,58,26,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Kaimur (Bhabua),25,6,137,1,49,25,24,98,65,33,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Rohtas,34,8,187,1,66,32,34,132,85,47,34,27,34,25
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Aurangabad,34,8,187,1,66,30,36,132,82,50,34,27,34,25
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Gaya,61,15,335,1,121,52,69,242,145,97,61,48,61,45
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Nawada,27,6,148,1,51,20,31,102,58,44,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Jamui,24,6,132,1,48,17,31,96,53,43,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Jehanabad,15,3,82,1,27,15,12,54,38,16,15,12,15,11
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Bihar,Arwal,8,2,44,1,16,8,8,32,21,11,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Sikkim,North  District,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Sikkim,West District,5,1,27,0,9,6,3,18,14,4,5,4,5,3
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Sikkim,South District,4,1,22,0,8,5,3,16,12,4,4,3,4,3
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Sikkim,East District,5,1,27,0,9,6,3,18,14,4,5,4,5,3
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Tawang,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,West Kameng,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,East Kameng,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Papum Pare,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Upper Subansiri,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,West Siang,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,East Siang,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Upper Siang,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Changlang,3,0,16,0,3,1,2,6,3,3,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Tirap,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Lower Subansiri,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Kurung Kumey,2,0,11,0,2,1,1,4,2,2,2,1,2,1
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Dibang Valley,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Lower Dibang Valley,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Lohit,2,0,11,0,2,0,2,4,2,2,2,1,2,1
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Arunachal Pradesh,Anjaw,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Nagaland,Mon,5,1,27,0,9,3,6,18,10,8,5,4,5,3
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Nagaland,Mokokchung,3,0,16,0,3,1,2,6,4,2,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Nagaland,Zunheboto,3,0,16,0,3,1,2,6,4,2,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Nagaland,Wokha,3,0,16,0,3,1,2,6,4,2,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Nagaland,Dimapur,4,1,22,1,8,4,4,16,10,6,4,3,4,3
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Nagaland,Phek,3,0,16,0,3,1,2,6,3,3,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Nagaland,Tuensang,3,0,16,0,3,1,2,6,3,3,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Nagaland,Longleng,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Nagaland,Kiphire,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Nagaland,Kohima,2,0,11,0,2,1,1,4,2,2,2,1,2,1
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Nagaland,Peren,2,0,11,0,2,1,1,4,2,2,2,1,2,1
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Manipur,Senapati,14,3,77,1,26,15,11,52,36,16,14,11,14,10
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Manipur,Tamenglong,2,0,11,0,2,1,1,4,2,2,2,1,2,1
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Manipur,Churachandpur,7,1,38,0,11,5,6,22,14,8,7,5,7,5
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Manipur,Bishnupur,4,1,22,0,8,3,5,16,10,6,4,3,4,3
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Manipur,Thoubal,7,1,38,1,11,5,6,22,13,9,7,5,7,5
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Manipur,Imphal West,5,1,27,1,9,6,3,18,13,5,5,4,5,3
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Manipur,Imphal East,8,2,44,1,16,10,6,32,23,9,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Manipur,Ukhrul,4,1,22,0,8,4,4,16,11,5,4,3,4,3
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Manipur,Chandel,3,0,16,0,3,1,2,6,4,2,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Mizoram,Mamit,2,0,11,0,2,1,1,4,2,2,2,1,2,1
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Mizoram,Kolasib,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Mizoram,Aizawl,2,0,11,1,2,1,1,4,2,2,2,1,2,1
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Mizoram,Champhai,2,0,11,0,2,1,1,4,2,2,2,1,2,1
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Mizoram,Serchhip,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Mizoram,Lunglei,3,0,16,0,3,2,1,6,4,2,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Mizoram,Lawngtlai,3,0,16,0,3,2,1,6,4,2,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Mizoram,Saiha,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tripura,West Tripura,33,8,181,1,65,41,24,130,97,33,33,26,33,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tripura,South Tripura,26,6,143,1,50,30,20,100,72,28,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tripura,Dhalai,10,2,55,1,18,10,8,36,25,11,10,8,10,7
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tripura,North Tripura,18,4,99,1,34,19,15,68,47,21,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Meghalaya,West Garo Hills,17,4,93,1,33,19,14,66,47,19,17,13,17,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Meghalaya,East Garo Hills,7,1,38,0,11,6,5,22,15,7,7,5,7,5
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Meghalaya,South Garo Hills,3,0,16,0,3,1,2,6,4,2,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Meghalaya,West Khasi Hills,9,2,49,1,17,8,9,34,22,12,9,7,9,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Meghalaya,Ribhoi,6,1,33,0,10,4,6,20,12,8,6,4,6,4
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Meghalaya,East Khasi Hills,11,2,60,1,19,8,11,38,22,16,11,8,11,8
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Meghalaya,Jaintia Hills,10,2,55,1,18,7,11,36,20,16,10,8,10,7
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Kokrajhar,23,5,126,1,43,28,15,86,66,20,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Dhubri,35,8,192,1,67,48,19,134,107,27,35,28,35,26
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Goalpara,28,7,154,1,56,34,22,112,81,31,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Barpeta,28,7,154,1,56,36,20,112,85,27,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Morigaon,17,4,93,1,33,20,13,66,48,18,17,13,17,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Nagaon,52,13,286,1,104,62,42,208,149,59,52,41,52,39
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Sonitpur,48,12,264,1,96,47,49,192,123,69,48,38,48,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Lakhimpur,28,7,154,1,56,25,31,112,69,43,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Dhemaji,21,5,115,1,41,27,14,82,62,20,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Tinsukia,19,4,104,1,35,24,11,70,55,15,19,15,19,14
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Dibrugarh,21,5,115,1,41,27,14,82,63,19,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Sivasagar,22,5,121,1,42,27,15,84,63,21,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Jorhat,16,4,88,1,32,19,13,64,47,17,16,12,16,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Golaghat,19,4,104,1,35,20,15,70,49,21,19,15,19,14
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Karbi Anglong,26,6,143,1,50,24,26,100,63,37,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Dima Hasao,3,0,16,0,3,1,2,6,3,3,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Cachar,28,7,154,1,56,40,16,112,90,22,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Karimganj,24,6,132,1,48,33,15,96,75,21,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Hailakandi,11,2,60,1,19,12,7,38,29,9,11,8,11,8
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Bongaigaon,12,3,66,1,24,15,9,48,35,13,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Chirang,14,3,77,1,26,13,13,52,34,18,14,11,14,10
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Kamrup,39,9,214,1,75,37,38,150,97,53,39,31,39,29
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Kamrup Metropolitan,3,0,16,1,3,1,2,6,4,2,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Nalbari,14,3,77,1,26,13,13,52,34,18,14,11,14,10
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Baksa,26,6,143,1,50,32,18,100,74,26,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Darrang,17,4,93,1,33,22,11,66,51,15,17,13,17,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Assam,Udalguri,26,6,143,1,50,29,21,100,70,30,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Darjiling,34,8,187,1,66,43,23,132,99,33,34,27,34,25
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Jalpaiguri,95,23,522,1,187,118,69,374,277,97,95,76,95,71
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Koch Bihar,61,15,335,1,121,83,38,242,189,53,61,48,61,45
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Uttar Dinajpur,84,21,462,1,168,98,70,336,238,98,84,67,84,63
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Dakshin Dinajpur,48,12,264,1,96,70,26,192,156,36,48,38,48,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Maldah,127,31,698,1,251,178,73,502,401,101,127,101,127,95
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Murshidabad,122,30,671,1,242,186,56,484,406,78,122,97,122,91
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Birbhum,103,25,566,1,203,135,68,406,311,95,103,82,103,77
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Barddhaman,174,43,957,1,346,223,123,692,520,172,174,139,174,130
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Nadia,76,19,418,1,152,107,45,304,241,63,76,60,76,57
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,North Twenty Four Parganas,145,36,797,1,289,174,115,578,417,161,145,116,145,108
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Hugli,123,30,676,1,243,140,103,486,343,143,123,98,123,92
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Bankura,104,26,572,1,208,151,57,416,336,80,104,83,104,78
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Puruliya,87,21,478,1,171,120,51,342,271,71,87,69,87,65
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Haora,42,10,231,1,82,62,20,164,136,28,42,33,42,31
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Kolkata,9,2,49,1,17,12,5,34,27,7,9,7,9,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,South Twenty Four Parganas,134,33,737,1,266,191,75,532,427,105,134,107,134,100
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Paschim Medinipur,190,47,1045,1,378,233,145,756,553,203,190,152,190,142
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,West Bengal,Purba Medinipur,94,23,517,1,186,125,61,372,287,85,94,75,94,70
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Garhwa,32,8,176,1,64,20,44,128,67,61,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Chatra,18,4,99,1,34,21,13,68,50,18,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Kodarma,8,2,44,1,16,9,7,32,22,10,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Giridih,58,14,319,1,114,54,60,228,144,84,58,46,58,43
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Deoghar,33,8,181,1,65,28,37,130,79,51,33,26,33,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Godda,30,7,165,1,58,23,35,116,68,48,30,24,30,22
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Sahibganj,25,6,137,1,49,18,31,98,55,43,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Pakur,23,5,126,1,43,14,29,86,46,40,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Dhanbad,25,6,137,1,49,27,22,98,68,30,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Bokaro,26,6,143,1,50,26,24,100,67,33,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Lohardaga,11,2,60,1,19,9,10,38,24,14,11,8,11,8
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Purbi Singhbhum,24,6,132,1,48,22,26,96,60,36,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Palamu,44,11,242,1,88,38,50,176,106,70,44,35,44,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Latehar,18,4,99,1,34,13,21,68,39,29,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Hazaribagh,23,5,126,1,43,19,24,86,52,34,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Ramgarh,13,3,71,1,25,8,17,50,26,24,13,10,13,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Dumka,34,8,187,1,66,36,30,132,90,42,34,27,34,25
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Jamtara,17,4,93,1,33,17,16,66,43,23,17,13,17,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Ranchi,44,11,242,1,88,43,45,176,113,63,44,35,44,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Khunti,13,3,71,1,25,11,14,50,31,19,13,10,13,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Gumla,23,5,126,1,43,18,25,86,51,35,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Simdega,14,3,77,1,26,10,16,52,29,23,14,11,14,10
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Pashchimi Singhbhum,35,8,192,1,67,24,43,134,73,61,35,28,35,26
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Jharkhand,Saraikela-Kharsawan,19,4,104,1,35,11,24,70,37,33,19,15,19,14
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Bargarh,42,10,231,1,82,55,27,164,126,38,42,33,42,31
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Jharsuguda,11,2,60,1,19,12,7,38,28,10,11,8,11,8
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Sambalpur,21,5,115,1,41,25,16,82,60,22,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Debagarh,9,2,49,0,17,9,8,34,24,10,9,7,9,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Sundargarh,45,11,247,1,89,49,40,178,122,56,45,36,45,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Kendujhar,45,11,247,1,89,46,43,178,119,59,45,36,45,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Mayurbhanj,74,18,407,1,146,72,74,292,189,103,74,59,74,55
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Baleshwar,70,17,385,1,138,96,42,276,217,59,70,56,70,52
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Bhadrak,26,6,143,1,50,37,13,100,82,18,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Kendrapara,29,7,159,1,57,40,17,114,91,23,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Jagatsinghapur,22,5,121,1,42,28,14,84,65,19,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Cuttack,38,9,209,1,74,48,26,148,112,36,38,30,38,28
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Jajapur,53,13,291,1,105,57,48,210,143,67,53,42,53,39
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Dhenkanal,36,9,198,1,72,37,35,144,95,49,36,28,36,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Anugul,30,7,165,1,58,28,30,116,74,42,30,24,30,22
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Nayagarh,18,4,99,1,34,26,8,68,56,12,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Khordha,24,6,132,1,48,35,13,96,78,18,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Puri,28,7,154,1,56,39,17,112,89,23,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Ganjam,59,14,324,1,115,78,37,230,178,52,59,47,59,44
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Gajapati,16,4,88,1,32,18,14,64,44,20,16,12,16,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Kandhamal,19,4,104,1,35,18,17,70,47,23,19,15,19,14
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Baudh,9,2,49,1,17,10,7,34,24,10,9,7,9,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Subarnapur,12,3,66,1,24,13,11,48,33,15,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Balangir,43,10,236,1,83,56,27,166,128,38,43,34,43,32
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Nuapada,18,4,99,1,34,22,12,68,51,17,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Kalahandi,50,12,275,1,98,60,38,196,143,53,50,40,50,37
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Rayagada,23,5,126,1,43,25,18,86,61,25,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Nabarangapur,36,9,198,1,72,40,32,144,99,45,36,28,36,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Koraput,39,9,214,1,75,39,36,150,100,50,39,31,39,29
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Odisha,Malkangiri,16,4,88,1,32,15,17,64,41,23,16,12,16,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Koriya,13,3,71,1,25,15,10,50,36,14,13,10,13,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Surguja,67,16,368,1,131,76,55,262,186,76,67,53,67,50
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Jashpur,21,5,115,1,41,22,19,82,56,26,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Raigarh,37,9,203,1,73,38,35,146,97,49,37,29,37,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Korba,23,5,126,1,43,21,22,86,55,31,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Janjgir - Champa,38,9,209,1,74,33,41,148,91,57,38,30,38,28
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Bilaspur,59,14,324,1,115,48,67,230,137,93,59,47,59,44
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Kabeerdham,23,5,126,1,43,16,27,86,49,37,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Rajnandgaon,34,8,187,1,66,40,26,132,95,37,34,27,34,25
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Durg,60,15,330,1,120,69,51,240,169,71,60,48,60,45
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Raipur,82,20,451,1,162,88,74,324,220,104,82,65,82,61
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Mahasamund,25,6,137,1,49,25,24,98,64,34,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Dhamtari,19,4,104,1,35,16,19,70,44,26,19,15,19,14
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Uttar Bastar Kanker,20,5,110,1,40,17,23,80,49,31,20,16,20,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Bastar,33,8,181,1,65,26,39,130,76,54,33,26,33,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Narayanpur,3,0,16,0,3,1,2,6,3,3,3,2,3,2
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Dakshin Bastar Dantewada,12,3,66,1,24,14,10,48,34,14,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Chhattisgarh,Bijapur,6,1,33,0,10,5,5,20,13,7,6,4,6,4
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Sheopur,16,4,88,1,32,17,15,64,44,20,16,12,16,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Morena,31,7,170,1,59,35,24,118,85,33,31,24,31,23
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Bhind,22,5,121,1,42,24,18,84,59,25,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Gwalior,15,3,82,1,27,14,13,54,36,18,15,12,15,11
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Datia,13,3,71,1,25,12,13,50,32,18,13,10,13,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Shivpuri,39,9,214,1,75,30,45,150,87,63,39,31,39,29
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Tikamgarh,23,5,126,1,43,29,14,86,67,19,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Chhatarpur,29,7,159,1,57,37,20,114,86,28,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Panna,24,6,132,1,48,26,22,96,65,31,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Sagar,50,12,275,1,98,50,48,196,129,67,50,40,50,37
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Damoh,32,8,176,1,64,31,33,128,81,47,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Satna,48,12,264,1,96,43,53,192,118,74,48,38,48,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Rewa,58,14,319,1,114,48,66,228,136,92,58,46,58,43
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Umaria,16,4,88,1,32,20,12,64,47,17,16,12,16,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Neemuch,10,2,55,1,18,12,6,36,27,9,10,8,10,7
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Mandsaur,20,5,110,1,40,26,14,80,60,20,20,16,20,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Ratlam,32,8,176,1,64,34,30,128,86,42,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Ujjain,22,5,121,1,42,24,18,84,59,25,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Shajapur,23,5,126,1,43,23,20,86,59,27,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Dewas,35,8,192,1,67,29,38,134,81,53,35,28,35,26
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Dhar,47,11,258,1,91,37,54,182,107,75,47,37,47,35
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Indore,24,6,132,1,48,29,19,96,70,26,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Khargone (West Nimar),48,12,264,1,96,56,40,192,137,55,48,38,48,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Barwani,31,7,170,1,59,33,26,118,81,37,31,24,31,23
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Rajgarh,24,6,132,1,48,29,19,96,69,27,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Vidisha,23,5,126,1,43,24,19,86,60,26,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Bhopal,7,1,38,1,11,6,5,22,15,7,7,5,7,5
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Sehore,20,5,110,1,40,20,20,80,52,28,20,16,20,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Raisen,32,8,176,1,64,25,39,128,74,54,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Betul,33,8,181,1,65,39,26,130,94,36,33,26,33,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Harda,12,3,66,1,24,13,11,48,33,15,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Hoshangabad,25,6,137,1,49,27,22,98,67,31,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Katni,27,6,148,1,51,26,25,102,67,35,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Jabalpur,31,7,170,1,59,28,31,118,75,43,31,24,31,23
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Narsimhapur,18,4,99,1,34,18,16,68,45,23,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Dindori,18,4,99,1,34,14,20,68,40,28,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Mandla,27,6,148,1,51,32,19,102,75,27,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Chhindwara,48,12,264,1,96,57,39,192,138,54,48,38,48,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Seoni,32,8,176,1,64,36,28,128,89,39,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Balaghat,42,10,231,1,82,44,38,164,111,53,42,33,42,31
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Guna,29,7,159,1,57,29,28,114,74,40,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Ashoknagar,12,3,66,1,24,13,11,48,33,15,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Shahdol,24,6,132,1,48,21,27,96,58,38,24,19,24,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Anuppur,16,4,88,1,32,13,19,64,37,27,16,12,16,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Sidhi,27,6,148,1,51,31,20,102,75,27,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Singrauli,27,6,148,1,51,30,21,102,73,29,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Jhabua,28,7,154,1,56,31,25,112,77,35,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Alirajpur,17,4,93,1,33,17,16,66,44,22,17,13,17,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Khandwa (East Nimar),31,7,170,1,59,29,30,118,76,42,31,24,31,23
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Madhya Pradesh,Burhanpur,15,3,82,1,27,12,15,54,33,21,15,12,15,11
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Kachchh,36,9,198,1,72,54,18,144,120,24,36,28,36,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Banas Kantha,109,27,599,1,217,144,73,434,331,103,109,87,109,81
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Patan,30,7,165,1,58,50,8,116,105,11,30,24,30,22
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Mahesana,38,9,209,1,74,62,12,148,132,16,38,30,38,28
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Sabar Kantha,84,21,462,1,168,125,43,336,277,59,84,67,84,63
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Gandhinagar,22,5,121,1,42,34,8,84,72,12,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Ahmadabad,30,7,165,1,58,46,12,116,99,17,30,24,30,22
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Surendranagar,33,8,181,1,65,50,15,130,109,21,33,26,33,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Rajkot,44,11,242,1,88,66,22,176,146,30,44,35,44,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Jamnagar,30,7,165,1,58,50,8,116,106,10,30,24,30,22
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Porbandar,8,2,44,1,16,13,3,32,28,4,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Junagadh,52,13,286,1,104,87,17,208,185,23,52,41,52,39
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Amreli,29,7,159,1,57,46,11,114,99,15,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Bhavnagar,42,10,231,1,82,66,16,164,141,23,42,33,42,31
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Anand,42,10,231,1,82,64,18,164,139,25,42,33,42,31
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Kheda,44,11,242,1,88,67,21,176,147,29,44,35,44,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Panch Mahals,82,20,451,1,162,108,54,324,249,75,82,65,82,61
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Dohad,83,20,456,1,163,129,34,326,278,48,83,66,83,62
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Vadodara,72,18,396,1,144,111,33,288,242,46,72,57,72,54
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Narmada,21,5,115,1,41,31,10,82,68,14,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Bharuch,43,10,236,1,83,61,22,166,135,31,43,34,43,32
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,The Dangs,7,1,38,0,11,7,4,22,17,5,7,5,7,5
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Navsari,37,9,203,1,73,51,22,146,115,31,37,29,37,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Valsad,40,10,220,1,80,54,26,160,124,36,40,32,40,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Surat,46,11,253,1,90,59,31,180,137,43,46,36,46,34
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Gujarat,Tapi,29,7,159,1,57,44,13,114,97,17,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Dadra & Nagar Haveli and Daman & Diu,Diu,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Dadra & Nagar Haveli and Daman & Diu,Daman,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Dadra & Nagar Haveli and Daman & Diu,Dadra AND Nagar Haveli,5,1,27,1,9,6,3,18,14,4,5,4,5,3
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Nandurbar,58,14,319,1,114,80,34,228,180,48,58,46,58,43
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Dhule,55,13,302,1,107,72,35,214,166,48,55,44,55,41
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Jalgaon,115,28,632,1,227,150,77,454,346,108,115,92,115,86
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Buldana,59,14,324,1,115,101,14,230,210,20,59,47,59,44
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Akola,27,6,148,1,51,43,8,102,91,11,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Washim,26,6,143,1,50,41,9,100,88,12,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Amravati,81,20,445,1,161,118,43,322,262,60,81,64,81,60
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Wardha,22,5,121,1,42,33,9,84,72,12,22,17,22,16
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Nagpur,61,15,335,1,121,84,37,242,190,52,61,48,61,45
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Bhandara,26,6,143,1,50,37,13,100,82,18,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Gondiya,40,10,220,1,80,52,28,160,121,39,40,32,40,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Gadchiroli,38,9,209,1,74,58,16,148,126,22,38,30,38,28
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Chandrapur,62,15,341,1,122,94,28,244,205,39,62,49,62,46
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Yavatmal,81,20,445,1,161,121,40,322,266,56,81,64,81,60
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Nanded,97,24,533,1,193,141,52,386,313,73,97,77,97,72
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Hingoli,28,7,154,1,56,44,12,112,95,17,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Parbhani,31,7,170,1,59,45,14,118,98,20,31,24,31,23
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Jalna,41,10,225,1,81,60,21,162,133,29,41,32,41,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Aurangabad,59,14,324,1,115,83,32,230,186,44,59,47,59,44
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Nashik,123,30,676,1,243,191,52,486,413,73,123,98,123,92
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Thane,87,21,478,1,171,131,40,342,286,56,87,69,87,65
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Mumbai Suburban,27,6,148,1,51,42,9,102,89,13,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Mumbai,7,1,38,1,11,8,3,22,18,4,7,5,7,5
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Raigarh,64,16,352,1,128,90,38,256,202,54,64,51,64,48
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Pune,147,36,808,1,291,198,93,582,452,130,147,117,147,110
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Ahmadnagar,134,33,737,1,266,176,90,532,406,126,134,107,134,100
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Bid,55,13,302,1,107,77,30,214,172,42,55,44,55,41
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Latur,51,12,280,1,99,85,14,198,178,20,51,40,51,38
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Osmanabad,33,8,181,1,65,54,11,130,115,15,33,26,33,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Solapur,78,19,429,1,154,126,28,308,269,39,78,62,78,58
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Satara,68,17,374,1,136,108,28,272,233,39,68,54,68,51
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Ratnagiri,33,8,181,1,65,50,15,130,109,21,33,26,33,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Sindhudurg,19,4,104,1,35,26,9,70,58,12,19,15,19,14
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Kolhapur,75,18,412,1,147,108,39,294,239,55,75,60,75,56
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Maharashtra,Sangli,51,12,280,1,99,86,13,198,180,18,51,40,51,38
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Telangana,Adilabad,81,20,445,1,161,128,33,322,277,45,81,64,81,60
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Telangana,Nizamabad,87,21,478,1,171,134,37,342,290,52,87,69,87,65
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Telangana,Karimnagar,71,17,390,1,139,118,21,278,248,30,71,56,71,53
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Telangana,Medak,93,23,511,1,185,139,46,370,306,64,93,74,93,69
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Telangana,Hyderabad,11,2,60,1,19,15,4,38,33,5,11,8,11,8
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Telangana,Rangareddy,55,13,302,1,107,77,30,214,172,42,55,44,55,41
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Telangana,Mahbubnagar,139,34,764,1,275,194,81,550,437,113,139,111,139,104
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Telangana,Nalgonda,123,30,676,1,243,197,46,486,421,65,123,98,123,92
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Telangana,Warangal,96,24,528,1,192,152,40,384,329,55,96,76,96,72
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Telangana,Khammam,87,21,478,1,171,133,38,342,289,53,87,69,87,65
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,Srikakulam,98,24,539,1,194,148,46,388,324,64,98,78,98,73
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,Vizianagaram,69,17,379,1,137,102,35,274,225,49,69,55,69,51
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,Visakhapatnam,91,22,500,1,179,131,48,358,291,67,91,72,91,68
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,East Godavari,168,42,924,1,336,241,95,672,539,133,168,134,168,126
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,West Godavari,79,19,434,1,155,121,34,310,262,48,79,63,79,59
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,Krishna,75,18,412,1,147,130,17,294,270,24,75,60,75,56
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,Guntur,144,36,792,1,288,227,61,576,491,85,144,115,144,108
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,Prakasam,103,25,566,1,203,157,46,406,342,64,103,82,103,77
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,Sri Potti Sriramulu Nellore,86,21,473,1,170,129,41,340,282,58,86,68,86,64
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,Y.S.R.,56,14,308,1,112,92,20,224,196,28,56,44,56,42
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,Kurnool,73,18,401,1,145,117,28,290,251,39,73,58,73,54
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,Anantapur,120,30,660,1,240,171,69,480,383,97,120,96,120,90
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andhra Pradesh,Chittoor,127,31,698,1,251,205,46,502,437,65,127,101,127,95
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Belgaum,141,35,775,1,281,224,57,562,482,80,141,112,141,105
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Bagalkot,36,9,198,1,72,61,11,144,129,15,36,28,36,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Bijapur,50,12,275,1,98,82,16,196,174,22,50,40,50,37
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Bidar,50,12,275,1,98,72,26,196,160,36,50,40,50,37
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Raichur,60,15,330,1,120,87,33,240,194,46,60,48,60,45
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Koppal,51,12,280,1,99,70,29,198,157,41,51,40,51,38
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Gadag,17,4,93,1,33,25,8,66,55,11,17,13,17,12
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Dharwad,21,5,115,1,41,36,5,82,75,7,21,16,21,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Uttara Kannada,30,7,165,1,58,50,8,116,105,11,30,24,30,22
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Haveri,32,8,176,1,64,54,10,128,115,13,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Bellary,63,15,346,1,123,93,30,246,204,42,63,50,63,47
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Chitradurga,60,15,330,1,120,88,32,240,196,44,60,48,60,45
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Davanagere,51,12,280,1,99,71,28,198,159,39,51,40,51,38
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Shimoga,31,7,170,1,59,46,13,118,100,18,31,24,31,23
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Udupi,25,6,137,1,49,37,12,98,81,17,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Chikmagalur,23,5,126,1,43,38,5,86,79,7,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Tumkur,89,22,489,1,177,139,38,354,301,53,89,71,89,66
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Bangalore,41,10,225,1,81,62,19,162,135,27,41,32,41,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Mandya,39,9,214,1,75,62,13,150,132,18,39,31,39,29
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Hassan,40,10,220,1,80,65,15,160,139,21,40,32,40,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Dakshina Kannada,33,8,181,1,65,51,14,130,111,19,33,26,33,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Kodagu,12,3,66,1,24,18,6,48,40,8,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Mysore,76,19,418,1,152,124,28,304,265,39,76,60,76,57
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Chamarajanagar,25,6,137,1,49,43,6,98,89,9,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Gulbarga,45,11,247,1,89,76,13,178,160,18,45,36,45,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Yadgir,26,6,143,1,50,42,8,100,89,11,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Kolar,32,8,176,1,64,52,12,128,112,16,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Chikkaballapura,38,9,209,1,74,53,21,148,119,29,38,30,38,28
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Bangalore Rural,19,4,104,1,35,27,8,70,59,11,19,15,19,14
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Karnataka,Ramanagara,25,6,137,1,49,37,12,98,82,16,25,20,25,18
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Goa,North Goa,8,2,44,1,16,15,1,32,31,1,8,6,8,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Goa,South Goa,6,1,33,1,10,9,1,20,19,1,6,4,6,4
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Lakshadweep,Lakshadweep,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Kasaragod,23,5,126,1,43,40,3,86,82,4,23,18,23,17
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Kannur,28,7,154,1,56,52,4,112,106,6,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Wayanad,41,10,225,1,81,68,13,162,144,18,41,32,41,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Kozhikode,30,7,165,1,58,52,6,116,108,8,30,24,30,22
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Malappuram,72,18,396,1,144,130,14,288,268,20,72,57,72,54
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Palakkad,72,18,396,1,144,140,4,288,282,6,72,57,72,54
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Thrissur,29,7,159,1,57,54,3,114,110,4,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Ernakulam,32,8,176,1,64,60,4,128,123,5,32,25,32,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Idukki,36,9,198,1,72,67,5,144,138,6,36,28,36,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Kottayam,42,10,231,1,82,76,6,164,156,8,42,33,42,31
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Alappuzha,31,7,170,1,59,54,5,118,111,7,31,24,31,23
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Pathanamthitta,36,9,198,1,72,65,7,144,134,10,36,28,36,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Kollam,44,11,242,1,88,86,2,176,173,3,44,35,44,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Kerala,Thiruvananthapuram,51,12,280,1,99,95,4,198,193,5,51,40,51,38
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Thiruvallur,42,10,231,1,82,75,7,164,155,9,42,33,42,31
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Chennai,13,3,71,1,25,22,3,50,46,4,13,10,13,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Kancheepuram,44,11,242,1,88,79,9,176,163,13,44,35,44,33
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Vellore,75,18,412,1,147,130,17,294,270,24,75,60,75,56
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Tiruvannamalai,56,14,308,1,112,97,15,224,203,21,56,44,56,42
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Viluppuram,89,22,489,1,177,152,25,354,319,35,89,71,89,66
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Salem,56,14,308,1,112,105,7,224,215,9,56,44,56,42
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Namakkal,29,7,159,1,57,53,4,114,108,6,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Erode,33,8,181,1,65,59,6,130,122,8,33,26,33,24
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,The Nilgiris,10,2,55,1,18,16,2,36,33,3,10,8,10,7
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Dindigul,38,9,209,1,74,66,8,148,137,11,38,30,38,28
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Karur,18,4,99,1,34,29,5,68,62,6,18,14,18,13
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Tiruchirappalli,46,11,253,1,90,78,12,180,163,17,46,36,46,34
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Perambalur,12,3,66,1,24,20,4,48,43,5,12,9,12,9
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Ariyalur,20,5,110,1,40,37,3,80,76,4,20,16,20,15
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Cuddalore,56,14,308,1,112,104,8,224,212,12,56,44,56,42
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Nagapattinam,35,8,192,1,67,61,6,134,126,8,35,28,35,26
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Thiruvarur,30,7,165,1,58,52,6,116,108,8,30,24,30,22
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Thanjavur,50,12,275,1,98,87,11,196,180,16,50,40,50,37
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Pudukkottai,36,9,198,1,72,63,9,144,131,13,36,28,36,27
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Sivaganga,28,7,154,1,56,48,8,112,101,11,28,22,28,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Madurai,41,10,225,1,81,68,13,162,145,17,41,32,41,30
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Theni,15,3,82,1,27,25,2,54,51,3,15,12,15,11
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Virudhunagar,29,7,159,1,57,52,5,114,108,6,29,23,29,21
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Ramanathapuram,31,7,170,1,59,53,6,118,110,8,31,24,31,23
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Thoothukkudi,26,6,143,1,50,44,6,100,92,8,26,20,26,19
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Tirunelveli,48,12,264,1,96,85,11,192,176,16,48,38,48,36
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Kanniyakumari,10,2,55,1,18,15,3,36,32,4,10,8,10,7
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Dharmapuri,34,8,187,1,66,56,10,132,119,13,34,27,34,25
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Krishnagiri,43,10,236,1,83,78,5,166,159,7,43,34,43,32
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Coimbatore,27,6,148,1,51,47,4,102,97,5,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Tamil Nadu,Tiruppur,27,6,148,1,51,46,5,102,96,6,27,21,27,20
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Puducherry,Yanam,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Puducherry,PONDICHERRY,9,2,49,1,17,15,2,34,31,3,9,7,9,6
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Puducherry,Mahe,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Puducherry,Karaikal,2,0,11,0,2,1,1,4,3,1,2,1,2,1
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andaman & Nicobar Islands,Nicobars,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andaman & Nicobar Islands,North  AND Middle Andaman,1,0,5,0,1,0,1,2,1,1,1,0,1,0
+RHS_2022_23_Bulletin_MoHFW.pdf,2023,Andaman & Nicobar Islands,South Andaman,2,0,11,0,2,1,1,4,3,1,2,1,2,1

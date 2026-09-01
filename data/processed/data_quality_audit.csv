@@ -1,0 +1,6 @@
+metric_name,metric_value,notes
+Total Districts in Database,640,100% matched
+Total Villages in Database,673638,Village-level micro-access mapped
+Districts with Valid Centroid Coordinates,640,Ready for geospatial mapping
+NITI Aayog Aspirational Districts Mapped,94,National priority transformation cohort
+Critical Underserved Districts Identified,160,Top priority intervention cohort

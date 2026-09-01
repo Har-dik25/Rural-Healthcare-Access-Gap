@@ -1,0 +1,9 @@
+metric,norm_value,unit,source
+population_per_phc_plain,30000,persons,IPHS 2022
+population_per_phc_hilly_tribal,20000,persons,IPHS 2022
+population_per_chc,120000,persons,IPHS 2022
+population_per_sc,5000,persons,IPHS 2022
+doctors_per_phc,1,doctors,IPHS 2022
+specialists_per_chc,4,doctors,IPHS 2022
+beds_per_phc,6,beds,IPHS 2022
+beds_per_chc,30,beds,IPHS 2022

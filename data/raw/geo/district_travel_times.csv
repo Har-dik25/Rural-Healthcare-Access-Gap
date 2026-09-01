@@ -1,0 +1,641 @@
+district_code,state_name,district_name,centroid_lat,centroid_lon,road_distance_km,travel_time_minutes,nearest_phc_name,used_fallback
+01001,Jammu & Kashmir,Kupwara,33.93,77.21,21.6,56.8,PHC Kupwara HQ,0
+01002,Jammu & Kashmir,Badgam,32.89,76.65,20.9,55.1,PHC Badgam HQ,0
+37003,Ladakh,Leh(Ladakh),34.63,77.09,29.9,78.7,PHC Leh(Ladakh) HQ,0
+37004,Ladakh,Kargil,33.59,76.53,25.1,66.0,PHC Kargil HQ,0
+01005,Jammu & Kashmir,Punch,34.57,77.37,21.4,56.2,PHC Punch HQ,0
+01006,Jammu & Kashmir,Rajouri,33.53,76.81,21.9,57.6,PHC Rajouri HQ,0
+01007,Jammu & Kashmir,Kathua,34.89,76.25,22.0,58.0,PHC Kathua HQ,0
+01008,Jammu & Kashmir,Baramula,33.85,75.69,21.6,56.8,PHC Baramula HQ,0
+01009,Jammu & Kashmir,Bandipore,32.81,77.53,24.2,63.6,PHC Bandipore HQ,0
+01010,Jammu & Kashmir,Srinagar,34.17,76.97,128.7,120.0,PHC Srinagar HQ,0
+01011,Jammu & Kashmir,Ganderbal,33.13,76.41,22.3,58.7,PHC Ganderbal HQ,0
+01012,Jammu & Kashmir,Pulwama,34.49,75.85,22.4,58.9,PHC Pulwama HQ,0
+01013,Jammu & Kashmir,Shupiyan,33.45,77.69,21.1,55.6,PHC Shupiyan HQ,0
+01014,Jammu & Kashmir,Anantnag,34.81,77.13,22.7,59.8,PHC Anantnag HQ,0
+01015,Jammu & Kashmir,Kulgam,33.77,76.57,23.8,62.8,PHC Kulgam HQ,0
+01016,Jammu & Kashmir,Doda,32.73,76.01,21.4,56.3,PHC Doda HQ,0
+01017,Jammu & Kashmir,Ramban,34.09,75.45,20.5,54.1,PHC Ramban HQ,0
+01018,Jammu & Kashmir,Kishtwar,33.05,77.29,22.7,59.7,PHC Kishtwar HQ,0
+01019,Jammu & Kashmir,Udhampur,34.41,76.73,22.3,58.6,PHC Udhampur HQ,0
+01020,Jammu & Kashmir,Reasi,33.37,76.17,21.6,57.0,PHC Reasi HQ,0
+01021,Jammu & Kashmir,Jammu,34.73,75.61,29.8,78.6,PHC Jammu HQ,0
+01022,Jammu & Kashmir,Samba,33.69,77.45,23.1,60.8,PHC Samba HQ,0
+02023,Himachal Pradesh,Chamba,29.98,77.49,17.8,46.8,PHC Chamba HQ,0
+02024,Himachal Pradesh,Kangra,31.34,76.93,18.7,49.2,PHC Kangra HQ,0
+02025,Himachal Pradesh,Lahul AND Spiti,30.3,76.37,20.6,54.1,PHC Lahul AND Spiti HQ,0
+02026,Himachal Pradesh,Kullu,31.66,78.21,18.0,47.5,PHC Kullu HQ,0
+02027,Himachal Pradesh,Mandi,30.62,77.65,18.5,48.8,PHC Mandi HQ,0
+02028,Himachal Pradesh,Hamirpur,31.98,77.09,18.4,48.4,PHC Hamirpur HQ,0
+02029,Himachal Pradesh,Una,30.94,76.53,17.8,46.9,PHC Una HQ,0
+02030,Himachal Pradesh,Bilaspur,29.9,75.97,19.1,50.3,PHC Bilaspur HQ,0
+02031,Himachal Pradesh,Solan,31.26,77.81,19.7,51.9,PHC Solan HQ,0
+02032,Himachal Pradesh,Sirmaur,30.22,77.25,18.0,47.3,PHC Sirmaur HQ,0
+02033,Himachal Pradesh,Shimla,31.58,76.69,20.9,55.0,PHC Shimla HQ,0
+02034,Himachal Pradesh,Kinnaur,30.54,76.13,19.4,51.0,PHC Kinnaur HQ,0
+03035,Punjab,Gurdaspur,31.94,76.14,8.4,11.5,PHC Gurdaspur HQ,0
+03036,Punjab,Kapurthala,30.9,75.58,9.7,13.3,PHC Kapurthala HQ,0
+03037,Punjab,Jalandhar,32.26,75.02,10.8,14.9,PHC Jalandhar HQ,0
+03038,Punjab,Hoshiarpur,31.22,74.46,8.0,11.0,PHC Hoshiarpur HQ,0
+03039,Punjab,Shahid Bhagat Singh Nagar,30.18,76.3,8.7,12.0,PHC Shahid Bhagat Singh Nagar HQ,0
+03040,Punjab,Fatehgarh Sahib,31.54,75.74,9.4,13.0,PHC Fatehgarh Sahib HQ,0
+03041,Punjab,Ludhiana,30.5,75.18,11.4,15.7,PHC Ludhiana HQ,0
+03042,Punjab,Moga,31.86,74.62,8.8,12.2,PHC Moga HQ,0
+03043,Punjab,Firozpur,30.82,76.46,8.7,12.0,PHC Firozpur HQ,0
+03044,Punjab,Muktsar,32.18,75.9,8.6,11.9,PHC Muktsar HQ,0
+03045,Punjab,Faridkot,31.14,75.34,9.6,13.2,PHC Faridkot HQ,0
+03046,Punjab,Bathinda,30.1,74.78,9.3,12.8,PHC Bathinda HQ,0
+03047,Punjab,Mansa,31.46,74.22,8.2,11.3,PHC Mansa HQ,0
+03048,Punjab,Patiala,30.42,76.06,10.0,13.8,PHC Patiala HQ,0
+03049,Punjab,Amritsar,31.78,75.5,11.3,15.6,PHC Amritsar HQ,0
+03050,Punjab,Tarn Taran,30.74,74.94,7.7,10.6,PHC Tarn Taran HQ,0
+03051,Punjab,Rupnagar,32.1,74.38,9.2,12.7,PHC Rupnagar HQ,0
+03052,Punjab,Sahibzada Ajit Singh Nagar,31.06,76.22,12.2,16.8,PHC Sahibzada Ajit Singh Nagar HQ,0
+03053,Punjab,Sangrur,30.02,75.66,8.8,12.1,PHC Sangrur HQ,0
+03054,Punjab,Barnala,31.38,75.1,9.4,13.0,PHC Barnala HQ,0
+04055,Chandigarh,Chandigarh,29.93,75.97,39.6,54.6,PHC Chandigarh HQ,0
+05056,Uttarakhand,Uttarkashi,30.62,80.05,19.2,50.5,PHC Uttarkashi HQ,0
+05057,Uttarakhand,Chamoli,29.58,79.49,21.8,57.5,PHC Chamoli HQ,0
+05058,Uttarakhand,Rudraprayag,30.94,78.93,20.1,53.0,PHC Rudraprayag HQ,0
+05059,Uttarakhand,Tehri Garhwal,29.9,78.37,19.9,52.3,PHC Tehri Garhwal HQ,0
+05060,Uttarakhand,Dehradun,28.86,77.81,29.6,77.8,PHC Dehradun HQ,0
+05061,Uttarakhand,Garhwal,30.22,79.65,20.4,53.8,PHC Garhwal HQ,0
+05062,Uttarakhand,Pithoragarh,29.18,79.09,20.1,53.0,PHC Pithoragarh HQ,0
+05063,Uttarakhand,Bageshwar,30.54,78.53,20.9,54.9,PHC Bageshwar HQ,0
+05064,Uttarakhand,Almora,29.5,77.97,19.9,52.5,PHC Almora HQ,0
+05065,Uttarakhand,Champawat,30.86,79.81,20.8,54.9,PHC Champawat HQ,0
+05066,Uttarakhand,Nainital,29.82,79.25,24.7,65.0,PHC Nainital HQ,0
+05067,Uttarakhand,Udham Singh Nagar,31.18,78.69,23.5,61.9,PHC Udham Singh Nagar HQ,0
+05068,Uttarakhand,Hardwar,30.14,78.13,23.5,61.8,PHC Hardwar HQ,0
+06069,Haryana,Panchkula,28.09,77.04,12.9,17.8,PHC Panchkula HQ,0
+06070,Haryana,Ambala,29.45,76.48,10.2,14.1,PHC Ambala HQ,0
+06071,Haryana,Yamunanagar,28.41,75.92,9.5,13.1,PHC Yamunanagar HQ,0
+06072,Haryana,Kurukshetra,29.77,75.36,9.5,13.1,PHC Kurukshetra HQ,0
+06073,Haryana,Kaithal,28.73,77.2,8.7,12.0,PHC Kaithal HQ,0
+06074,Haryana,Karnal,30.09,76.64,8.8,12.1,PHC Karnal HQ,0
+06075,Haryana,Panipat,29.05,76.08,10.9,15.1,PHC Panipat HQ,0
+06076,Haryana,Sonipat,28.01,75.52,9.3,12.8,PHC Sonipat HQ,0
+06077,Haryana,Jind,29.37,74.96,8.4,11.6,PHC Jind HQ,0
+06078,Haryana,Fatehabad,28.33,76.8,8.8,12.2,PHC Fatehabad HQ,0
+06079,Haryana,Sirsa,29.69,76.24,9.0,12.4,PHC Sirsa HQ,0
+06080,Haryana,Hisar,28.65,75.68,9.0,12.4,PHC Hisar HQ,0
+06081,Haryana,Bhiwani,30.01,75.12,8.9,12.2,PHC Bhiwani HQ,0
+06082,Haryana,Rohtak,28.97,76.96,10.3,14.1,PHC Rohtak HQ,0
+06083,Haryana,Jhajjar,27.93,76.4,8.7,11.9,PHC Jhajjar HQ,0
+06084,Haryana,Mahendragarh,29.29,75.84,8.7,12.0,PHC Mahendragarh HQ,0
+06085,Haryana,Rewari,28.25,75.28,8.9,12.2,PHC Rewari HQ,0
+06086,Haryana,Gurgaon,29.61,77.12,14.3,19.7,PHC Gurgaon HQ,0
+06087,Haryana,Mewat,28.57,76.56,8.6,11.8,PHC Mewat HQ,0
+06088,Haryana,Faridabad,29.93,76.0,18.3,25.3,PHC Faridabad HQ,0
+06089,Haryana,Palwal,28.89,75.44,8.6,11.9,PHC Palwal HQ,0
+07090,Delhi,North West,27.5,75.9,30.1,41.5,PHC North West HQ,0
+07091,Delhi,North,28.86,77.74,36.3,50.1,PHC North HQ,0
+07092,Delhi,North East,27.82,77.18,57.7,79.6,PHC North East HQ,0
+07093,Delhi,East,29.18,76.62,50.4,69.5,PHC East HQ,0
+07094,Delhi,New Delhi,28.14,76.06,14.5,20.0,PHC New Delhi HQ,0
+07095,Delhi,Central,29.5,77.9,29.4,40.6,PHC Central HQ,0
+07096,Delhi,West,28.46,77.34,61.5,84.8,PHC West HQ,0
+07097,Delhi,South West,29.82,76.78,29.2,40.3,PHC South West HQ,0
+07098,Delhi,South,28.78,76.22,63.7,87.9,PHC South HQ,0
+08099,Rajasthan,Ganganagar,26.06,75.17,9.9,13.6,PHC Ganganagar HQ,0
+08100,Rajasthan,Hanumangarh,27.42,74.61,8.9,12.3,PHC Hanumangarh HQ,0
+08101,Rajasthan,Bikaner,26.38,74.05,9.6,18.6,PHC Bikaner HQ,0
+08102,Rajasthan,Churu,27.74,73.49,9.9,19.1,PHC Churu HQ,0
+08103,Rajasthan,Jhunjhunun,26.7,75.33,9.0,12.5,PHC Jhunjhunun HQ,0
+08104,Rajasthan,Alwar,28.06,74.77,7.0,9.6,PHC Alwar HQ,0
+08105,Rajasthan,Bharatpur,27.02,74.21,9.3,12.8,PHC Bharatpur HQ,0
+08106,Rajasthan,Dhaulpur,25.98,73.65,9.0,12.5,PHC Dhaulpur HQ,0
+08107,Rajasthan,Karauli,27.34,73.09,6.8,9.4,PHC Karauli HQ,0
+08108,Rajasthan,Sawai Madhopur,26.3,74.93,7.5,10.4,PHC Sawai Madhopur HQ,0
+08109,Rajasthan,Dausa,27.66,74.37,7.0,9.6,PHC Dausa HQ,0
+08110,Rajasthan,Jaipur,26.62,73.81,9.4,13.0,PHC Jaipur HQ,0
+08111,Rajasthan,Sikar,27.98,73.25,9.5,13.1,PHC Sikar HQ,0
+08112,Rajasthan,Nagaur,26.94,75.09,8.8,12.2,PHC Nagaur HQ,0
+08113,Rajasthan,Jodhpur,25.9,74.53,9.4,18.2,PHC Jodhpur HQ,0
+08114,Rajasthan,Jaisalmer,27.26,73.97,9.1,17.6,PHC Jaisalmer HQ,0
+08115,Rajasthan,Barmer,26.22,73.41,6.7,13.0,PHC Barmer HQ,0
+08116,Rajasthan,Jalor,27.58,75.25,6.6,9.1,PHC Jalor HQ,0
+08117,Rajasthan,Sirohi,26.54,74.69,7.7,10.6,PHC Sirohi HQ,0
+08118,Rajasthan,Pali,27.9,74.13,8.9,12.3,PHC Pali HQ,0
+08119,Rajasthan,Ajmer,26.86,73.57,9.9,13.7,PHC Ajmer HQ,0
+08120,Rajasthan,Tonk,25.82,73.01,7.6,10.4,PHC Tonk HQ,0
+08121,Rajasthan,Bundi,27.18,74.85,7.3,10.1,PHC Bundi HQ,0
+08122,Rajasthan,Bhilwara,26.14,74.29,7.1,9.7,PHC Bhilwara HQ,0
+08123,Rajasthan,Rajsamand,27.5,73.73,7.3,10.1,PHC Rajsamand HQ,0
+08124,Rajasthan,Dungarpur,26.46,73.17,6.8,9.3,PHC Dungarpur HQ,0
+08125,Rajasthan,Banswara,27.82,75.01,6.5,9.0,PHC Banswara HQ,0
+08126,Rajasthan,Chittaurgarh,26.78,74.45,7.5,10.3,PHC Chittaurgarh HQ,0
+08127,Rajasthan,Kota,28.14,73.89,10.4,14.3,PHC Kota HQ,0
+08128,Rajasthan,Baran,27.1,73.33,7.1,9.8,PHC Baran HQ,0
+08129,Rajasthan,Jhalawar,26.06,75.17,7.3,10.1,PHC Jhalawar HQ,0
+08130,Rajasthan,Udaipur,27.42,74.61,7.2,10.0,PHC Udaipur HQ,0
+08131,Rajasthan,Pratapgarh,26.38,74.05,6.7,9.2,PHC Pratapgarh HQ,0
+09132,Uttar Pradesh,Saharanpur,27.56,80.22,12.1,16.7,PHC Saharanpur HQ,0
+09133,Uttar Pradesh,Muzaffarnagar,26.52,82.06,11.5,15.8,PHC Muzaffarnagar HQ,0
+09134,Uttar Pradesh,Bijnor,27.88,81.5,10.7,14.7,PHC Bijnor HQ,0
+09135,Uttar Pradesh,Moradabad,26.84,80.94,12.2,16.8,PHC Moradabad HQ,0
+09136,Uttar Pradesh,Rampur,25.8,80.38,11.1,15.4,PHC Rampur HQ,0
+09137,Uttar Pradesh,Jyotiba Phule Nagar,27.16,79.82,10.7,14.7,PHC Jyotiba Phule Nagar HQ,0
+09138,Uttar Pradesh,Meerut,26.12,81.66,14.6,20.1,PHC Meerut HQ,0
+09139,Uttar Pradesh,Baghpat,27.48,81.1,11.0,15.2,PHC Baghpat HQ,0
+09140,Uttar Pradesh,Ghaziabad,26.44,80.54,17.0,23.5,PHC Ghaziabad HQ,0
+09141,Uttar Pradesh,Gautam Buddha Nagar,27.8,79.98,17.5,24.1,PHC Gautam Buddha Nagar HQ,0
+09142,Uttar Pradesh,Bulandshahr,26.76,81.82,11.0,15.2,PHC Bulandshahr HQ,0
+09143,Uttar Pradesh,Aligarh,25.72,81.26,11.1,15.4,PHC Aligarh HQ,0
+09144,Uttar Pradesh,Mahamaya Nagar,27.08,80.7,11.4,15.7,PHC Mahamaya Nagar HQ,0
+09145,Uttar Pradesh,Mathura,26.04,80.14,11.4,15.8,PHC Mathura HQ,0
+09146,Uttar Pradesh,Agra,27.4,81.98,12.5,17.3,PHC Agra HQ,0
+09147,Uttar Pradesh,Firozabad,26.36,81.42,12.4,17.2,PHC Firozabad HQ,0
+09148,Uttar Pradesh,Mainpuri,27.72,80.86,10.5,14.5,PHC Mainpuri HQ,0
+09149,Uttar Pradesh,Budaun,26.68,80.3,10.2,14.0,PHC Budaun HQ,0
+09150,Uttar Pradesh,Bareilly,25.64,79.74,12.4,17.1,PHC Bareilly HQ,0
+09151,Uttar Pradesh,Pilibhit,27.0,81.58,10.8,14.9,PHC Pilibhit HQ,0
+09152,Uttar Pradesh,Shahjahanpur,25.96,81.02,10.4,14.4,PHC Shahjahanpur HQ,0
+09153,Uttar Pradesh,Kheri,27.32,80.46,10.6,14.7,PHC Kheri HQ,0
+09154,Uttar Pradesh,Sitapur,26.28,79.9,10.1,14.0,PHC Sitapur HQ,0
+09155,Uttar Pradesh,Hardoi,27.64,81.74,9.9,13.7,PHC Hardoi HQ,0
+09156,Uttar Pradesh,Unnao,26.6,81.18,10.9,15.0,PHC Unnao HQ,0
+09157,Uttar Pradesh,Lucknow,27.96,80.62,16.9,23.3,PHC Lucknow HQ,0
+09158,Uttar Pradesh,Rae Bareli,26.92,80.06,9.7,13.4,PHC Rae Bareli HQ,0
+09159,Uttar Pradesh,Farrukhabad,25.88,81.9,11.6,15.9,PHC Farrukhabad HQ,0
+09160,Uttar Pradesh,Kannauj,27.24,81.34,10.6,14.6,PHC Kannauj HQ,0
+09161,Uttar Pradesh,Etawah,26.2,80.78,10.8,15.0,PHC Etawah HQ,0
+09162,Uttar Pradesh,Auraiya,27.56,80.22,11.0,15.2,PHC Auraiya HQ,0
+09163,Uttar Pradesh,Kanpur Dehat,26.52,82.06,10.1,14.0,PHC Kanpur Dehat HQ,0
+09164,Uttar Pradesh,Kanpur Nagar,27.88,81.5,15.9,21.9,PHC Kanpur Nagar HQ,0
+09165,Uttar Pradesh,Jalaun,26.84,80.94,11.5,15.9,PHC Jalaun HQ,0
+09166,Uttar Pradesh,Jhansi,25.8,80.38,12.5,17.3,PHC Jhansi HQ,0
+09167,Uttar Pradesh,Lalitpur,27.16,79.82,10.0,13.9,PHC Lalitpur HQ,0
+09168,Uttar Pradesh,Hamirpur,26.12,81.66,11.2,15.5,PHC Hamirpur HQ,0
+09169,Uttar Pradesh,Mahoba,27.48,81.1,10.9,15.0,PHC Mahoba HQ,0
+09170,Uttar Pradesh,Banda,26.44,80.54,10.1,14.0,PHC Banda HQ,0
+09171,Uttar Pradesh,Chitrakoot,27.8,79.98,10.7,14.7,PHC Chitrakoot HQ,0
+09172,Uttar Pradesh,Fatehpur,26.76,81.82,10.3,14.2,PHC Fatehpur HQ,0
+09173,Uttar Pradesh,Pratapgarh,25.72,81.26,9.5,13.1,PHC Pratapgarh HQ,0
+09174,Uttar Pradesh,Kaushambi,27.08,80.7,10.4,14.3,PHC Kaushambi HQ,0
+09175,Uttar Pradesh,Allahabad,26.04,80.14,10.7,14.8,PHC Allahabad HQ,0
+09176,Uttar Pradesh,Bara Banki,27.4,81.98,9.8,13.4,PHC Bara Banki HQ,0
+09177,Uttar Pradesh,Faizabad,26.36,81.42,10.7,14.8,PHC Faizabad HQ,0
+09178,Uttar Pradesh,Ambedkar Nagar,27.72,80.86,10.1,13.9,PHC Ambedkar Nagar HQ,0
+09179,Uttar Pradesh,Sultanpur,26.68,80.3,9.5,13.1,PHC Sultanpur HQ,0
+09180,Uttar Pradesh,Bahraich,25.64,79.74,10.3,14.2,PHC Bahraich HQ,0
+09181,Uttar Pradesh,Shrawasti,27.0,81.58,9.9,13.6,PHC Shrawasti HQ,0
+09182,Uttar Pradesh,Balrampur,25.96,81.02,9.7,13.4,PHC Balrampur HQ,0
+09183,Uttar Pradesh,Gonda,27.32,80.46,10.3,14.2,PHC Gonda HQ,0
+09184,Uttar Pradesh,Siddharthnagar,26.28,79.9,9.9,13.6,PHC Siddharthnagar HQ,0
+09185,Uttar Pradesh,Basti,27.64,81.74,9.5,13.0,PHC Basti HQ,0
+09186,Uttar Pradesh,Sant Kabir Nagar,26.6,81.18,10.3,14.2,PHC Sant Kabir Nagar HQ,0
+09187,Uttar Pradesh,Mahrajganj,27.96,80.62,9.9,13.6,PHC Mahrajganj HQ,0
+09188,Uttar Pradesh,Gorakhpur,26.92,80.06,10.3,14.2,PHC Gorakhpur HQ,0
+09189,Uttar Pradesh,Kushinagar,25.88,81.9,10.2,14.1,PHC Kushinagar HQ,0
+09190,Uttar Pradesh,Deoria,27.24,81.34,10.0,13.8,PHC Deoria HQ,0
+09191,Uttar Pradesh,Azamgarh,26.2,80.78,9.6,13.3,PHC Azamgarh HQ,0
+09192,Uttar Pradesh,Mau,27.56,80.22,11.2,15.5,PHC Mau HQ,0
+09193,Uttar Pradesh,Ballia,26.52,82.06,10.0,13.8,PHC Ballia HQ,0
+09194,Uttar Pradesh,Jaunpur,27.88,81.5,9.6,13.3,PHC Jaunpur HQ,0
+09195,Uttar Pradesh,Ghazipur,26.84,80.94,10.3,14.2,PHC Ghazipur HQ,0
+09196,Uttar Pradesh,Chandauli,25.8,80.38,10.2,14.0,PHC Chandauli HQ,0
+09197,Uttar Pradesh,Varanasi,27.16,79.82,12.2,16.8,PHC Varanasi HQ,0
+09198,Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),26.12,81.66,10.8,14.9,PHC Sant Ravidas Nagar (Bhadohi) HQ,0
+09199,Uttar Pradesh,Mirzapur,27.48,81.1,10.3,14.2,PHC Mirzapur HQ,0
+09200,Uttar Pradesh,Sonbhadra,26.44,80.54,8.5,11.8,PHC Sonbhadra HQ,0
+09201,Uttar Pradesh,Etah,27.8,79.98,11.0,15.1,PHC Etah HQ,0
+09202,Uttar Pradesh,Kanshiram Nagar,26.76,81.82,10.9,15.0,PHC Kanshiram Nagar HQ,0
+10203,Bihar,Pashchim Champaran,23.97,85.63,8.2,11.4,PHC Pashchim Champaran HQ,0
+10204,Bihar,Purba Champaran,25.33,85.07,10.7,14.8,PHC Purba Champaran HQ,0
+10205,Bihar,Sheohar,24.29,84.51,10.4,14.4,PHC Sheohar HQ,0
+10206,Bihar,Sitamarhi,25.65,86.35,9.9,13.6,PHC Sitamarhi HQ,0
+10207,Bihar,Madhubani,24.61,85.79,10.5,14.5,PHC Madhubani HQ,0
+10208,Bihar,Supaul,25.97,85.23,10.2,14.0,PHC Supaul HQ,0
+10209,Bihar,Araria,24.93,84.67,10.0,13.8,PHC Araria HQ,0
+10210,Bihar,Kishanganj,23.89,84.11,10.9,15.1,PHC Kishanganj HQ,0
+10211,Bihar,Purnia,25.25,85.95,10.5,14.5,PHC Purnia HQ,0
+10212,Bihar,Katihar,24.21,85.39,8.3,11.4,PHC Katihar HQ,0
+10213,Bihar,Madhepura,25.57,84.83,10.7,14.8,PHC Madhepura HQ,0
+10214,Bihar,Saharsa,24.53,84.27,10.4,14.4,PHC Saharsa HQ,0
+10215,Bihar,Darbhanga,25.89,86.11,10.0,13.9,PHC Darbhanga HQ,0
+10216,Bihar,Muzaffarpur,24.85,85.55,10.9,15.0,PHC Muzaffarpur HQ,0
+10217,Bihar,Gopalganj,26.21,84.99,10.3,14.2,PHC Gopalganj HQ,0
+10218,Bihar,Siwan,25.17,84.43,10.0,13.7,PHC Siwan HQ,0
+10219,Bihar,Saran,24.13,86.27,10.8,15.0,PHC Saran HQ,0
+10220,Bihar,Vaishali,25.49,85.71,10.3,14.2,PHC Vaishali HQ,0
+10221,Bihar,Samastipur,24.45,85.15,9.8,13.5,PHC Samastipur HQ,0
+10222,Bihar,Begusarai,25.81,84.59,11.6,16.0,PHC Begusarai HQ,0
+10223,Bihar,Khagaria,24.77,86.43,10.4,14.3,PHC Khagaria HQ,0
+10224,Bihar,Bhagalpur,26.13,85.87,10.8,14.8,PHC Bhagalpur HQ,0
+10225,Bihar,Banka,25.09,85.31,10.6,14.6,PHC Banka HQ,0
+10226,Bihar,Munger,24.05,84.75,12.1,16.6,PHC Munger HQ,0
+10227,Bihar,Lakhisarai,25.41,84.19,10.7,14.8,PHC Lakhisarai HQ,0
+10228,Bihar,Sheikhpura,24.37,86.03,11.6,16.0,PHC Sheikhpura HQ,0
+10229,Bihar,Nalanda,25.73,85.47,10.9,15.0,PHC Nalanda HQ,0
+10230,Bihar,Patna,24.69,84.91,13.0,18.0,PHC Patna HQ,0
+10231,Bihar,Bhojpur,26.05,84.35,11.3,15.5,PHC Bhojpur HQ,0
+10232,Bihar,Buxar,25.01,86.19,10.7,14.8,PHC Buxar HQ,0
+10233,Bihar,Kaimur (Bhabua),23.97,85.63,9.8,13.6,PHC Kaimur (Bhabua) HQ,0
+10234,Bihar,Rohtas,25.33,85.07,11.4,15.7,PHC Rohtas HQ,0
+10235,Bihar,Aurangabad,24.29,84.51,10.5,14.5,PHC Aurangabad HQ,0
+10236,Bihar,Gaya,25.65,86.35,10.3,14.3,PHC Gaya HQ,0
+10237,Bihar,Nawada,24.61,85.79,11.1,15.2,PHC Nawada HQ,0
+10238,Bihar,Jamui,25.97,85.23,10.4,14.4,PHC Jamui HQ,0
+10239,Bihar,Jehanabad,24.93,84.67,10.6,14.6,PHC Jehanabad HQ,0
+10240,Bihar,Arwal,23.89,84.11,11.4,15.7,PHC Arwal HQ,0
+11241,Sikkim,North  District,27.69,89.15,24.2,63.7,PHC North  District HQ,0
+11242,Sikkim,West District,26.65,88.59,19.1,50.3,PHC West District HQ,0
+11243,Sikkim,South District,28.01,88.03,22.2,58.4,PHC South District HQ,0
+11244,Sikkim,East District,26.97,87.47,27.6,72.6,PHC East District HQ,0
+12245,Arunachal Pradesh,Tawang,29.01,95.52,25.9,68.1,PHC Tawang HQ,0
+12246,Arunachal Pradesh,West Kameng,27.97,94.96,33.5,88.3,PHC West Kameng HQ,0
+12247,Arunachal Pradesh,East Kameng,29.33,94.4,32.5,85.5,PHC East Kameng HQ,0
+12248,Arunachal Pradesh,Papum Pare,28.29,93.84,48.6,120.0,PHC Papum Pare HQ,0
+12249,Arunachal Pradesh,Upper Subansiri,27.25,95.68,33.4,88.0,PHC Upper Subansiri HQ,0
+12250,Arunachal Pradesh,West Siang,28.61,95.12,38.8,102.1,PHC West Siang HQ,0
+12251,Arunachal Pradesh,East Siang,27.57,94.56,36.4,96.0,PHC East Siang HQ,0
+12252,Arunachal Pradesh,Upper Siang,28.93,94.0,21.7,57.3,PHC Upper Siang HQ,0
+12253,Arunachal Pradesh,Changlang,27.89,95.84,25.7,67.7,PHC Changlang HQ,0
+12254,Arunachal Pradesh,Tirap,29.25,95.28,38.7,101.9,PHC Tirap HQ,0
+12255,Arunachal Pradesh,Lower Subansiri,28.21,94.72,33.3,87.8,PHC Lower Subansiri HQ,0
+12256,Arunachal Pradesh,Kurung Kumey,27.17,94.16,24.8,65.4,PHC Kurung Kumey HQ,0
+12257,Arunachal Pradesh,Dibang Valley,28.53,93.6,10.4,27.3,PHC Dibang Valley HQ,0
+12258,Arunachal Pradesh,Lower Dibang Valley,27.49,95.44,26.9,70.8,PHC Lower Dibang Valley HQ,0
+12259,Arunachal Pradesh,Lohit,28.85,94.88,31.2,82.2,PHC Lohit HQ,0
+12260,Arunachal Pradesh,Anjaw,27.81,94.32,16.8,44.3,PHC Anjaw HQ,0
+13261,Nagaland,Mon,27.11,93.6,25.9,68.2,PHC Mon HQ,0
+13262,Nagaland,Mokokchung,26.07,95.44,29.5,77.6,PHC Mokokchung HQ,0
+13263,Nagaland,Zunheboto,25.03,94.88,25.1,66.0,PHC Zunheboto HQ,0
+13264,Nagaland,Wokha,26.39,94.32,27.2,71.7,PHC Wokha HQ,0
+13265,Nagaland,Dimapur,25.35,93.76,35.6,93.8,PHC Dimapur HQ,0
+13266,Nagaland,Phek,26.71,95.6,27.0,71.1,PHC Phek HQ,0
+13267,Nagaland,Tuensang,25.67,95.04,29.6,78.0,PHC Tuensang HQ,0
+13268,Nagaland,Longleng,27.03,94.48,26.0,68.5,PHC Longleng HQ,0
+13269,Nagaland,Kiphire,25.99,93.92,31.5,82.9,PHC Kiphire HQ,0
+13270,Nagaland,Kohima,24.95,93.36,42.3,111.5,PHC Kohima HQ,0
+13271,Nagaland,Peren,26.31,95.2,25.2,66.5,PHC Peren HQ,0
+14272,Manipur,Senapati,23.78,93.98,21.4,56.4,PHC Senapati HQ,0
+14273,Manipur,Tamenglong,25.14,93.42,30.7,80.8,PHC Tamenglong HQ,0
+14274,Manipur,Churachandpur,24.1,92.86,22.9,60.3,PHC Churachandpur HQ,0
+14275,Manipur,Bishnupur,25.46,94.7,28.2,74.2,PHC Bishnupur HQ,0
+14276,Manipur,Thoubal,24.42,94.14,28.4,74.8,PHC Thoubal HQ,0
+14277,Manipur,Imphal West,25.78,93.58,37.2,98.1,PHC Imphal West HQ,0
+14278,Manipur,Imphal East,24.74,93.02,27.6,72.7,PHC Imphal East HQ,0
+14279,Manipur,Ukhrul,23.7,94.86,24.8,65.3,PHC Ukhrul HQ,0
+14280,Manipur,Chandel,25.06,94.3,25.4,66.8,PHC Chandel HQ,0
+15281,Mizoram,Mamit,22.52,92.77,24.0,63.3,PHC Mamit HQ,0
+15282,Mizoram,Kolasib,23.88,92.21,33.5,88.3,PHC Kolasib HQ,0
+15283,Mizoram,Aizawl,22.84,94.05,51.8,120.0,PHC Aizawl HQ,0
+15284,Mizoram,Champhai,24.2,93.49,29.0,76.4,PHC Champhai HQ,0
+15285,Mizoram,Serchhip,23.16,92.93,29.5,77.6,PHC Serchhip HQ,0
+15286,Mizoram,Lunglei,22.12,92.37,26.8,70.7,PHC Lunglei HQ,0
+15287,Mizoram,Lawngtlai,23.48,91.81,22.9,60.4,PHC Lawngtlai HQ,0
+15288,Mizoram,Saiha,22.44,93.65,27.5,72.5,PHC Saiha HQ,0
+16289,Tripura,West Tripura,24.58,92.14,26.5,69.7,PHC West Tripura HQ,0
+16290,Tripura,South Tripura,23.54,91.58,21.2,55.9,PHC South Tripura HQ,0
+16291,Tripura,Dhalai,24.9,91.02,22.5,59.2,PHC Dhalai HQ,0
+16292,Tripura,North Tripura,23.86,92.86,22.7,59.8,PHC North Tripura HQ,0
+17293,Meghalaya,West Garo Hills,24.34,91.68,22.5,59.3,PHC West Garo Hills HQ,0
+17294,Meghalaya,East Garo Hills,25.7,91.12,24.7,64.9,PHC East Garo Hills HQ,0
+17295,Meghalaya,South Garo Hills,24.66,90.56,25.2,66.4,PHC South Garo Hills HQ,0
+17296,Meghalaya,West Khasi Hills,26.02,92.4,23.9,62.9,PHC West Khasi Hills HQ,0
+17297,Meghalaya,Ribhoi,24.98,91.84,24.0,63.3,PHC Ribhoi HQ,0
+17298,Meghalaya,East Khasi Hills,26.34,91.28,31.7,83.5,PHC East Khasi Hills HQ,0
+17299,Meghalaya,Jaintia Hills,25.3,90.72,23.0,60.6,PHC Jaintia Hills HQ,0
+18300,Assam,Kokrajhar,25.0,91.73,7.6,10.4,PHC Kokrajhar HQ,0
+18301,Assam,Dhubri,26.36,93.57,9.1,12.6,PHC Dhubri HQ,0
+18302,Assam,Goalpara,25.32,93.01,7.3,10.1,PHC Goalpara HQ,0
+18303,Assam,Barpeta,26.68,92.45,9.5,13.1,PHC Barpeta HQ,0
+18304,Assam,Morigaon,25.64,91.89,9.2,12.6,PHC Morigaon HQ,0
+18305,Assam,Nagaon,27.0,93.73,9.0,12.4,PHC Nagaon HQ,0
+18306,Assam,Sonitpur,25.96,93.17,7.7,10.6,PHC Sonitpur HQ,0
+18307,Assam,Lakhimpur,27.32,92.61,7.4,10.3,PHC Lakhimpur HQ,0
+18308,Assam,Dhemaji,26.28,92.05,7.0,9.6,PHC Dhemaji HQ,0
+18309,Assam,Tinsukia,25.24,93.89,10.2,14.1,PHC Tinsukia HQ,0
+18310,Assam,Dibrugarh,26.6,93.33,9.7,13.4,PHC Dibrugarh HQ,0
+18311,Assam,Sivasagar,25.56,92.77,8.8,12.2,PHC Sivasagar HQ,0
+18312,Assam,Jorhat,26.92,92.21,10.1,13.9,PHC Jorhat HQ,0
+18313,Assam,Golaghat,25.88,94.05,9.1,12.6,PHC Golaghat HQ,0
+18314,Assam,Karbi Anglong,27.24,93.49,7.4,10.2,PHC Karbi Anglong HQ,0
+18315,Assam,Dima Hasao,26.2,92.93,10.3,14.2,PHC Dima Hasao HQ,0
+18316,Assam,Cachar,25.16,92.37,9.6,13.2,PHC Cachar HQ,0
+18317,Assam,Karimganj,26.52,91.81,8.7,12.0,PHC Karimganj HQ,0
+18318,Assam,Hailakandi,25.48,93.65,9.4,13.0,PHC Hailakandi HQ,0
+18319,Assam,Bongaigaon,26.84,93.09,9.6,13.2,PHC Bongaigaon HQ,0
+18320,Assam,Chirang,25.8,92.53,7.2,9.9,PHC Chirang HQ,0
+18321,Assam,Kamrup,27.16,91.97,7.6,10.5,PHC Kamrup HQ,0
+18322,Assam,Kamrup Metropolitan,26.12,93.81,24.9,34.4,PHC Kamrup Metropolitan HQ,0
+18323,Assam,Nalbari,25.08,93.25,9.1,12.5,PHC Nalbari HQ,0
+18324,Assam,Baksa,26.44,92.69,7.4,10.2,PHC Baksa HQ,0
+18325,Assam,Darrang,25.4,92.13,9.0,12.4,PHC Darrang HQ,0
+18326,Assam,Udalguri,26.76,93.97,6.9,9.5,PHC Udalguri HQ,0
+19327,West Bengal,Darjiling,22.5,88.33,9.0,12.4,PHC Darjiling HQ,0
+19328,West Bengal,Jalpaiguri,23.86,87.77,7.8,10.7,PHC Jalpaiguri HQ,0
+19329,West Bengal,Koch Bihar,22.82,87.21,8.3,11.4,PHC Koch Bihar HQ,0
+19330,West Bengal,Uttar Dinajpur,21.78,86.65,7.3,10.1,PHC Uttar Dinajpur HQ,0
+19331,West Bengal,Dakshin Dinajpur,23.14,88.49,7.2,9.9,PHC Dakshin Dinajpur HQ,0
+19332,West Bengal,Maldah,22.1,87.93,6.8,9.4,PHC Maldah HQ,0
+19333,West Bengal,Murshidabad,23.46,87.37,9.3,12.8,PHC Murshidabad HQ,0
+19334,West Bengal,Birbhum,22.42,86.81,7.1,9.8,PHC Birbhum HQ,0
+19335,West Bengal,Barddhaman,23.78,88.65,8.1,11.2,PHC Barddhaman HQ,0
+19336,West Bengal,Nadia,22.74,88.09,10.1,13.9,PHC Nadia HQ,0
+19337,West Bengal,North Twenty Four Parganas,24.1,87.53,10.1,14.0,PHC North Twenty Four Parganas HQ,0
+19338,West Bengal,Hugli,23.06,86.97,8.2,11.3,PHC Hugli HQ,0
+19339,West Bengal,Bankura,22.02,88.81,7.2,9.9,PHC Bankura HQ,0
+19340,West Bengal,Puruliya,23.38,88.25,7.1,9.8,PHC Puruliya HQ,0
+19341,West Bengal,Haora,22.34,87.69,13.1,18.1,PHC Haora HQ,0
+19342,West Bengal,Kolkata,23.7,87.13,27.3,37.6,PHC Kolkata HQ,0
+19343,West Bengal,South Twenty Four Parganas,22.66,88.97,9.5,13.1,PHC South Twenty Four Parganas HQ,0
+19344,West Bengal,Paschim Medinipur,24.02,88.41,6.8,9.4,PHC Paschim Medinipur HQ,0
+19345,West Bengal,Purba Medinipur,22.98,87.85,9.0,12.4,PHC Purba Medinipur HQ,0
+20346,Jharkhand,Garhwa,22.57,84.71,7.8,10.8,PHC Garhwa HQ,0
+20347,Jharkhand,Chatra,23.93,84.15,9.3,12.8,PHC Chatra HQ,0
+20348,Jharkhand,Kodarma,22.89,85.99,11.5,15.9,PHC Kodarma HQ,0
+20349,Jharkhand,Giridih,24.25,85.43,7.9,10.9,PHC Giridih HQ,0
+20350,Jharkhand,Deoghar,23.21,84.87,8.2,11.3,PHC Deoghar HQ,0
+20351,Jharkhand,Godda,24.57,84.31,8.1,11.1,PHC Godda HQ,0
+20352,Jharkhand,Sahibganj,23.53,86.15,8.3,11.4,PHC Sahibganj HQ,0
+20353,Jharkhand,Pakur,22.49,85.59,7.6,10.5,PHC Pakur HQ,0
+20354,Jharkhand,Dhanbad,23.85,85.03,12.6,17.4,PHC Dhanbad HQ,0
+20355,Jharkhand,Bokaro,22.81,84.47,10.9,15.0,PHC Bokaro HQ,0
+20356,Jharkhand,Lohardaga,24.17,86.31,7.9,10.9,PHC Lohardaga HQ,0
+20357,Jharkhand,Purbi Singhbhum,23.13,85.75,11.9,16.4,PHC Purbi Singhbhum HQ,0
+20358,Jharkhand,Palamu,24.49,85.19,8.1,11.2,PHC Palamu HQ,0
+20359,Jharkhand,Latehar,23.45,84.63,7.8,10.7,PHC Latehar HQ,0
+20360,Jharkhand,Hazaribagh,22.41,84.07,10.6,14.6,PHC Hazaribagh HQ,0
+20361,Jharkhand,Ramgarh,23.77,85.91,10.4,14.4,PHC Ramgarh HQ,0
+20362,Jharkhand,Dumka,22.73,85.35,7.6,10.5,PHC Dumka HQ,0
+20363,Jharkhand,Jamtara,24.09,84.79,8.3,11.5,PHC Jamtara HQ,0
+20364,Jharkhand,Ranchi,23.05,84.23,9.9,13.7,PHC Ranchi HQ,0
+20365,Jharkhand,Khunti,24.41,86.07,7.8,10.8,PHC Khunti HQ,0
+20366,Jharkhand,Gumla,23.37,85.51,8.1,11.2,PHC Gumla HQ,0
+20367,Jharkhand,Simdega,24.73,84.95,8.0,11.0,PHC Simdega HQ,0
+20368,Jharkhand,Pashchimi Singhbhum,23.69,84.39,8.0,11.0,PHC Pashchimi Singhbhum HQ,0
+20369,Jharkhand,Saraikela-Kharsawan,22.65,86.23,9.1,12.6,PHC Saraikela-Kharsawan HQ,0
+21370,Odisha,Bargarh,21.35,85.49,7.2,10.0,PHC Bargarh HQ,0
+21371,Odisha,Jharsuguda,20.31,84.93,8.9,12.2,PHC Jharsuguda HQ,0
+21372,Odisha,Sambalpur,21.67,84.37,8.6,11.8,PHC Sambalpur HQ,0
+21373,Odisha,Debagarh,20.63,86.21,7.2,9.9,PHC Debagarh HQ,0
+21374,Odisha,Sundargarh,21.99,85.65,8.3,11.5,PHC Sundargarh HQ,0
+21375,Odisha,Kendujhar,20.95,85.09,7.7,10.6,PHC Kendujhar HQ,0
+21376,Odisha,Mayurbhanj,19.91,84.53,7.1,9.8,PHC Mayurbhanj HQ,0
+21377,Odisha,Baleshwar,21.27,83.97,7.0,9.7,PHC Baleshwar HQ,0
+21378,Odisha,Bhadrak,20.23,85.81,9.3,12.8,PHC Bhadrak HQ,0
+21379,Odisha,Kendrapara,21.59,85.25,8.6,11.9,PHC Kendrapara HQ,0
+21380,Odisha,Jagatsinghapur,20.55,84.69,8.8,12.1,PHC Jagatsinghapur HQ,0
+21381,Odisha,Cuttack,21.91,84.13,10.1,14.0,PHC Cuttack HQ,0
+21382,Odisha,Jajapur,20.87,85.97,7.2,9.9,PHC Jajapur HQ,0
+21383,Odisha,Dhenkanal,19.83,85.41,7.0,9.7,PHC Dhenkanal HQ,0
+21384,Odisha,Anugul,21.19,84.85,7.9,11.0,PHC Anugul HQ,0
+21385,Odisha,Nayagarh,20.15,84.29,8.9,12.3,PHC Nayagarh HQ,0
+21386,Odisha,Khordha,21.51,86.13,11.8,16.3,PHC Khordha HQ,0
+21387,Odisha,Puri,20.47,85.57,9.5,13.1,PHC Puri HQ,0
+21388,Odisha,Ganjam,21.83,85.01,9.4,13.0,PHC Ganjam HQ,0
+21389,Odisha,Gajapati,20.79,84.45,7.3,10.1,PHC Gajapati HQ,0
+21390,Odisha,Kandhamal,19.75,83.89,7.6,10.4,PHC Kandhamal HQ,0
+21391,Odisha,Baudh,21.11,85.73,8.5,11.8,PHC Baudh HQ,0
+21392,Odisha,Subarnapur,20.07,85.17,8.7,12.0,PHC Subarnapur HQ,0
+21393,Odisha,Balangir,21.43,84.61,7.6,10.4,PHC Balangir HQ,0
+21394,Odisha,Nuapada,20.39,84.05,7.1,9.8,PHC Nuapada HQ,0
+21395,Odisha,Kalahandi,21.75,85.89,6.8,9.4,PHC Kalahandi HQ,0
+21396,Odisha,Rayagada,20.71,85.33,7.9,10.9,PHC Rayagada HQ,0
+21397,Odisha,Nabarangapur,22.07,84.77,7.1,9.8,PHC Nabarangapur HQ,0
+21398,Odisha,Koraput,21.03,84.21,7.3,10.0,PHC Koraput HQ,0
+21399,Odisha,Malkangiri,19.99,86.05,7.5,10.4,PHC Malkangiri HQ,0
+22400,Chhattisgarh,Koriya,21.67,82.26,8.7,12.0,PHC Koriya HQ,0
+22401,Chhattisgarh,Surguja,20.63,81.7,7.2,10.0,PHC Surguja HQ,0
+22402,Chhattisgarh,Jashpur,21.99,81.14,7.8,10.7,PHC Jashpur HQ,0
+22403,Chhattisgarh,Raigarh,20.95,82.98,7.7,10.7,PHC Raigarh HQ,0
+22404,Chhattisgarh,Korba,22.31,82.42,8.8,12.2,PHC Korba HQ,0
+22405,Chhattisgarh,Janjgir - Champa,21.27,81.86,8.0,11.0,PHC Janjgir - Champa HQ,0
+22406,Chhattisgarh,Bilaspur,20.23,81.3,8.2,11.3,PHC Bilaspur HQ,0
+22407,Chhattisgarh,Kabeerdham,21.59,80.74,7.3,10.1,PHC Kabeerdham HQ,0
+22408,Chhattisgarh,Rajnandgaon,20.55,82.58,8.2,11.3,PHC Rajnandgaon HQ,0
+22409,Chhattisgarh,Durg,21.91,82.02,9.1,12.6,PHC Durg HQ,0
+22410,Chhattisgarh,Raipur,20.87,81.46,8.6,11.8,PHC Raipur HQ,0
+22411,Chhattisgarh,Mahasamund,22.23,80.9,7.8,10.8,PHC Mahasamund HQ,0
+22412,Chhattisgarh,Dhamtari,21.19,82.74,7.9,10.9,PHC Dhamtari HQ,0
+22413,Chhattisgarh,Uttar Bastar Kanker,20.15,82.18,7.5,10.3,PHC Uttar Bastar Kanker HQ,0
+22414,Chhattisgarh,Bastar,21.51,81.62,8.0,11.0,PHC Bastar HQ,0
+22415,Chhattisgarh,Narayanpur,20.47,81.06,8.3,11.5,PHC Narayanpur HQ,0
+22416,Chhattisgarh,Dakshin Bastar Dantewada,21.83,82.9,8.1,11.2,PHC Dakshin Bastar Dantewada HQ,0
+22417,Chhattisgarh,Bijapur,20.79,82.34,8.0,11.0,PHC Bijapur HQ,0
+23418,Madhya Pradesh,Sheopur,23.85,78.57,8.0,11.0,PHC Sheopur HQ,0
+23419,Madhya Pradesh,Morena,22.81,78.01,9.7,13.4,PHC Morena HQ,0
+23420,Madhya Pradesh,Bhind,21.77,77.45,10.7,14.8,PHC Bhind HQ,0
+23421,Madhya Pradesh,Gwalior,23.13,79.29,14.2,19.6,PHC Gwalior HQ,0
+23422,Madhya Pradesh,Datia,22.09,78.73,9.5,13.1,PHC Datia HQ,0
+23423,Madhya Pradesh,Shivpuri,23.45,78.17,8.1,11.2,PHC Shivpuri HQ,0
+23424,Madhya Pradesh,Tikamgarh,22.41,77.61,9.7,13.3,PHC Tikamgarh HQ,0
+23425,Madhya Pradesh,Chhatarpur,23.77,79.45,9.5,13.1,PHC Chhatarpur HQ,0
+23426,Madhya Pradesh,Panna,22.73,78.89,7.9,10.9,PHC Panna HQ,0
+23427,Madhya Pradesh,Sagar,24.09,78.33,8.4,11.6,PHC Sagar HQ,0
+23428,Madhya Pradesh,Damoh,23.05,77.77,7.7,10.6,PHC Damoh HQ,0
+23429,Madhya Pradesh,Satna,22.01,79.61,8.3,11.5,PHC Satna HQ,0
+23430,Madhya Pradesh,Rewa,23.37,79.05,7.8,10.7,PHC Rewa HQ,0
+23431,Madhya Pradesh,Umaria,22.33,78.49,7.7,10.7,PHC Umaria HQ,0
+23432,Madhya Pradesh,Neemuch,23.69,77.93,11.1,15.3,PHC Neemuch HQ,0
+23433,Madhya Pradesh,Mandsaur,22.65,79.77,10.0,13.8,PHC Mandsaur HQ,0
+23434,Madhya Pradesh,Ratlam,24.01,79.21,8.2,11.3,PHC Ratlam HQ,0
+23435,Madhya Pradesh,Ujjain,22.97,78.65,11.6,16.0,PHC Ujjain HQ,0
+23436,Madhya Pradesh,Shajapur,21.93,78.09,9.9,13.6,PHC Shajapur HQ,0
+23437,Madhya Pradesh,Dewas,23.29,77.53,8.2,11.2,PHC Dewas HQ,0
+23438,Madhya Pradesh,Dhar,22.25,79.37,8.3,11.5,PHC Dhar HQ,0
+23439,Madhya Pradesh,Indore,23.61,78.81,14.2,19.7,PHC Indore HQ,0
+23440,Madhya Pradesh,Khargone (West Nimar),22.57,78.25,7.6,10.5,PHC Khargone (West Nimar) HQ,0
+23441,Madhya Pradesh,Barwani,23.93,77.69,8.2,11.2,PHC Barwani HQ,0
+23442,Madhya Pradesh,Rajgarh,22.89,79.53,9.8,13.5,PHC Rajgarh HQ,0
+23443,Madhya Pradesh,Vidisha,21.85,78.97,9.7,13.4,PHC Vidisha HQ,0
+23444,Madhya Pradesh,Bhopal,23.21,78.41,22.4,31.0,PHC Bhopal HQ,0
+23445,Madhya Pradesh,Sehore,22.17,77.85,9.9,13.6,PHC Sehore HQ,0
+23446,Madhya Pradesh,Raisen,23.53,79.69,7.9,10.9,PHC Raisen HQ,0
+23447,Madhya Pradesh,Betul,22.49,79.13,8.4,11.6,PHC Betul HQ,0
+23448,Madhya Pradesh,Harda,23.85,78.57,8.4,11.6,PHC Harda HQ,0
+23449,Madhya Pradesh,Hoshangabad,22.81,78.01,8.6,11.9,PHC Hoshangabad HQ,0
+23450,Madhya Pradesh,Katni,21.77,77.45,8.4,11.6,PHC Katni HQ,0
+23451,Madhya Pradesh,Jabalpur,23.13,79.29,10.9,15.0,PHC Jabalpur HQ,0
+23452,Madhya Pradesh,Narsimhapur,22.09,78.73,9.5,13.1,PHC Narsimhapur HQ,0
+23453,Madhya Pradesh,Dindori,23.45,78.17,7.6,10.5,PHC Dindori HQ,0
+23454,Madhya Pradesh,Mandla,22.41,77.61,7.6,10.5,PHC Mandla HQ,0
+23455,Madhya Pradesh,Chhindwara,23.77,79.45,8.0,11.1,PHC Chhindwara HQ,0
+23456,Madhya Pradesh,Seoni,22.73,78.89,8.0,11.0,PHC Seoni HQ,0
+23457,Madhya Pradesh,Balaghat,24.09,78.33,7.8,10.7,PHC Balaghat HQ,0
+23458,Madhya Pradesh,Guna,23.05,77.77,8.0,11.0,PHC Guna HQ,0
+23459,Madhya Pradesh,Ashoknagar,22.01,79.61,10.2,14.1,PHC Ashoknagar HQ,0
+23460,Madhya Pradesh,Shahdol,23.37,79.05,8.1,11.2,PHC Shahdol HQ,0
+23461,Madhya Pradesh,Anuppur,22.33,78.49,8.3,11.5,PHC Anuppur HQ,0
+23462,Madhya Pradesh,Sidhi,23.69,77.93,7.9,10.9,PHC Sidhi HQ,0
+23463,Madhya Pradesh,Singrauli,22.65,79.77,8.1,11.1,PHC Singrauli HQ,0
+23464,Madhya Pradesh,Jhabua,24.01,79.21,7.4,10.2,PHC Jhabua HQ,0
+23465,Madhya Pradesh,Alirajpur,22.97,78.65,8.0,11.0,PHC Alirajpur HQ,0
+23466,Madhya Pradesh,Khandwa (East Nimar),21.93,78.09,7.9,10.9,PHC Khandwa (East Nimar) HQ,0
+23467,Madhya Pradesh,Burhanpur,23.29,77.53,8.7,12.0,PHC Burhanpur HQ,0
+24468,Gujarat,Kachchh,21.53,71.91,9.3,12.8,PHC Kachchh HQ,0
+24469,Gujarat,Banas Kantha,22.89,71.35,6.5,9.0,PHC Banas Kantha HQ,0
+24470,Gujarat,Patan,21.85,70.79,8.2,11.3,PHC Patan HQ,0
+24471,Gujarat,Mahesana,23.21,70.23,8.9,12.3,PHC Mahesana HQ,0
+24472,Gujarat,Sabar Kantha,22.17,72.07,6.6,9.0,PHC Sabar Kantha HQ,0
+24473,Gujarat,Gandhinagar,21.13,71.51,9.7,13.4,PHC Gandhinagar HQ,0
+24474,Gujarat,Ahmadabad,22.49,70.95,18.9,26.1,PHC Ahmadabad HQ,0
+24475,Gujarat,Surendranagar,21.45,70.39,8.9,12.3,PHC Surendranagar HQ,0
+24476,Gujarat,Rajkot,22.81,72.23,11.3,15.6,PHC Rajkot HQ,0
+24477,Gujarat,Jamnagar,21.77,71.67,10.3,14.3,PHC Jamnagar HQ,0
+24478,Gujarat,Porbandar,23.13,71.11,10.4,14.4,PHC Porbandar HQ,0
+24479,Gujarat,Junagadh,22.09,70.55,8.9,12.2,PHC Junagadh HQ,0
+24480,Gujarat,Amreli,21.05,69.99,8.8,12.2,PHC Amreli HQ,0
+24481,Gujarat,Bhavnagar,22.41,71.83,10.1,13.9,PHC Bhavnagar HQ,0
+24482,Gujarat,Anand,21.37,71.27,8.6,11.9,PHC Anand HQ,0
+24483,Gujarat,Kheda,22.73,70.71,8.8,12.2,PHC Kheda HQ,0
+24484,Gujarat,Panch Mahals,21.69,70.15,6.6,9.1,PHC Panch Mahals HQ,0
+24485,Gujarat,Dohad,23.05,71.99,6.2,8.5,PHC Dohad HQ,0
+24486,Gujarat,Vadodara,22.01,71.43,9.3,12.8,PHC Vadodara HQ,0
+24487,Gujarat,Narmada,23.37,70.87,6.5,8.9,PHC Narmada HQ,0
+24488,Gujarat,Bharuch,22.33,70.31,7.3,10.1,PHC Bharuch HQ,0
+24489,Gujarat,The Dangs,21.29,72.15,7.0,9.6,PHC The Dangs HQ,0
+24490,Gujarat,Navsari,22.65,71.59,7.3,10.1,PHC Navsari HQ,0
+24491,Gujarat,Valsad,21.61,71.03,8.0,11.0,PHC Valsad HQ,0
+24492,Gujarat,Surat,22.97,70.47,14.0,19.3,PHC Surat HQ,0
+24493,Gujarat,Tapi,21.93,72.31,6.4,8.9,PHC Tapi HQ,0
+26494,Dadra & Nagar Haveli and Daman & Diu,Diu,21.43,73.39,10.0,13.8,PHC Diu HQ,0
+26495,Dadra & Nagar Haveli and Daman & Diu,Daman,20.39,72.83,16.9,23.3,PHC Daman HQ,0
+26496,Dadra & Nagar Haveli and Daman & Diu,Dadra AND Nagar Haveli,19.35,72.27,10.1,13.9,PHC Dadra AND Nagar Haveli HQ,0
+27497,Maharashtra,Nandurbar,20.07,74.59,6.5,9.0,PHC Nandurbar HQ,0
+27498,Maharashtra,Dhule,19.03,76.43,7.4,10.3,PHC Dhule HQ,0
+27499,Maharashtra,Jalgaon,20.39,75.87,7.4,10.2,PHC Jalgaon HQ,0
+27500,Maharashtra,Buldana,19.35,75.31,8.1,11.1,PHC Buldana HQ,0
+27501,Maharashtra,Akola,20.71,74.75,10.0,13.8,PHC Akola HQ,0
+27502,Maharashtra,Washim,19.67,76.59,8.3,11.4,PHC Washim HQ,0
+27503,Maharashtra,Amravati,18.63,76.03,7.3,10.0,PHC Amravati HQ,0
+27504,Maharashtra,Wardha,19.99,75.47,9.4,12.9,PHC Wardha HQ,0
+27505,Maharashtra,Nagpur,18.95,74.91,10.7,14.7,PHC Nagpur HQ,0
+27506,Maharashtra,Bhandara,20.31,76.75,8.3,11.4,PHC Bhandara HQ,0
+27507,Maharashtra,Gondiya,19.27,76.19,7.0,9.7,PHC Gondiya HQ,0
+27508,Maharashtra,Gadchiroli,20.63,75.63,6.5,8.9,PHC Gadchiroli HQ,0
+27509,Maharashtra,Chandrapur,19.59,75.07,7.3,10.0,PHC Chandrapur HQ,0
+27510,Maharashtra,Yavatmal,18.55,74.51,7.1,9.8,PHC Yavatmal HQ,0
+27511,Maharashtra,Nanded,19.91,76.35,7.2,9.9,PHC Nanded HQ,0
+27512,Maharashtra,Hingoli,18.87,75.79,7.9,10.9,PHC Hingoli HQ,0
+27513,Maharashtra,Parbhani,20.23,75.23,9.4,12.9,PHC Parbhani HQ,0
+27514,Maharashtra,Jalna,19.19,74.67,8.4,11.6,PHC Jalna HQ,0
+27515,Maharashtra,Aurangabad,20.55,76.51,9.7,13.3,PHC Aurangabad HQ,0
+27516,Maharashtra,Nashik,19.51,75.95,8.6,11.9,PHC Nashik HQ,0
+27517,Maharashtra,Thane,20.87,75.39,13.8,19.0,PHC Thane HQ,0
+27518,Maharashtra,Mumbai Suburban,19.83,74.83,22.7,31.3,PHC Mumbai Suburban HQ,0
+27519,Maharashtra,Mumbai,18.79,76.67,25.6,35.3,PHC Mumbai HQ,0
+27520,Maharashtra,Raigarh,20.15,76.11,7.8,10.8,PHC Raigarh HQ,0
+27521,Maharashtra,Pune,19.11,75.55,9.8,13.5,PHC Pune HQ,0
+27522,Maharashtra,Ahmadnagar,20.47,74.99,7.1,9.8,PHC Ahmadnagar HQ,0
+27523,Maharashtra,Bid,19.43,76.83,8.4,11.5,PHC Bid HQ,0
+27524,Maharashtra,Latur,20.79,76.27,8.5,11.7,PHC Latur HQ,0
+27525,Maharashtra,Osmanabad,19.75,75.71,8.6,11.9,PHC Osmanabad HQ,0
+27526,Maharashtra,Solapur,18.71,75.15,9.1,12.5,PHC Solapur HQ,0
+27527,Maharashtra,Satara,20.07,74.59,8.1,11.2,PHC Satara HQ,0
+27528,Maharashtra,Ratnagiri,19.03,76.43,8.5,11.8,PHC Ratnagiri HQ,0
+27529,Maharashtra,Sindhudurg,20.39,75.87,8.2,11.2,PHC Sindhudurg HQ,0
+27530,Maharashtra,Kolhapur,19.35,75.31,8.8,12.1,PHC Kolhapur HQ,0
+27531,Maharashtra,Sangli,20.71,74.75,9.1,12.5,PHC Sangli HQ,0
+36532,Telangana,Adilabad,18.03,79.89,7.1,9.8,PHC Adilabad HQ,0
+36533,Telangana,Nizamabad,16.99,79.33,6.6,9.1,PHC Nizamabad HQ,0
+36534,Telangana,Karimnagar,18.35,78.77,8.9,12.3,PHC Karimnagar HQ,0
+36535,Telangana,Medak,17.31,78.21,7.0,9.6,PHC Medak HQ,0
+36536,Telangana,Hyderabad,18.67,80.05,23.1,31.8,PHC Hyderabad HQ,0
+36537,Telangana,Rangareddy,17.63,79.49,12.0,16.5,PHC Rangareddy HQ,0
+36538,Telangana,Mahbubnagar,18.99,78.93,6.6,9.1,PHC Mahbubnagar HQ,0
+36539,Telangana,Nalgonda,17.95,78.37,6.5,9.0,PHC Nalgonda HQ,0
+36540,Telangana,Warangal,16.91,77.81,7.4,10.2,PHC Warangal HQ,0
+36541,Telangana,Khammam,18.27,79.65,6.9,9.5,PHC Khammam HQ,0
+28542,Andhra Pradesh,Srikakulam,15.03,79.82,6.4,8.8,PHC Srikakulam HQ,0
+28543,Andhra Pradesh,Vizianagaram,16.39,79.26,7.1,9.8,PHC Vizianagaram HQ,0
+28544,Andhra Pradesh,Visakhapatnam,15.35,78.7,8.4,11.6,PHC Visakhapatnam HQ,0
+28545,Andhra Pradesh,East Godavari,16.71,80.54,6.8,9.3,PHC East Godavari HQ,0
+28546,Andhra Pradesh,West Godavari,15.67,79.98,8.6,11.9,PHC West Godavari HQ,0
+28547,Andhra Pradesh,Krishna,17.03,79.42,9.5,13.1,PHC Krishna HQ,0
+28548,Andhra Pradesh,Guntur,15.99,78.86,7.1,9.8,PHC Guntur HQ,0
+28549,Andhra Pradesh,Prakasam,14.95,80.7,7.0,9.7,PHC Prakasam HQ,0
+28550,Andhra Pradesh,Sri Potti Sriramulu Nellore,16.31,80.14,7.2,9.9,PHC Sri Potti Sriramulu Nellore HQ,0
+28551,Andhra Pradesh,Y.S.R.,15.27,79.58,8.7,12.1,PHC Y.S.R. HQ,0
+28552,Andhra Pradesh,Kurnool,16.63,79.02,9.1,12.5,PHC Kurnool HQ,0
+28553,Andhra Pradesh,Anantapur,15.59,80.86,7.1,9.8,PHC Anantapur HQ,0
+28554,Andhra Pradesh,Chittoor,16.95,80.3,7.0,9.6,PHC Chittoor HQ,0
+29555,Karnataka,Belgaum,15.31,75.71,7.1,9.8,PHC Belgaum HQ,0
+29556,Karnataka,Bagalkot,14.27,75.15,8.8,12.2,PHC Bagalkot HQ,0
+29557,Karnataka,Bijapur,15.63,74.59,8.0,11.1,PHC Bijapur HQ,0
+29558,Karnataka,Bidar,14.59,76.43,7.1,9.8,PHC Bidar HQ,0
+29559,Karnataka,Raichur,15.95,75.87,6.9,9.5,PHC Raichur HQ,0
+29560,Karnataka,Koppal,14.91,75.31,6.4,8.8,PHC Koppal HQ,0
+29561,Karnataka,Gadag,16.27,74.75,9.7,13.3,PHC Gadag HQ,0
+29562,Karnataka,Dharwad,15.23,76.59,11.4,15.8,PHC Dharwad HQ,0
+29563,Karnataka,Uttara Kannada,14.19,76.03,8.4,11.6,PHC Uttara Kannada HQ,0
+29564,Karnataka,Haveri,15.55,75.47,8.6,11.9,PHC Haveri HQ,0
+29565,Karnataka,Bellary,14.51,74.91,7.6,10.5,PHC Bellary HQ,0
+29566,Karnataka,Chitradurga,15.87,76.75,6.4,8.8,PHC Chitradurga HQ,0
+29567,Karnataka,Davanagere,14.83,76.19,7.5,10.4,PHC Davanagere HQ,0
+29568,Karnataka,Shimoga,16.19,75.63,9.2,12.6,PHC Shimoga HQ,0
+29569,Karnataka,Udupi,15.15,75.07,8.4,11.5,PHC Udupi HQ,0
+29570,Karnataka,Chikmagalur,14.11,74.51,8.6,11.8,PHC Chikmagalur HQ,0
+29571,Karnataka,Tumkur,15.47,76.35,6.7,9.2,PHC Tumkur HQ,0
+29572,Karnataka,Bangalore,14.43,75.79,18.7,25.8,PHC Bangalore HQ,0
+29573,Karnataka,Mandya,15.79,75.23,8.3,11.4,PHC Mandya HQ,0
+29574,Karnataka,Hassan,14.75,74.67,8.1,11.2,PHC Hassan HQ,0
+29575,Karnataka,Dakshina Kannada,16.11,76.51,9.7,13.4,PHC Dakshina Kannada HQ,0
+29576,Karnataka,Kodagu,15.07,75.95,8.3,11.4,PHC Kodagu HQ,0
+29577,Karnataka,Mysore,16.43,75.39,7.7,10.6,PHC Mysore HQ,0
+29578,Karnataka,Chamarajanagar,15.39,74.83,7.8,10.7,PHC Chamarajanagar HQ,0
+29579,Karnataka,Gulbarga,14.35,76.67,9.2,12.7,PHC Gulbarga HQ,0
+29580,Karnataka,Yadgir,15.71,76.11,8.2,11.3,PHC Yadgir HQ,0
+29581,Karnataka,Kolar,14.67,75.55,8.5,11.7,PHC Kolar HQ,0
+29582,Karnataka,Chikkaballapura,16.03,74.99,7.0,9.7,PHC Chikkaballapura HQ,0
+29583,Karnataka,Bangalore Rural,14.99,76.83,8.8,12.1,PHC Bangalore Rural HQ,0
+29584,Karnataka,Ramanagara,16.35,76.27,8.0,11.1,PHC Ramanagara HQ,0
+30585,Goa,North Goa,15.29,74.12,12.3,17.0,PHC North Goa HQ,0
+30586,Goa,South Goa,14.25,73.56,12.6,17.4,PHC South Goa HQ,0
+31587,Lakshadweep,Lakshadweep,10.88,71.52,10.0,13.8,PHC Lakshadweep HQ,0
+32588,Kerala,Kasaragod,10.13,76.99,9.2,12.7,PHC Kasaragod HQ,0
+32589,Kerala,Kannur,11.49,76.43,11.6,16.0,PHC Kannur HQ,0
+32590,Kerala,Wayanad,10.45,75.87,5.4,7.5,PHC Wayanad HQ,0
+32591,Kerala,Kozhikode,11.81,75.31,12.4,17.1,PHC Kozhikode HQ,0
+32592,Kerala,Malappuram,10.77,77.15,9.2,12.7,PHC Malappuram HQ,0
+32593,Kerala,Palakkad,9.73,76.59,7.6,10.5,PHC Palakkad HQ,0
+32594,Kerala,Thrissur,11.09,76.03,12.7,17.5,PHC Thrissur HQ,0
+32595,Kerala,Ernakulam,10.05,75.47,12.4,17.0,PHC Ernakulam HQ,0
+32596,Kerala,Idukki,11.41,77.31,6.8,9.3,PHC Idukki HQ,0
+32597,Kerala,Kottayam,10.37,76.75,8.4,11.5,PHC Kottayam HQ,0
+32598,Kerala,Alappuzha,11.73,76.19,10.1,13.9,PHC Alappuzha HQ,0
+32599,Kerala,Pathanamthitta,10.69,75.63,7.0,9.7,PHC Pathanamthitta HQ,0
+32600,Kerala,Kollam,9.65,75.07,9.4,13.0,PHC Kollam HQ,0
+32601,Kerala,Thiruvananthapuram,11.01,76.91,9.8,13.5,PHC Thiruvananthapuram HQ,0
+33602,Tamil Nadu,Thiruvallur,10.24,78.73,11.5,15.8,PHC Thiruvallur HQ,0
+33603,Tamil Nadu,Chennai,11.6,78.17,23.1,31.8,PHC Chennai HQ,0
+33604,Tamil Nadu,Kancheepuram,10.56,77.61,11.6,16.0,PHC Kancheepuram HQ,0
+33605,Tamil Nadu,Vellore,11.92,79.45,8.8,12.2,PHC Vellore HQ,0
+33606,Tamil Nadu,Tiruvannamalai,10.88,78.89,8.1,11.2,PHC Tiruvannamalai HQ,0
+33607,Tamil Nadu,Viluppuram,12.24,78.33,7.6,10.5,PHC Viluppuram HQ,0
+33608,Tamil Nadu,Salem,11.2,77.77,9.6,13.3,PHC Salem HQ,0
+33609,Tamil Nadu,Namakkal,10.16,79.61,9.4,13.0,PHC Namakkal HQ,0
+33610,Tamil Nadu,Erode,11.52,79.05,10.1,13.9,PHC Erode HQ,0
+33611,Tamil Nadu,The Nilgiris,10.48,78.49,10.5,14.4,PHC The Nilgiris HQ,0
+33612,Tamil Nadu,Dindigul,11.84,77.93,9.2,12.7,PHC Dindigul HQ,0
+33613,Tamil Nadu,Karur,10.8,79.77,9.4,12.9,PHC Karur HQ,0
+33614,Tamil Nadu,Tiruchirappalli,12.16,79.21,9.4,12.9,PHC Tiruchirappalli HQ,0
+33615,Tamil Nadu,Perambalur,11.12,78.65,8.4,11.5,PHC Perambalur HQ,0
+33616,Tamil Nadu,Ariyalur,10.08,78.09,7.5,10.3,PHC Ariyalur HQ,0
+33617,Tamil Nadu,Cuddalore,11.44,77.53,8.3,11.5,PHC Cuddalore HQ,0
+33618,Tamil Nadu,Nagapattinam,10.4,79.37,8.3,11.4,PHC Nagapattinam HQ,0
+33619,Tamil Nadu,Thiruvarur,11.76,78.81,7.9,10.9,PHC Thiruvarur HQ,0
+33620,Tamil Nadu,Thanjavur,10.72,78.25,8.5,11.7,PHC Thanjavur HQ,0
+33621,Tamil Nadu,Pudukkottai,12.08,77.69,8.2,11.3,PHC Pudukkottai HQ,0
+33622,Tamil Nadu,Sivaganga,11.04,79.53,8.4,11.6,PHC Sivaganga HQ,0
+33623,Tamil Nadu,Madurai,10.0,78.97,10.5,14.5,PHC Madurai HQ,0
+33624,Tamil Nadu,Theni,11.36,78.41,11.1,15.3,PHC Theni HQ,0
+33625,Tamil Nadu,Virudhunagar,10.32,77.85,10.0,13.8,PHC Virudhunagar HQ,0
+33626,Tamil Nadu,Ramanathapuram,11.68,79.69,8.1,11.1,PHC Ramanathapuram HQ,0
+33627,Tamil Nadu,Thoothukkudi,10.64,79.13,10.0,13.8,PHC Thoothukkudi HQ,0
+33628,Tamil Nadu,Tirunelveli,12.0,78.57,9.8,13.5,PHC Tirunelveli HQ,0
+33629,Tamil Nadu,Kanniyakumari,10.96,78.01,16.7,23.0,PHC Kanniyakumari HQ,0
+33630,Tamil Nadu,Dharmapuri,9.92,77.45,8.1,11.2,PHC Dharmapuri HQ,0
+33631,Tamil Nadu,Krishnagiri,11.28,79.29,8.1,11.1,PHC Krishnagiri HQ,0
+33632,Tamil Nadu,Coimbatore,10.24,78.73,13.8,19.0,PHC Coimbatore HQ,0
+33633,Tamil Nadu,Tiruppur,11.6,78.17,11.7,16.1,PHC Tiruppur HQ,0
+34634,Puducherry,Yanam,11.38,78.76,10.0,13.8,PHC Yanam HQ,0
+34635,Puducherry,PONDICHERRY,12.74,80.6,12.5,17.3,PHC PONDICHERRY HQ,0
+34636,Puducherry,Mahe,11.7,80.04,10.0,13.8,PHC Mahe HQ,0
+34637,Puducherry,Karaikal,13.06,79.48,12.2,16.8,PHC Karaikal HQ,0
+35638,Andaman & Nicobar Islands,Nicobars,11.82,91.77,10.0,13.8,PHC Nicobars HQ,0
+35639,Andaman & Nicobar Islands,North  AND Middle Andaman,10.78,93.61,12.5,17.3,PHC North  AND Middle Andaman HQ,0
+35640,Andaman & Nicobar Islands,South Andaman,12.14,93.05,13.3,18.4,PHC South Andaman HQ,0

@@ -1,0 +1,321 @@
+district_code,district_name,state_name,access_gap_index,agi_tier,problem_type,is_aspirational_district,population_2024_rural,doctors_to_moderate,phcs_to_moderate,cost_to_moderate_lakhs,cost_to_moderate_cr,citizens_protected_per_lakh_spent,cost_efficiency_rank
+35639,North  AND Middle Andaman,Andaman & Nicobar Islands,69.3,Critical,infra_critical,0,109744,1,0,12.0,0.12,9145.33,1
+12254,Tirap,Arunachal Pradesh,76.0,Critical,infra_critical,0,99196,1,0,12.0,0.12,8266.33,2
+12250,West Siang,Arunachal Pradesh,76.5,Critical,infra_critical,0,97380,1,0,12.0,0.12,8115.0,3
+12248,Papum Pare,Arunachal Pradesh,78.8,Critical,infra_critical,0,85120,1,0,12.0,0.12,7093.33,4
+12251,East Siang,Arunachal Pradesh,78.6,Critical,infra_critical,0,79883,1,0,12.0,0.12,6656.92,5
+12255,Lower Subansiri,Arunachal Pradesh,78.9,Critical,infra_critical,0,76768,1,0,12.0,0.12,6397.33,6
+12249,Upper Subansiri,Arunachal Pradesh,79.0,Critical,infra_critical,0,75692,1,0,12.0,0.12,6307.67,7
+12246,West Kameng,Arunachal Pradesh,78.8,Critical,infra_critical,0,74386,1,0,12.0,0.12,6198.83,8
+12247,East Kameng,Arunachal Pradesh,79.3,Critical,dual_critical,0,69365,1,0,12.0,0.12,5780.42,9
+7095,Central,Delhi,77.6,Critical,dual_critical,0,62132,1,0,12.0,0.12,5177.67,10
+13269,Kiphire,Nagaland,80.5,Critical,dual_critical,1,62030,1,0,12.0,0.12,5169.17,11
+12258,Lower Dibang Valley,Arunachal Pradesh,81.4,Critical,dual_critical,0,48762,1,0,12.0,0.12,4063.5,12
+12245,Tawang,Arunachal Pradesh,81.2,Critical,dual_critical,0,48754,1,0,12.0,0.12,4062.83,13
+13268,Longleng,Nagaland,80.9,Critical,dual_critical,0,44953,1,0,12.0,0.12,3746.08,14
+15282,Kolasib,Mizoram,80.8,Critical,dual_critical,0,41767,1,0,12.0,0.12,3480.58,15
+11241,North  District,Sikkim,79.5,Critical,dual_critical,0,40710,1,0,12.0,0.12,3392.5,16
+35638,Nicobars,Andaman & Nicobar Islands,71.3,Critical,staffing_critical,0,39360,1,0,12.0,0.12,3280.0,17
+15285,Serchhip,Mizoram,77.6,Critical,dual_critical,0,35741,1,0,12.0,0.12,2978.42,18
+15288,Saiha,Mizoram,77.2,Critical,staffing_critical,0,35443,1,0,12.0,0.12,2953.58,19
+2025,Lahul AND Spiti,Himachal Pradesh,75.3,Critical,staffing_critical,0,34660,1,0,12.0,0.12,2888.33,20
+12252,Upper Siang,Arunachal Pradesh,75.5,Critical,staffing_critical,0,33738,1,0,12.0,0.12,2811.5,21
+4055,Chandigarh,Chandigarh,74.4,Critical,staffing_critical,0,33307,1,0,12.0,0.12,2775.58,22
+26494,Diu,Dadra & Nagar Haveli and Daman & Diu,67.0,Critical,staffing_critical,0,30852,1,0,12.0,0.12,2571.0,23
+26495,Daman,Dadra & Nagar Haveli and Daman & Diu,72.0,Critical,staffing_critical,0,30706,1,0,12.0,0.12,2558.83,24
+7092,North East,Delhi,73.4,Critical,staffing_critical,0,25872,1,0,12.0,0.12,2156.0,25
+1010,Srinagar,Jammu & Kashmir,73.5,Critical,staffing_critical,0,24714,1,0,12.0,0.12,2059.5,26
+12260,Anjaw,Arunachal Pradesh,70.1,Critical,staffing_critical,0,23685,1,0,12.0,0.12,1973.75,27
+31587,Lakshadweep,Lakshadweep,64.3,Critical,staffing_critical,0,16961,1,0,12.0,0.12,1413.42,28
+7094,New Delhi,Delhi,69.3,Critical,staffing_critical,0,15151,1,0,12.0,0.12,1262.58,29
+10228,Sheikhpura,Bihar,71.7,Critical,infra_critical,1,643331,5,3,510.0,5.1,1261.43,30
+10210,Kishanganj,Bihar,66.5,Critical,infra_critical,1,1889286,15,9,1530.0,15.3,1234.83,31
+10231,Bhojpur,Bihar,62.1,Serious,infra_critical,0,2867888,20,14,2340.0,23.4,1225.59,32
+10234,Rohtas,Bihar,68.2,Critical,infra_critical,0,3088443,26,15,2562.0,25.62,1205.48,33
+18322,Kamrup Metropolitan,Assam,64.5,Critical,infra_critical,0,209472,2,1,174.0,1.74,1203.86,34
+10240,Arwal,Bihar,66.6,Critical,infra_critical,0,807923,6,4,672.0,6.72,1202.27,35
+10226,Munger,Bihar,66.0,Critical,infra_critical,0,1222043,10,6,1020.0,10.2,1198.08,36
+10225,Banka,Bihar,63.4,Serious,infra_critical,1,2414655,18,12,2016.0,20.16,1197.75,37
+10237,Nawada,Bihar,73.1,Critical,infra_critical,1,2454755,23,12,2076.0,20.76,1182.44,38
+10216,Muzaffarpur,Bihar,61.5,Serious,infra_critical,1,5303947,38,27,4506.0,45.06,1177.09,39
+7091,North,Delhi,70.2,Critical,staffing_critical,0,14061,1,0,12.0,0.12,1171.75,40
+9159,Farrukhabad,Uttar Pradesh,69.4,Critical,infra_critical,0,1767263,16,9,1542.0,15.42,1146.08,41
+10213,Madhepura,Bihar,72.0,Critical,infra_critical,0,2362123,22,12,2064.0,20.64,1144.44,42
+10222,Begusarai,Bihar,75.0,Critical,infra_critical,1,2980134,30,15,2610.0,26.1,1141.81,43
+10232,Buxar,Bihar,63.4,Serious,infra_critical,0,1889374,14,10,1668.0,16.68,1132.72,44
+10204,Purba Champaran,Bihar,69.6,Critical,infra_critical,0,5798754,52,30,5124.0,51.24,1131.69,45
+9177,Faizabad,Uttar Pradesh,56.3,Serious,infra_critical,0,2605462,17,14,2304.0,23.04,1130.84,46
+10219,Saran,Bihar,68.9,Critical,infra_critical,0,4413303,38,23,3906.0,39.06,1129.88,47
+10207,Madhubani,Bihar,74.6,Critical,infra_critical,0,5346115,57,27,4734.0,47.34,1129.3,48
+10208,Supaul,Bihar,60.8,Serious,infra_critical,0,2632244,20,14,2340.0,23.4,1124.89,49
+10223,Khagaria,Bihar,74.9,Critical,dual_critical,1,1954187,21,10,1752.0,17.52,1115.4,50
+10205,Sheohar,Bihar,72.4,Critical,infra_critical,0,775811,8,4,696.0,6.96,1114.67,51
+10235,Aurangabad,Bihar,70.4,Critical,infra_critical,0,2822337,27,15,2574.0,25.74,1096.48,52
+10217,Gopalganj,Bihar,63.8,Critical,infra_critical,0,2954098,25,16,2700.0,27.0,1094.11,53
+9147,Firozabad,Uttar Pradesh,59.6,Serious,infra_critical,0,1988144,14,11,1818.0,18.18,1093.59,54
+9201,Etah,Uttar Pradesh,58.8,Serious,infra_critical,0,1797381,12,10,1644.0,16.44,1093.3,55
+9171,Chitrakoot,Uttar Pradesh,63.1,Serious,infra_critical,1,1084828,8,6,996.0,9.96,1089.18,56
+9132,Saharanpur,Uttar Pradesh,56.7,Serious,infra_critical,0,2873422,20,16,2640.0,26.4,1088.42,57
+9198,Sant Ravidas Nagar (Bhadohi),Uttar Pradesh,69.4,Critical,infra_critical,0,1662135,16,9,1542.0,15.42,1077.91,58
+9144,Mahamaya Nagar,Uttar Pradesh,68.4,Critical,infra_critical,0,1472419,14,8,1368.0,13.68,1076.33,59
+9150,Bareilly,Uttar Pradesh,64.8,Critical,infra_critical,0,3442008,29,19,3198.0,31.98,1076.3,60
+9168,Hamirpur,Uttar Pradesh,72.7,Critical,infra_critical,0,1106351,11,6,1032.0,10.32,1072.05,61
+9139,Baghpat,Uttar Pradesh,56.9,Serious,infra_critical,0,1235859,9,7,1158.0,11.58,1067.24,62
+10229,Nalanda,Bihar,74.7,Critical,infra_critical,0,2970880,32,16,2784.0,27.84,1067.13,63
+10220,Vaishali,Bihar,70.4,Critical,infra_critical,0,4030933,41,22,3792.0,37.92,1063.01,64
+9186,Sant Kabir Nagar,Uttar Pradesh,56.8,Serious,infra_critical,0,1928210,14,11,1818.0,18.18,1060.62,65
+9165,Jalaun,Uttar Pradesh,63.6,Serious,infra_critical,0,1583233,12,9,1494.0,14.94,1059.73,66
+9180,Bahraich,Uttar Pradesh,61.6,Serious,infra_critical,1,3903781,32,22,3684.0,36.84,1059.66,67
+10211,Purnia,Bihar,68.8,Critical,infra_critical,1,3608395,34,20,3408.0,34.08,1058.8,68
+9174,Kaushambi,Uttar Pradesh,66.3,Critical,infra_critical,0,1791162,16,10,1692.0,16.92,1058.61,69
+9189,Kushinagar,Uttar Pradesh,64.0,Critical,infra_critical,0,4105820,36,23,3882.0,38.82,1057.66,70
+9195,Ghazipur,Uttar Pradesh,61.2,Serious,infra_critical,0,4054368,32,23,3834.0,38.34,1057.48,71
+9156,Unnao,Uttar Pradesh,62.2,Serious,infra_critical,0,3147760,24,18,2988.0,29.88,1053.47,72
+9138,Meerut,Uttar Pradesh,72.3,Critical,infra_critical,0,1991167,21,11,1902.0,19.02,1046.88,73
+10239,Jehanabad,Bihar,61.7,Serious,infra_critical,0,1210929,9,7,1158.0,11.58,1045.71,74
+10214,Saharsa,Bihar,74.8,Critical,infra_critical,0,2163283,23,12,2076.0,20.76,1042.04,75
+9153,Kheri,Uttar Pradesh,71.6,Critical,infra_critical,0,4287301,44,24,4128.0,41.28,1038.59,76
+9202,Kanshiram Nagar,Uttar Pradesh,60.2,Serious,infra_critical,0,1381124,11,8,1332.0,13.32,1036.88,77
+9162,Auraiya,Uttar Pradesh,59.0,Serious,infra_critical,0,1368094,10,8,1320.0,13.2,1036.43,78
+10238,Jamui,Bihar,76.3,Critical,dual_critical,1,1991339,23,11,1926.0,19.26,1033.92,79
+9135,Moradabad,Uttar Pradesh,66.5,Critical,infra_critical,0,3841115,35,22,3720.0,37.2,1032.56,80
+10233,Kaimur (Bhabua),Bihar,65.1,Critical,infra_critical,0,1923387,18,11,1866.0,18.66,1030.75,81
+9183,Gonda,Uttar Pradesh,69.0,Critical,infra_critical,0,3879232,39,22,3768.0,37.68,1029.52,82
+9187,Mahrajganj,Uttar Pradesh,59.0,Serious,infra_critical,0,3087218,26,18,3012.0,30.12,1024.97,83
+10209,Araria,Bihar,62.1,Serious,infra_critical,1,3262587,28,19,3186.0,31.86,1024.04,84
+9148,Mainpuri,Uttar Pradesh,59.7,Serious,infra_critical,0,1873436,15,11,1830.0,18.3,1023.74,85
+9141,Gautam Buddha Nagar,Uttar Pradesh,62.4,Serious,infra_critical,0,672848,5,4,660.0,6.6,1019.47,86
+10227,Lakhisarai,Bihar,71.0,Critical,infra_critical,0,1049803,11,6,1032.0,10.32,1017.25,87
+9192,Mau,Uttar Pradesh,71.9,Critical,infra_critical,0,2096232,22,12,2064.0,20.64,1015.62,88
+9169,Mahoba,Uttar Pradesh,71.5,Critical,infra_critical,0,857320,8,5,846.0,8.46,1013.38,89
+20348,Kodarma,Jharkhand,62.4,Serious,infra_critical,0,668631,5,4,660.0,6.6,1013.08,90
+9154,Sitapur,Uttar Pradesh,54.3,Serious,infra_critical,0,4814853,35,29,4770.0,47.7,1009.4,91
+20360,Hazaribagh,Jharkhand,67.9,Critical,infra_critical,1,1722979,18,10,1716.0,17.16,1004.07,92
+10236,Gaya,Bihar,71.9,Critical,infra_critical,1,4688415,52,27,4674.0,46.74,1003.08,93
+10224,Bhagalpur,Bihar,61.5,Serious,infra_critical,0,3009229,25,18,3000.0,30.0,1003.08,94
+9133,Muzaffarnagar,Uttar Pradesh,59.4,Serious,infra_critical,0,3506607,29,21,3498.0,34.98,1002.46,95
+9142,Bulandshahr,Uttar Pradesh,63.9,Critical,infra_critical,0,3189286,29,19,3198.0,31.98,997.28,96
+10218,Siwan,Bihar,64.8,Critical,infra_critical,0,3868012,36,23,3882.0,38.82,996.4,97
+10206,Sitamarhi,Bihar,72.0,Critical,dual_critical,1,3993570,47,23,4014.0,40.14,994.91,98
+23459,Ashoknagar,Madhya Pradesh,62.7,Serious,infra_critical,0,839983,8,5,846.0,8.46,992.89,99
+9163,Kanpur Dehat,Uttar Pradesh,58.7,Serious,infra_critical,0,1965032,15,12,1980.0,19.8,992.44,100
+9172,Fatehpur,Uttar Pradesh,62.3,Serious,infra_critical,1,2815592,24,17,2838.0,28.38,992.1,101
+9166,Jhansi,Uttar Pradesh,65.4,Critical,infra_critical,0,1492885,13,9,1506.0,15.06,991.29,102
+9151,Pilibhit,Uttar Pradesh,66.9,Critical,infra_critical,0,1993532,19,12,2028.0,20.28,983.0,103
+9178,Ambedkar Nagar,Uttar Pradesh,55.6,Serious,infra_critical,0,2585883,20,16,2640.0,26.4,979.5,104
+10230,Patna,Bihar,74.2,Critical,dual_critical,0,3931080,47,23,4014.0,40.14,979.34,105
+9181,Shrawasti,Uttar Pradesh,63.6,Serious,infra_critical,0,1316201,12,8,1344.0,13.44,979.32,106
+23444,Bhopal,Madhya Pradesh,58.0,Serious,infra_critical,0,487435,4,3,498.0,4.98,978.79,107
+9157,Lucknow,Uttar Pradesh,63.3,Serious,infra_critical,0,1812457,17,11,1854.0,18.54,977.59,108
+9193,Ballia,Uttar Pradesh,55.1,Serious,infra_critical,0,3542585,27,22,3624.0,36.24,977.53,109
+10221,Samastipur,Bihar,70.6,Critical,dual_critical,0,5059726,57,30,5184.0,51.84,976.03,110
+13267,Tuensang,Nagaland,68.8,Critical,infra_critical,0,169511,2,1,174.0,1.74,974.2,111
+9160,Kannauj,Uttar Pradesh,71.0,Critical,infra_critical,0,1654057,17,10,1704.0,17.04,970.69,112
+9164,Kanpur Nagar,Uttar Pradesh,61.3,Serious,infra_critical,0,1939783,17,12,2004.0,20.04,967.96,113
+10215,Darbhanga,Bihar,74.1,Critical,dual_critical,0,4410971,55,26,4560.0,45.6,967.32,114
+9145,Mathura,Uttar Pradesh,70.2,Critical,infra_critical,0,2160384,24,13,2238.0,22.38,965.32,115
+7098,South,Delhi,73.1,Critical,staffing_critical,0,11522,1,0,12.0,0.12,960.17,116
+9175,Allahabad,Uttar Pradesh,68.2,Critical,infra_critical,0,5712450,60,35,5970.0,59.7,956.86,117
+9199,Mirzapur,Uttar Pradesh,68.5,Critical,infra_critical,0,2605213,28,16,2736.0,27.36,952.2,118
+9190,Deoria,Uttar Pradesh,65.7,Critical,infra_critical,0,3392177,35,21,3570.0,35.7,950.19,119
+9196,Chandauli,Uttar Pradesh,62.7,Serious,infra_critical,1,2073403,20,13,2190.0,21.9,946.76,120
+9194,Jaunpur,Uttar Pradesh,57.2,Serious,infra_critical,0,5036685,44,32,5328.0,53.28,945.32,121
+9184,Siddharthnagar,Uttar Pradesh,68.3,Critical,infra_critical,1,2915322,32,18,3084.0,30.84,945.31,122
+9170,Banda,Uttar Pradesh,56.9,Serious,infra_critical,0,1859702,14,12,1968.0,19.68,944.97,123
+9136,Rampur,Uttar Pradesh,69.5,Critical,infra_critical,0,2090850,22,13,2214.0,22.14,944.38,124
+9152,Shahjahanpur,Uttar Pradesh,69.5,Critical,infra_critical,0,2909343,32,18,3084.0,30.84,943.37,125
+9182,Balrampur,Uttar Pradesh,66.3,Critical,infra_critical,1,2407557,26,15,2562.0,25.62,939.72,126
+9161,Etawah,Uttar Pradesh,71.9,Critical,dual_critical,0,1457862,17,9,1554.0,15.54,938.14,127
+9179,Sultanpur,Uttar Pradesh,55.9,Serious,infra_critical,0,4366321,38,28,4656.0,46.56,937.78,128
+9155,Hardoi,Uttar Pradesh,56.5,Serious,infra_critical,0,4320978,35,28,4620.0,46.2,935.28,129
+23420,Bhind,Madhya Pradesh,60.7,Serious,infra_critical,0,1556221,14,10,1668.0,16.68,932.99,130
+9167,Lalitpur,Uttar Pradesh,67.0,Critical,infra_critical,0,1272123,14,8,1368.0,13.68,929.91,131
+9140,Ghaziabad,Uttar Pradesh,60.3,Serious,infra_critical,0,1700888,15,11,1830.0,18.3,929.45,132
+9158,Rae Bareli,Uttar Pradesh,62.2,Serious,infra_critical,0,3757569,38,24,4056.0,40.56,926.42,133
+9188,Gorakhpur,Uttar Pradesh,62.4,Serious,infra_critical,0,4334005,42,28,4704.0,47.04,921.34,134
+9134,Bijnor,Uttar Pradesh,62.8,Serious,infra_critical,0,3377035,32,22,3684.0,36.84,916.68,135
+18315,Dima Hasao,Assam,65.8,Critical,infra_critical,0,159387,2,1,174.0,1.74,916.02,136
+9149,Budaun,Uttar Pradesh,62.3,Serious,infra_critical,0,3675442,35,24,4020.0,40.2,914.29,137
+9173,Pratapgarh,Uttar Pradesh,61.8,Serious,infra_critical,0,3692884,37,24,4044.0,40.44,913.18,138
+9191,Azamgarh,Uttar Pradesh,67.2,Critical,infra_critical,0,5155392,59,33,5658.0,56.58,911.17,139
+9197,Varanasi,Uttar Pradesh,66.7,Critical,infra_critical,0,2603864,27,17,2874.0,28.74,906.01,140
+9146,Agra,Uttar Pradesh,71.1,Critical,dual_critical,0,2959910,36,19,3282.0,32.82,901.86,141
+17295,South Garo Hills,Meghalaya,72.9,Critical,infra_critical,0,156300,2,1,174.0,1.74,898.28,142
+9143,Aligarh,Uttar Pradesh,66.9,Critical,infra_critical,0,3036310,32,20,3384.0,33.84,897.25,143
+9176,Bara Banki,Uttar Pradesh,68.8,Critical,dual_critical,0,3532932,41,23,3942.0,39.42,896.23,144
+20347,Chatra,Jharkhand,55.1,Serious,infra_critical,1,1178388,10,8,1320.0,13.2,892.72,145
+23435,Ujjain,Madhya Pradesh,58.5,Serious,infra_critical,0,1479282,14,10,1668.0,16.68,886.86,146
+9137,Jyotiba Phule Nagar,Uttar Pradesh,70.4,Critical,dual_critical,0,1668225,20,11,1890.0,18.9,882.66,147
+23436,Shajapur,Madhya Pradesh,59.1,Serious,adequate,0,1481984,15,10,1680.0,16.8,882.13,148
+12253,Changlang,Arunachal Pradesh,72.9,Critical,infra_critical,0,148729,2,1,174.0,1.74,854.76,149
+14273,Tamenglong,Manipur,63.5,Serious,infra_critical,0,138467,1,1,162.0,1.62,854.73,150
+18319,Bongaigaon,Assam,57.2,Serious,infra_critical,0,711225,7,5,834.0,8.34,852.79,151
+23445,Sehore,Madhya Pradesh,62.4,Serious,adequate,0,1303396,15,9,1530.0,15.3,851.89,152
+23442,Rajgarh,Madhya Pradesh,54.6,Serious,adequate,1,1547388,14,11,1818.0,18.18,851.15,153
+14280,Chandel,Manipur,71.0,Critical,infra_critical,1,147903,2,1,174.0,1.74,850.02,154
+18312,Jorhat,Assam,59.4,Serious,infra_critical,0,993416,10,7,1170.0,11.7,849.07,155
+13266,Phek,Nagaland,65.2,Critical,infra_critical,0,146215,2,1,174.0,1.74,840.32,156
+13264,Wokha,Nagaland,71.4,Critical,infra_critical,0,145799,2,1,174.0,1.74,837.93,157
+18303,Barpeta,Assam,54.3,Serious,infra_critical,1,1768740,15,13,2130.0,21.3,830.39,158
+23443,Vidisha,Madhya Pradesh,59.2,Serious,adequate,1,1373929,14,10,1668.0,16.68,823.7,159
+23421,Gwalior,Madhya Pradesh,62.8,Serious,infra_critical,0,955833,10,7,1170.0,11.7,816.95,160
+13262,Mokokchung,Nagaland,69.1,Critical,dual_critical,0,140416,2,1,174.0,1.74,806.99,161
+23452,Narsimhapur,Madhya Pradesh,59.9,Serious,adequate,0,1075501,12,8,1344.0,13.44,800.22,162
+8114,Jaisalmer,Rajasthan,66.9,Critical,infra_critical,1,676245,8,5,846.0,8.46,799.34,163
+23419,Morena,Madhya Pradesh,57.8,Serious,infra_critical,0,1834515,18,14,2316.0,23.16,792.1,164
+21381,Cuttack,Odisha,54.1,Serious,infra_critical,0,2207988,20,17,2790.0,27.9,791.39,165
+22415,Narayanpur,Chhattisgarh,59.9,Serious,staffing_critical,1,135543,2,1,174.0,1.74,778.98,166
+18323,Nalbari,Assam,63.3,Serious,adequate,0,793567,10,6,1020.0,10.2,778.01,167
+18304,Morigaon,Assam,56.9,Serious,infra_critical,0,1006978,10,8,1320.0,13.2,762.86,168
+21392,Subarnapur,Odisha,61.3,Serious,adequate,0,640086,8,5,846.0,8.46,756.6,169
+18313,Golaghat,Assam,58.1,Serious,infra_critical,0,1114188,11,9,1482.0,14.82,751.81,170
+12259,Lohit,Arunachal Pradesh,79.8,Critical,dual_critical,0,130485,2,1,174.0,1.74,749.91,171
+37004,Kargil,Ladakh,71.6,Critical,dual_critical,0,130362,2,1,174.0,1.74,749.21,172
+23422,Datia,Madhya Pradesh,64.8,Critical,staffing_critical,0,750292,10,6,1020.0,10.2,735.58,173
+13270,Kohima,Nagaland,60.8,Serious,infra_critical,0,119151,1,1,162.0,1.62,735.5,174
+21391,Baudh,Odisha,58.1,Serious,adequate,0,482006,5,4,660.0,6.6,730.31,175
+8099,Ganganagar,Rajasthan,55.2,Serious,adequate,0,1677406,17,14,2304.0,23.04,728.04,176
+18305,Nagaon,Assam,58.1,Serious,adequate,0,2781464,32,23,3834.0,38.34,725.47,177
+13263,Zunheboto,Nagaland,64.6,Critical,staffing_critical,0,125328,2,1,174.0,1.74,720.28,178
+34637,Karaikal,Puducherry,53.7,Serious,infra_critical,0,112949,1,1,162.0,1.62,697.22,179
+8106,Dhaulpur,Rajasthan,55.3,Serious,adequate,0,1142008,12,10,1644.0,16.44,694.65,180
+14277,Imphal West,Manipur,57.1,Serious,infra_critical,0,223004,2,2,324.0,3.24,688.28,181
+20354,Dhanbad,Jharkhand,63.9,Critical,infra_critical,0,1267117,17,11,1854.0,18.54,683.45,182
+20366,Gumla,Jharkhand,67.2,Critical,staffing_critical,1,1154516,19,10,1728.0,17.28,668.12,183
+10212,Katihar,Bihar,70.4,Critical,staffing_critical,1,3442913,62,30,5244.0,52.44,656.54,184
+17294,East Garo Hills,Meghalaya,67.8,Critical,infra_critical,0,325410,4,3,498.0,4.98,653.43,185
+10203,Pashchim Champaran,Bihar,69.2,Critical,staffing_critical,0,4369701,74,39,6738.0,67.38,648.52,186
+20367,Simdega,Jharkhand,68.9,Critical,staffing_critical,1,674460,12,6,1044.0,10.44,646.03,187
+12256,Kurung Kumey,Arunachal Pradesh,63.6,Serious,infra_critical,0,104232,1,1,162.0,1.62,643.41,188
+35640,South Andaman,Andaman & Nicobar Islands,56.9,Serious,infra_critical,0,103815,1,1,162.0,1.62,640.83,189
+20357,Purbi Singhbhum,Jharkhand,70.9,Critical,dual_critical,0,1206752,20,11,1890.0,18.9,638.49,190
+23448,Harda,Madhya Pradesh,56.8,Serious,staffing_critical,0,538919,8,5,846.0,8.46,637.02,191
+20363,Jamtara,Jharkhand,61.4,Serious,staffing_critical,0,854609,12,8,1344.0,13.44,635.87,192
+8113,Jodhpur,Rajasthan,59.1,Serious,infra_critical,0,2911158,32,28,4584.0,45.84,635.07,193
+13261,Mon,Nagaland,82.1,Critical,dual_critical,0,227259,5,2,360.0,3.6,631.27,194
+9200,Sonbhadra,Uttar Pradesh,58.5,Serious,adequate,1,1786468,24,17,2838.0,28.38,629.48,195
+20369,Saraikela-Kharsawan,Jharkhand,72.0,Critical,staffing_critical,0,981297,18,9,1566.0,15.66,626.63,196
+20351,Godda,Jharkhand,68.7,Critical,staffing_critical,1,1506626,26,14,2412.0,24.12,624.64,197
+23456,Seoni,Madhya Pradesh,53.5,Serious,staffing_critical,0,1463326,21,14,2352.0,23.52,622.16,198
+20352,Sahibganj,Jharkhand,72.1,Critical,staffing_critical,0,1193510,23,11,1926.0,19.26,619.68,199
+37003,Leh(Ladakh),Ladakh,64.3,Critical,infra_critical,0,100039,1,1,162.0,1.62,617.52,200
+23450,Katni,Madhya Pradesh,59.2,Serious,staffing_critical,0,1238575,19,12,2028.0,20.28,610.74,201
+20355,Bokaro,Jharkhand,65.8,Critical,staffing_critical,1,1229380,18,12,2016.0,20.16,609.81,202
+22402,Jashpur,Chhattisgarh,55.8,Serious,staffing_critical,0,922244,14,9,1518.0,15.18,607.54,203
+20349,Giridih,Jharkhand,63.0,Serious,staffing_critical,1,2684813,45,26,4440.0,44.4,604.69,204
+14276,Thoubal,Manipur,72.0,Critical,dual_critical,0,308095,5,3,510.0,5.1,604.11,205
+20346,Garhwa,Jharkhand,71.7,Critical,staffing_critical,1,1497444,33,14,2496.0,24.96,599.94,206
+23418,Sheopur,Madhya Pradesh,56.7,Serious,staffing_critical,0,708889,11,7,1182.0,11.82,599.74,207
+20364,Ranchi,Jharkhand,67.1,Critical,staffing_critical,1,2032345,34,20,3408.0,34.08,596.35,208
+23465,Alirajpur,Madhya Pradesh,57.2,Serious,staffing_critical,0,797229,12,8,1344.0,13.44,593.18,209
+20358,Palamu,Jharkhand,67.6,Critical,staffing_critical,1,2048578,38,20,3456.0,34.56,592.76,210
+23453,Dindori,Madhya Pradesh,64.9,Critical,staffing_critical,0,816982,15,8,1380.0,13.8,592.02,211
+23426,Panna,Madhya Pradesh,58.0,Serious,staffing_critical,0,1094453,17,11,1854.0,18.54,590.32,212
+20362,Dumka,Jharkhand,55.6,Serious,staffing_critical,1,1487075,23,15,2526.0,25.26,588.71,213
+17298,East Khasi Hills,Meghalaya,73.2,Critical,dual_critical,0,494310,8,5,846.0,8.46,584.29,214
+22411,Mahasamund,Chhattisgarh,54.8,Serious,staffing_critical,1,1089212,18,11,1866.0,18.66,583.71,215
+17296,West Khasi Hills,Meghalaya,75.0,Critical,dual_critical,0,399023,7,4,684.0,6.84,583.37,216
+23438,Dhar,Madhya Pradesh,63.4,Serious,staffing_critical,0,2117526,41,21,3642.0,36.42,581.42,217
+22416,Dakshin Bastar Dantewada,Chhattisgarh,53.7,Serious,staffing_critical,1,491633,8,5,846.0,8.46,581.13,218
+20361,Ramgarh,Jharkhand,75.7,Critical,staffing_critical,1,610488,13,6,1056.0,10.56,578.11,219
+7096,West,Delhi,73.0,Critical,staffing_critical,0,6929,1,0,12.0,0.12,577.42,220
+20359,Latehar,Jharkhand,66.4,Critical,staffing_critical,1,803237,16,8,1392.0,13.92,577.04,221
+15283,Aizawl,Mizoram,59.5,Serious,infra_critical,0,93107,1,1,162.0,1.62,574.73,222
+20356,Lohardaga,Jharkhand,59.6,Serious,staffing_critical,1,485607,8,5,846.0,8.46,574.0,223
+23429,Satna,Madhya Pradesh,63.9,Critical,staffing_critical,0,2165300,40,22,3780.0,37.8,572.83,224
+20353,Pakur,Jharkhand,68.3,Critical,staffing_critical,1,1007637,22,10,1764.0,17.64,571.22,225
+23423,Shivpuri,Madhya Pradesh,66.9,Critical,staffing_critical,0,1770069,34,18,3108.0,31.08,569.52,226
+22405,Janjgir - Champa,Chhattisgarh,58.4,Serious,staffing_critical,0,1662623,31,17,2922.0,29.22,569.0,227
+14274,Churachandpur,Manipur,69.8,Critical,dual_critical,0,289701,5,3,510.0,5.1,568.04,228
+20365,Khunti,Jharkhand,64.8,Critical,staffing_critical,1,585206,11,6,1032.0,10.32,567.06,229
+1009,Bandipore,Jammu & Kashmir,59.6,Serious,adequate,0,373512,5,4,660.0,6.6,565.93,230
+17297,Ribhoi,Meghalaya,75.7,Critical,dual_critical,1,285382,5,3,510.0,5.1,559.57,231
+20350,Deoghar,Jharkhand,64.4,Critical,staffing_critical,0,1446277,28,15,2586.0,25.86,559.27,232
+23439,Indore,Madhya Pradesh,57.4,Serious,adequate,0,1009096,14,11,1818.0,18.18,555.06,233
+22414,Bastar,Chhattisgarh,64.2,Critical,staffing_critical,1,1435464,29,15,2598.0,25.98,552.53,234
+20368,Pashchimi Singhbhum,Jharkhand,66.5,Critical,staffing_critical,0,1531991,32,16,2784.0,27.84,550.28,235
+23457,Balaghat,Madhya Pradesh,52.8,Serious,staffing_critical,0,1751812,29,19,3198.0,31.98,547.78,236
+23460,Shahdol,Madhya Pradesh,63.8,Critical,staffing_critical,0,1035281,20,11,1890.0,18.9,547.77,237
+23451,Jabalpur,Madhya Pradesh,64.4,Critical,staffing_critical,0,1300728,23,14,2376.0,23.76,547.44,238
+14279,Ukhrul,Manipur,75.3,Critical,dual_critical,0,182835,3,2,336.0,3.36,544.15,239
+23427,Sagar,Madhya Pradesh,58.0,Serious,staffing_critical,0,2104862,36,23,3882.0,38.82,542.21,240
+23430,Rewa,Madhya Pradesh,62.1,Serious,staffing_critical,0,2427736,50,26,4500.0,45.0,539.5,241
+23466,Khandwa (East Nimar),Madhya Pradesh,55.3,Serious,staffing_critical,1,1281367,23,14,2376.0,23.76,539.3,242
+23449,Hoshangabad,Madhya Pradesh,53.9,Serious,staffing_critical,0,999760,17,11,1854.0,18.54,539.24,243
+1021,Jammu,Jammu & Kashmir,64.2,Critical,staffing_critical,0,898807,14,10,1668.0,16.68,538.85,244
+21399,Malkangiri,Odisha,62.3,Serious,staffing_critical,1,642853,13,7,1206.0,12.06,533.05,245
+14272,Senapati,Manipur,59.7,Serious,staffing_critical,0,527392,8,6,996.0,9.96,529.51,246
+23434,Ratlam,Madhya Pradesh,54.6,Serious,staffing_critical,0,1257704,23,14,2376.0,23.76,529.34,247
+1016,Doda,Jammu & Kashmir,55.0,Serious,adequate,0,435091,6,5,822.0,8.22,529.31,248
+23461,Anuppur,Madhya Pradesh,65.1,Critical,staffing_critical,0,644140,14,7,1218.0,12.18,528.85,249
+18306,Sonitpur,Assam,60.3,Serious,staffing_critical,0,1979673,37,22,3744.0,37.44,528.76,250
+22417,Bijapur,Chhattisgarh,58.6,Serious,staffing_critical,1,262847,4,3,498.0,4.98,527.81,251
+13265,Dimapur,Nagaland,74.7,Critical,dual_critical,0,176555,3,2,336.0,3.36,525.46,252
+22404,Korba,Chhattisgarh,58.9,Serious,staffing_critical,1,893259,17,10,1704.0,17.04,524.21,253
+15284,Champhai,Mizoram,57.6,Serious,infra_critical,0,84830,1,1,162.0,1.62,523.64,254
+23428,Damoh,Madhya Pradesh,57.3,Serious,staffing_critical,1,1256309,25,14,2400.0,24.0,523.46,255
+18321,Kamrup,Assam,58.3,Serious,staffing_critical,0,1591190,29,18,3048.0,30.48,522.04,256
+21375,Kendujhar,Odisha,57.0,Serious,staffing_critical,0,1765960,32,20,3384.0,33.84,521.86,257
+13271,Peren,Nagaland,61.3,Serious,infra_critical,0,84196,1,1,162.0,1.62,519.73,258
+34634,Yanam,Puducherry,64.4,Critical,staffing_critical,0,6209,1,0,12.0,0.12,517.42,259
+17299,Jaintia Hills,Meghalaya,77.6,Critical,dual_critical,0,437728,8,5,846.0,8.46,517.41,260
+17293,West Garo Hills,Meghalaya,66.1,Critical,dual_critical,0,687660,11,8,1332.0,13.32,516.26,261
+1006,Rajouri,Jammu & Kashmir,64.6,Critical,staffing_critical,0,684048,11,8,1332.0,13.32,513.55,262
+23458,Guna,Madhya Pradesh,56.0,Serious,staffing_critical,1,1122644,21,13,2202.0,22.02,509.83,263
+22406,Bilaspur,Chhattisgarh,59.6,Serious,staffing_critical,0,2365207,50,27,4650.0,46.5,508.65,264
+12257,Dibang Valley,Arunachal Pradesh,69.7,Critical,staffing_critical,0,6102,1,0,12.0,0.12,508.5,265
+1018,Kishtwar,Jammu & Kashmir,62.5,Serious,infra_critical,0,247119,3,3,486.0,4.86,508.48,266
+23446,Raisen,Madhya Pradesh,59.9,Serious,staffing_critical,0,1244643,29,14,2448.0,24.48,508.43,267
+18320,Chirang,Assam,56.3,Serious,staffing_critical,0,515882,10,6,1020.0,10.2,505.77,268
+21384,Anugul,Odisha,60.0,Serious,staffing_critical,0,1199955,23,14,2376.0,23.76,505.03,269
+23437,Dewas,Madhya Pradesh,58.1,Serious,staffing_critical,0,1385629,29,16,2748.0,27.48,504.23,270
+23467,Burhanpur,Madhya Pradesh,58.4,Serious,staffing_critical,0,595469,11,7,1182.0,11.82,503.78,271
+22412,Dhamtari,Chhattisgarh,55.8,Serious,staffing_critical,0,764029,14,9,1518.0,15.18,503.31,272
+21390,Kandhamal,Odisha,57.1,Serious,staffing_critical,1,756299,13,9,1506.0,15.06,502.19,273
+22413,Uttar Bastar Kanker,Chhattisgarh,58.3,Serious,staffing_critical,1,778277,17,9,1554.0,15.54,500.82,274
+22407,Kabeerdham,Chhattisgarh,56.3,Serious,staffing_critical,0,869615,20,10,1740.0,17.4,499.78,275
+1005,Punch,Jammu & Kashmir,61.6,Serious,staffing_critical,0,495785,8,6,996.0,9.96,497.78,276
+1012,Pulwama,Jammu & Kashmir,60.7,Serious,adequate,0,566679,8,7,1146.0,11.46,494.48,277
+1001,Kupwara,Jammu & Kashmir,52.8,Serious,adequate,1,880447,11,11,1782.0,17.82,494.08,278
+21373,Debagarh,Odisha,54.1,Serious,staffing_critical,0,331863,6,4,672.0,6.72,493.84,279
+22410,Raipur,Chhattisgarh,52.8,Serious,staffing_critical,0,3053290,56,37,6222.0,62.22,490.72,280
+14275,Bishnupur,Manipur,79.1,Critical,dual_critical,0,170593,4,2,348.0,3.48,490.21,281
+1020,Reasi,Jammu & Kashmir,62.9,Serious,staffing_critical,0,323479,5,4,660.0,6.6,490.12,282
+18307,Lakhimpur,Assam,60.8,Serious,staffing_critical,0,1086801,23,13,2226.0,22.26,488.23,283
+15281,Mamit,Mizoram,60.0,Serious,infra_critical,1,79033,1,1,162.0,1.62,487.86,284
+8123,Rajsamand,Rajasthan,53.4,Serious,staffing_critical,0,1161034,24,14,2388.0,23.88,486.2,285
+5057,Chamoli,Uttarakhand,55.8,Serious,adequate,0,391903,5,5,810.0,8.1,483.83,286
+5066,Nainital,Uttarakhand,58.4,Serious,staffing_critical,0,704187,12,9,1494.0,14.94,471.34,287
+21376,Mayurbhanj,Odisha,55.6,Serious,staffing_critical,0,2643502,56,33,5622.0,56.22,470.21,288
+1017,Ramban,Jammu & Kashmir,56.2,Serious,adequate,0,309464,5,4,660.0,6.6,468.88,289
+1015,Kulgam,Jammu & Kashmir,69.3,Critical,staffing_critical,0,390013,7,5,834.0,8.34,467.64,290
+18314,Karbi Anglong,Assam,57.9,Serious,staffing_critical,0,951289,20,12,2040.0,20.4,466.32,291
+14278,Imphal East,Manipur,59.1,Serious,adequate,0,305527,5,4,660.0,6.6,462.92,292
+16292,North Tripura,Tripura,64.6,Critical,staffing_critical,0,611674,11,8,1332.0,13.32,459.21,293
+1002,Badgam,Jammu & Kashmir,53.9,Serious,adequate,0,747710,11,10,1632.0,16.32,458.16,294
+1019,Udhampur,Jammu & Kashmir,60.1,Serious,staffing_critical,0,521913,8,7,1146.0,11.46,455.42,295
+1022,Samba,Jammu & Kashmir,70.1,Critical,staffing_critical,0,305163,6,4,672.0,6.72,454.11,296
+16289,West Tripura,Tripura,57.3,Serious,staffing_critical,0,1113400,18,15,2466.0,24.66,451.5,297
+19337,North Twenty Four Parganas,West Bengal,53.2,Serious,staffing_critical,0,4857434,86,65,10782.0,107.82,450.51,298
+1007,Kathua,Jammu & Kashmir,67.2,Critical,staffing_critical,0,603600,12,8,1344.0,13.44,449.11,299
+16291,Dhalai,Tripura,64.2,Critical,staffing_critical,1,368854,6,5,822.0,8.22,448.73,300
+21374,Sundargarh,Odisha,54.1,Serious,staffing_critical,0,1507405,30,20,3360.0,33.6,448.63,301
+5064,Almora,Uttarakhand,54.8,Serious,adequate,0,657031,11,9,1482.0,14.82,443.34,302
+5060,Dehradun,Uttarakhand,62.1,Serious,staffing_critical,0,887946,17,12,2004.0,20.04,443.09,303
+8115,Barmer,Rajasthan,61.2,Serious,staffing_critical,0,2844279,62,38,6444.0,64.44,441.38,304
+5063,Bageshwar,Uttarakhand,53.6,Serious,adequate,0,285032,4,4,648.0,6.48,439.86,305
+1013,Shupiyan,Jammu & Kashmir,64.6,Critical,staffing_critical,0,288654,5,4,660.0,6.6,437.35,306
+21398,Koraput,Odisha,53.6,Serious,staffing_critical,1,1313357,27,18,3024.0,30.24,434.31,307
+1011,Ganderbal,Jammu & Kashmir,59.2,Serious,staffing_critical,0,284528,5,4,660.0,6.6,431.1,308
+1014,Anantnag,Jammu & Kashmir,64.7,Critical,staffing_critical,0,932819,19,13,2178.0,21.78,428.29,309
+5056,Uttarkashi,Uttarakhand,54.8,Serious,staffing_critical,0,348480,6,5,822.0,8.22,423.94,310
+5059,Tehri Garhwal,Uttarakhand,60.5,Serious,staffing_critical,1,630724,13,9,1506.0,15.06,418.81,311
+5061,Garhwal,Uttarakhand,63.2,Serious,staffing_critical,1,693052,14,10,1668.0,16.68,415.5,312
+16290,South Tripura,Tripura,59.9,Serious,staffing_critical,0,820541,15,12,1980.0,19.8,414.41,313
+5067,Udham Singh Nagar,Uttarakhand,60.6,Serious,staffing_critical,0,1222380,25,18,3000.0,30.0,407.46,314
+5058,Rudraprayag,Uttarakhand,58.2,Serious,staffing_critical,0,265943,5,4,660.0,6.6,402.94,315
+11243,South District,Sikkim,56.1,Serious,staffing_critical,0,127760,2,2,324.0,3.24,394.32,316
+5065,Champawat,Uttarakhand,59.2,Serious,staffing_critical,0,257466,5,4,660.0,6.6,390.1,317
+34636,Mahe,Puducherry,64.4,Critical,staffing_critical,0,4667,1,0,12.0,0.12,388.92,318
+5068,Hardwar,Uttarakhand,62.2,Serious,staffing_critical,0,1334087,29,21,3498.0,34.98,381.39,319
+7093,East,Delhi,72.3,Critical,staffing_critical,0,4243,1,0,12.0,0.12,353.58,320

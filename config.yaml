@@ -1,0 +1,207 @@
+# ============================================================
+# Rural Healthcare Access Gap Mapper - Configuration
+# ============================================================
+
+# Project metadata
+project:
+  name: "Rural Healthcare Access Gap Mapper"
+  version: "1.0.0"
+  description: "Ranked, visual, quantified list of most underserved districts in India for healthcare access"
+  author: "Hardik Choudhary"
+  prd_date: "2026-08"
+
+# Database
+database:
+  url: "sqlite:///data/rhagm.db"
+  driver: "sqlite"
+  name: "data/rhagm.db"
+  pool_size: 1
+
+# OSRM Routing Engine
+osrm:
+  enabled: false  # Docker not available - using Euclidean fallback with tortuosity
+  host: "localhost"
+  port: 5000
+  profile: "car"
+  timeout_seconds: 30
+  max_retries: 3
+  speed_assumptions:
+    motorway: 80
+    trunk: 70
+    primary: 60
+    secondary: 50
+    tertiary: 40
+    unclassified: 30
+    residential: 25
+    service: 15
+    track: 10
+    path: 5
+  tortuosity_factor: 1.4
+
+# State Selection for v1 (8 pilot states covering ~55% rural population)
+states:
+  pilot:
+    - code: "UP"
+      name: "Uttar Pradesh"
+      census_state_code: "09"
+      rhs_pdf_url: "https://data.gov.in/resource/rural-health-statistics-2022-23-uttar-pradesh"
+      priority: 1
+      expected_districts: 75
+    - code: "BR"
+      name: "Bihar"
+      census_state_code: "10"
+      rhs_pdf_url: "https://data.gov.in/resource/rural-health-statistics-2022-23-bihar"
+      priority: 1
+      expected_districts: 38
+    - code: "MP"
+      name: "Madhya Pradesh"
+      census_state_code: "23"
+      rhs_pdf_url: "https://data.gov.in/resource/rural-health-statistics-2022-23-madhya-pradesh"
+      priority: 1
+      expected_districts: 52
+    - code: "RJ"
+      name: "Rajasthan"
+      census_state_code: "08"
+      rhs_pdf_url: "https://data.gov.in/resource/rural-health-statistics-2022-23-rajasthan"
+      priority: 1
+      expected_districts: 33
+    - code: "WB"
+      name: "West Bengal"
+      census_state_code: "19"
+      rhs_pdf_url: "https://data.gov.in/resource/rural-health-statistics-2022-23-west-bengal"
+      priority: 2
+      expected_districts: 23
+    - code: "OD"
+      name: "Odisha"
+      census_state_code: "21"
+      rhs_pdf_url: "https://data.gov.in/resource/rural-health-statistics-2022-23-odisha"
+      priority: 2
+      expected_districts: 30
+    - code: "JH"
+      name: "Jharkhand"
+      census_state_code: "20"
+      rhs_pdf_url: "https://data.gov.in/resource/rural-health-statistics-2022-23-jharkhand"
+      priority: 2
+      expected_districts: 24
+    - code: "AS"
+      name: "Assam"
+      census_state_code: "18"
+      rhs_pdf_url: "https://data.gov.in/resource/rural-health-statistics-2022-23-assam"
+      priority: 2
+      expected_districts: 31
+
+  # Expansion states (Phase 2)
+  expansion:
+    - code: "MH"
+      name: "Maharashtra"
+    - code: "GJ"
+      name: "Gujarat"
+    - code: "KA"
+      name: "Karnataka"
+    - code: "AP"
+      name: "Andhra Pradesh"
+    - code: "TG"
+      name: "Telangana"
+    - code: "TN"
+      name: "Tamil Nadu"
+    - code: "KL"
+      name: "Kerala"
+    - code: "PB"
+      name: "Punjab"
+    - code: "HR"
+      name: "Haryana"
+    - code: "CT"
+      name: "Chhattisgarh"
+
+# AGI Computation Parameters
+agi:
+  weights:
+    doctor_gap: 0.30
+    phc_density: 0.25
+    travel_time: 0.20
+    vacancy_rate: 0.15
+    facility_quality: 0.10
+
+  # Normalization method: 'percentile' (robust) or 'minmax' (sensitive to outliers)
+  normalization: "percentile"
+
+  # Tier thresholds (percentile-based)
+  tier_thresholds:
+    critical: 80    # Top 20% = Critical
+    serious: 60     # 60-80% = Serious
+    moderate: 40    # 40-60% = Moderate
+    adequate: 0     # Bottom 40% = Adequate
+
+  # Problem classification thresholds (percentile)
+  problem_thresholds:
+    infra_critical: 70
+    staffing_critical: 70
+
+  # Population norms (IPHS)
+  population_norms:
+    phc_per_population_plains: 30000
+    phc_per_population_tribal_hilly: 20000
+    chc_per_population: 120000
+    sc_per_population_plains: 5000
+    sc_per_population_tribal_hilly: 3000
+    doctors_per_10k_population: 1.0
+
+# What-If Scenario Parameters
+what_if:
+  # Cost assumptions (Indian Rupees)
+  cost_per_doctor_per_year_lakhs: 10.0
+  cost_per_phc_setup_lakhs: 50.0
+  cost_per_chc_setup_lakhs: 200.0
+
+  # Marginal impact assumptions (AGI points reduced per unit added)
+  # These should be calibrated from sensitivity analysis
+  doctor_marginal_impact: 0.5    # AGI points per doctor added
+  phc_marginal_impact: 2.0       # AGI points per PHC added
+
+  # Target tiers for what-if
+  target_tiers:
+    - "Serious"
+    - "Moderate"
+    - "Adequate"
+
+# Data Quality Thresholds
+quality:
+  # Minimum match confidence for district name reconciliation
+  min_district_match_confidence: 0.85
+  
+  # Maximum allowed missingness per critical field
+  max_missing_pct:
+    phc_count: 0.05
+    sanctioned_doctors: 0.05
+    in_position_doctors: 0.05
+    travel_time_minutes: 0.10
+
+  # Outlier detection (IQR method)
+  outlier_iqr_multiplier: 1.5
+
+# Streamlit Dashboard
+streamlit:
+  page_title: "Rural Healthcare Access Gap Mapper"
+  page_icon: "🏥"
+  layout: "wide"
+  initial_sidebar_state: "expanded"
+  theme:
+    primaryColor: "#1f77b4"
+    backgroundColor: "#ffffff"
+    secondaryBackgroundColor: "#f0f2f6"
+    textColor: "#262730"
+    font: "sans serif"
+
+# Power BI
+powerbi:
+  dataset_name: "Rural Healthcare Access Gap Mapper"
+  default_mode: "DirectQuery"  # or "Import"
+  refresh_schedule: "0 6 * * *"  # Daily at 6 AM UTC
+
+# Logging
+logging:
+  level: "INFO"
+  format: "json"
+  file: "logs/rhagm.log"
+  max_bytes: 10485760  # 10MB
+  backup_count: 5

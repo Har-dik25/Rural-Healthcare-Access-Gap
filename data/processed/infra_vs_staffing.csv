@@ -1,0 +1,641 @@
+district_code,district_name,state_name,access_gap_index,agi_tier,infra_gap_index,staffing_gap_index,infra_tier,staffing_tier,problem_type,population_2024_rural,doctor_vacancy,phc_population_ratio,travel_time_minutes
+1001,Kupwara,Jammu & Kashmir,52.8,Serious,52.2,53.6,Serious,Serious,adequate,880447,15,35217.9,56.8
+1002,Badgam,Jammu & Kashmir,53.9,Serious,47.2,62.1,Serious,Serious,adequate,747710,15,32509.1,55.1
+37003,Leh(Ladakh),Ladakh,64.3,Critical,83.5,40.8,Critical,Moderate,infra_critical,100039,1,50019.5,78.7
+37004,Kargil,Ladakh,71.6,Critical,74.5,68.0,Critical,Critical,dual_critical,130362,2,43454.0,66.0
+1005,Punch,Jammu & Kashmir,61.6,Serious,52.9,72.2,Serious,Critical,staffing_critical,495785,11,35413.2,56.2
+1006,Rajouri,Jammu & Kashmir,64.6,Critical,57.7,73.0,Serious,Critical,staffing_critical,684048,15,38002.7,57.6
+1007,Kathua,Jammu & Kashmir,67.2,Critical,52.8,84.8,Serious,Critical,staffing_critical,603600,16,35505.9,58.0
+1008,Baramula,Jammu & Kashmir,50.0,Moderate,46.0,54.8,Serious,Serious,adequate,948723,17,32714.6,56.8
+1009,Bandipore,Jammu & Kashmir,59.6,Serious,63.7,54.5,Serious,Serious,adequate,373512,6,41501.3,63.6
+1010,Srinagar,Jammu & Kashmir,73.5,Critical,54.3,97.1,Serious,Critical,staffing_critical,24714,1,24714.0,120.0
+1011,Ganderbal,Jammu & Kashmir,59.2,Serious,53.6,66.0,Serious,Critical,staffing_critical,284528,6,35566.0,58.7
+1012,Pulwama,Jammu & Kashmir,60.7,Serious,57.5,64.7,Serious,Serious,adequate,566679,11,37778.6,58.9
+1013,Shupiyan,Jammu & Kashmir,64.6,Critical,54.1,77.4,Serious,Critical,staffing_critical,288654,7,36081.8,55.6
+1014,Anantnag,Jammu & Kashmir,64.7,Critical,50.0,82.7,Serious,Critical,staffing_critical,932819,25,33315.0,59.8
+1015,Kulgam,Jammu & Kashmir,69.3,Critical,60.8,79.7,Serious,Critical,staffing_critical,390013,9,39001.3,62.8
+1016,Doda,Jammu & Kashmir,55.0,Serious,53.2,57.2,Serious,Serious,adequate,435091,8,36257.6,56.3
+1017,Ramban,Jammu & Kashmir,56.2,Serious,52.0,61.3,Serious,Serious,adequate,309464,6,34384.9,54.1
+1018,Kishtwar,Jammu & Kashmir,62.5,Serious,66.5,57.6,Critical,Serious,infra_critical,247119,4,41186.5,59.7
+1019,Udhampur,Jammu & Kashmir,60.1,Serious,53.6,68.0,Serious,Critical,staffing_critical,521913,11,34794.2,58.6
+1020,Reasi,Jammu & Kashmir,62.9,Serious,57.4,69.6,Serious,Critical,staffing_critical,323479,7,35942.1,57.0
+1021,Jammu,Jammu & Kashmir,64.2,Critical,58.6,71.0,Serious,Critical,staffing_critical,898807,19,39078.6,78.6
+1022,Samba,Jammu & Kashmir,70.1,Critical,57.7,85.3,Serious,Critical,staffing_critical,305163,8,38145.4,60.8
+2023,Chamba,Himachal Pradesh,47.9,Moderate,38.7,59.1,Moderate,Serious,adequate,530617,11,24119.0,46.8
+2024,Kangra,Himachal Pradesh,33.8,Adequate,38.7,27.9,Moderate,Moderate,adequate,1555115,18,26812.3,49.2
+2025,Lahul AND Spiti,Himachal Pradesh,75.3,Critical,58.8,95.4,Serious,Critical,staffing_critical,34660,1,34660.0,54.1
+2026,Kullu,Himachal Pradesh,42.6,Moderate,39.0,46.9,Moderate,Moderate,adequate,428092,7,23782.9,47.5
+2027,Mandi,Himachal Pradesh,40.7,Moderate,39.9,41.8,Moderate,Moderate,adequate,1022675,15,26222.4,48.8
+2028,Hamirpur,Himachal Pradesh,41.4,Moderate,39.9,43.3,Moderate,Moderate,adequate,463392,7,25744.0,48.4
+2029,Una,Himachal Pradesh,45.0,Moderate,37.1,54.7,Moderate,Serious,adequate,516175,10,23462.5,46.9
+2030,Bilaspur,Himachal Pradesh,43.6,Moderate,42.0,45.7,Moderate,Moderate,adequate,388853,6,27775.2,50.3
+2031,Solan,Himachal Pradesh,35.1,Adequate,39.7,29.5,Moderate,Moderate,adequate,502889,6,25144.5,51.9
+2032,Sirmaur,Himachal Pradesh,38.0,Moderate,39.4,36.3,Moderate,Moderate,adequate,518086,7,23549.4,47.3
+2033,Shimla,Himachal Pradesh,39.5,Moderate,41.3,37.4,Moderate,Moderate,adequate,665386,9,26615.4,55.0
+2034,Kinnaur,Himachal Pradesh,42.2,Moderate,49.4,33.3,Serious,Moderate,adequate,92373,1,30791.0,51.0
+3035,Gurdaspur,Punjab,20.5,Adequate,28.3,10.9,Adequate,Adequate,adequate,1771061,13,36144.1,11.5
+3036,Kapurthala,Punjab,31.9,Adequate,48.6,11.6,Serious,Adequate,adequate,573188,4,44091.4,13.3
+3037,Jalandhar,Punjab,33.0,Adequate,48.6,13.8,Serious,Adequate,adequate,1136080,9,40574.3,14.9
+3038,Hoshiarpur,Punjab,24.4,Adequate,27.7,20.3,Adequate,Adequate,adequate,1350595,13,36502.6,11.0
+3039,Shahid Bhagat Singh Nagar,Punjab,27.2,Adequate,47.8,2.0,Serious,Adequate,adequate,537750,2,44812.5,12.0
+3040,Fatehgarh Sahib,Punjab,29.6,Adequate,50.4,4.1,Serious,Adequate,adequate,447869,2,44786.9,13.0
+3041,Ludhiana,Punjab,25.8,Adequate,43.0,4.7,Moderate,Adequate,adequate,1479949,8,36998.7,15.7
+3042,Moga,Punjab,26.6,Adequate,41.6,8.3,Moderate,Adequate,adequate,821321,5,43227.4,12.2
+3043,Firozpur,Punjab,23.3,Adequate,33.7,10.6,Moderate,Adequate,adequate,1562765,11,39069.1,12.0
+3044,Muktsar,Punjab,21.2,Adequate,28.7,12.0,Adequate,Adequate,adequate,667839,5,37102.2,11.9
+3045,Faridkot,Punjab,29.7,Adequate,44.4,11.8,Moderate,Adequate,adequate,431311,3,43131.1,13.2
+3046,Bathinda,Punjab,28.8,Adequate,36.1,19.8,Moderate,Adequate,adequate,945415,9,39392.3,12.8
+3047,Mansa,Punjab,16.4,Adequate,26.9,3.7,Adequate,Adequate,adequate,633592,3,37270.1,11.3
+3048,Patiala,Punjab,26.7,Adequate,46.5,2.6,Serious,Adequate,adequate,1217443,5,43480.1,13.8
+3049,Amritsar,Punjab,28.3,Adequate,47.4,4.9,Serious,Adequate,adequate,1152485,6,39740.9,15.6
+3050,Tarn Taran,Punjab,18.4,Adequate,26.0,9.2,Adequate,Adequate,adequate,1036190,7,37006.8,10.6
+3051,Rupnagar,Punjab,32.1,Adequate,48.0,12.7,Serious,Adequate,adequate,539606,4,44967.2,12.7
+3052,Sahibzada Ajit Singh Nagar,Punjab,36.5,Moderate,57.3,11.1,Serious,Adequate,adequate,444576,3,44457.6,16.8
+3053,Sangrur,Punjab,25.5,Adequate,32.0,17.6,Moderate,Adequate,adequate,1195836,11,37369.9,12.1
+3054,Barnala,Punjab,25.8,Adequate,43.4,4.1,Moderate,Adequate,adequate,432528,2,43252.8,13.0
+4055,Chandigarh,Chandigarh,74.4,Critical,56.4,96.5,Serious,Critical,staffing_critical,33307,1,33307.0,54.6
+5056,Uttarkashi,Uttarakhand,54.8,Serious,43.9,68.1,Moderate,Critical,staffing_critical,348480,8,29040.0,50.5
+5057,Chamoli,Uttarakhand,55.8,Serious,53.7,58.3,Serious,Serious,adequate,391903,7,35627.5,57.5
+5058,Rudraprayag,Uttarakhand,58.2,Serious,48.6,69.9,Serious,Critical,staffing_critical,265943,6,33242.9,53.0
+5059,Tehri Garhwal,Uttarakhand,60.5,Serious,44.2,80.4,Moderate,Critical,staffing_critical,630724,17,30034.5,52.3
+5060,Dehradun,Uttarakhand,62.1,Serious,47.9,79.6,Serious,Critical,staffing_critical,887946,22,34151.8,77.8
+5061,Garhwal,Uttarakhand,63.2,Serious,46.1,84.0,Serious,Critical,staffing_critical,693052,19,31502.4,53.8
+5062,Pithoragarh,Uttarakhand,49.5,Moderate,44.6,55.5,Moderate,Serious,adequate,482629,9,30164.3,53.0
+5063,Bageshwar,Uttarakhand,53.6,Serious,52.8,54.6,Serious,Serious,adequate,285032,5,35629.0,54.9
+5064,Almora,Uttarakhand,54.8,Serious,46.7,64.8,Serious,Serious,adequate,657031,14,31287.2,52.5
+5065,Champawat,Uttarakhand,59.2,Serious,49.1,71.5,Serious,Critical,staffing_critical,257466,6,32183.3,54.9
+5066,Nainital,Uttarakhand,58.4,Serious,47.9,71.4,Serious,Critical,staffing_critical,704187,16,33532.7,65.0
+5067,Udham Singh Nagar,Uttarakhand,60.6,Serious,44.4,80.4,Moderate,Critical,staffing_critical,1222380,33,30559.5,61.9
+5068,Hardwar,Uttarakhand,62.2,Serious,44.3,84.0,Moderate,Critical,staffing_critical,1334087,39,29001.9,61.8
+6069,Panchkula,Haryana,50.6,Moderate,65.7,32.2,Critical,Moderate,infra_critical,285123,3,57024.6,17.8
+6070,Ambala,Haryana,34.0,Adequate,53.2,10.6,Serious,Adequate,adequate,740035,5,46252.2,14.1
+6071,Yamunanagar,Haryana,31.1,Adequate,44.1,15.2,Moderate,Adequate,adequate,858278,7,42913.9,13.1
+6072,Kurukshetra,Haryana,35.0,Adequate,52.0,14.2,Serious,Adequate,adequate,793344,6,49584.0,13.1
+6073,Kaithal,Haryana,34.9,Adequate,46.4,20.8,Serious,Adequate,adequate,954118,9,45434.2,12.0
+6074,Karnal,Haryana,35.4,Moderate,37.7,32.5,Moderate,Moderate,adequate,1211995,14,41792.9,12.1
+6075,Panipat,Haryana,43.3,Moderate,60.5,22.3,Serious,Adequate,adequate,753397,7,50226.5,15.1
+6076,Sonipat,Haryana,44.0,Moderate,49.8,36.9,Serious,Moderate,adequate,1162547,14,46501.9,12.8
+6077,Jind,Haryana,25.2,Adequate,39.9,7.3,Moderate,Adequate,adequate,1189746,7,42490.9,11.6
+6078,Fatehabad,Haryana,30.3,Adequate,48.8,7.6,Serious,Adequate,adequate,872699,5,48483.3,12.2
+6079,Sirsa,Haryana,31.8,Adequate,45.2,15.5,Moderate,Adequate,adequate,1106466,9,46102.8,12.4
+6080,Hisar,Haryana,31.7,Adequate,40.5,20.9,Moderate,Adequate,adequate,1361442,13,42545.1,12.4
+6081,Bhiwani,Haryana,35.4,Moderate,48.9,18.8,Serious,Adequate,adequate,1507965,13,48644.0,12.2
+6082,Rohtak,Haryana,41.3,Moderate,54.7,24.9,Serious,Moderate,adequate,714188,7,47612.5,14.1
+6083,Jhajjar,Haryana,39.2,Moderate,41.0,37.0,Moderate,Moderate,adequate,824941,10,43417.9,11.9
+6084,Mahendragarh,Haryana,43.3,Moderate,51.8,32.9,Serious,Moderate,adequate,907772,10,50431.8,12.0
+6085,Rewari,Haryana,30.5,Adequate,47.8,9.3,Serious,Adequate,adequate,787786,5,46340.4,12.2
+6086,Gurgaon,Haryana,37.7,Moderate,60.8,9.4,Serious,Adequate,adequate,483150,3,43922.7,19.7
+6087,Mewat,Haryana,35.2,Adequate,52.3,14.2,Serious,Adequate,adequate,1076184,8,48917.5,11.8
+6088,Faridabad,Haryana,47.1,Moderate,64.3,26.0,Critical,Moderate,infra_critical,397571,4,49696.4,25.3
+6089,Palwal,Haryana,36.9,Moderate,42.9,29.6,Moderate,Moderate,adequate,918098,10,43719.0,11.9
+7090,North West,Delhi,37.6,Moderate,55.6,15.6,Serious,Adequate,adequate,254328,2,42388.0,41.5
+7091,North,Delhi,70.2,Critical,47.9,97.5,Serious,Critical,staffing_critical,14061,1,14061.0,50.1
+7092,North East,Delhi,73.4,Critical,54.1,97.0,Serious,Critical,staffing_critical,25872,1,25872.0,79.6
+7093,East,Delhi,72.3,Critical,51.2,98.1,Serious,Critical,staffing_critical,4243,1,4243.0,69.5
+7094,New Delhi,Delhi,69.3,Critical,46.3,97.4,Serious,Critical,staffing_critical,15151,1,15151.0,20.0
+7095,Central,Delhi,77.6,Critical,82.9,71.2,Critical,Critical,dual_critical,62132,1,62132.0,40.6
+7096,West,Delhi,73.0,Critical,52.8,97.7,Serious,Critical,staffing_critical,6929,1,6929.0,84.8
+7097,South West,Delhi,31.3,Adequate,49.8,8.7,Serious,Adequate,adequate,154047,1,38511.8,40.3
+7098,South,Delhi,73.1,Critical,53.0,97.6,Serious,Critical,staffing_critical,11522,1,11522.0,87.9
+8099,Ganganagar,Rajasthan,55.2,Serious,59.6,49.8,Serious,Serious,adequate,1677406,23,55913.5,13.6
+8100,Hanumangarh,Rajasthan,35.7,Moderate,52.4,15.2,Serious,Adequate,adequate,1671563,13,50653.4,12.3
+8101,Bikaner,Rajasthan,46.5,Moderate,66.9,21.5,Critical,Adequate,infra_critical,1798035,17,47316.7,18.6
+8102,Churu,Rajasthan,48.7,Moderate,69.5,23.2,Critical,Adequate,infra_critical,1716281,16,55363.9,19.1
+8103,Jhunjhunun,Rajasthan,45.6,Moderate,55.7,33.3,Serious,Moderate,adequate,1980253,22,50775.7,12.5
+8104,Alwar,Rajasthan,44.1,Moderate,16.5,77.9,Adequate,Critical,staffing_critical,3480099,89,31072.3,9.6
+8105,Bharatpur,Rajasthan,52.4,Moderate,59.2,44.0,Serious,Moderate,adequate,2417102,31,54934.1,12.8
+8106,Dhaulpur,Rajasthan,55.3,Serious,59.6,50.1,Serious,Serious,adequate,1142008,16,51909.5,12.5
+8107,Karauli,Rajasthan,50.2,Moderate,19.1,88.2,Adequate,Critical,staffing_critical,1471200,44,31302.1,9.4
+8108,Sawai Madhopur,Rajasthan,39.2,Moderate,30.3,50.0,Adequate,Serious,adequate,1284772,20,36707.8,10.4
+8109,Dausa,Rajasthan,37.9,Moderate,20.9,58.6,Adequate,Serious,adequate,1690444,32,33808.9,9.6
+8110,Jaipur,Rajasthan,45.6,Moderate,28.6,66.4,Adequate,Critical,staffing_critical,3478554,76,31338.3,13.0
+8111,Sikar,Rajasthan,46.6,Moderate,58.9,31.6,Serious,Moderate,adequate,2411404,26,54804.6,13.1
+8112,Nagaur,Rajasthan,48.4,Moderate,55.1,40.1,Serious,Moderate,adequate,3197981,40,50761.6,12.2
+8113,Jodhpur,Rajasthan,59.1,Serious,65.9,50.8,Critical,Serious,infra_critical,2911158,43,46954.2,18.2
+8114,Jaisalmer,Rajasthan,66.9,Critical,76.7,54.9,Critical,Serious,infra_critical,676245,10,56353.8,17.6
+8115,Barmer,Rajasthan,61.2,Serious,39.1,88.2,Moderate,Critical,staffing_critical,2844279,83,33462.1,13.0
+8116,Jalor,Rajasthan,35.6,Moderate,17.9,57.2,Adequate,Serious,adequate,1976425,37,31371.8,9.1
+8117,Sirohi,Rajasthan,42.0,Moderate,30.2,56.4,Adequate,Serious,adequate,966626,17,37177.9,10.6
+8118,Pali,Rajasthan,44.1,Moderate,54.3,31.7,Serious,Moderate,adequate,1929420,21,50774.2,12.3
+8119,Ajmer,Rajasthan,48.1,Moderate,55.4,39.1,Serious,Moderate,adequate,1862056,23,47745.0,13.7
+8120,Tonk,Rajasthan,49.5,Moderate,29.0,74.5,Adequate,Critical,staffing_critical,1344899,31,36348.6,10.4
+8121,Bundi,Rajasthan,48.8,Moderate,23.9,79.1,Adequate,Critical,staffing_critical,1058606,26,34148.6,10.1
+8122,Bhilwara,Rajasthan,48.5,Moderate,16.4,87.6,Adequate,Critical,staffing_critical,2275975,68,31610.8,9.7
+8123,Rajsamand,Rajasthan,53.4,Serious,25.8,87.1,Adequate,Critical,staffing_critical,1161034,32,36282.3,10.1
+8124,Dungarpur,Rajasthan,37.4,Moderate,21.9,56.4,Adequate,Serious,adequate,1524287,28,33873.0,9.3
+8125,Banswara,Rajasthan,39.9,Moderate,19.5,65.0,Adequate,Serious,adequate,1967450,42,31229.4,9.0
+8126,Chittaurgarh,Rajasthan,42.0,Moderate,24.7,63.2,Adequate,Serious,adequate,1498001,30,36536.6,10.3
+8127,Kota,Rajasthan,52.3,Moderate,36.0,72.4,Moderate,Critical,staffing_critical,928449,21,34387.0,14.3
+8128,Baran,Rajasthan,46.9,Moderate,18.5,81.5,Adequate,Critical,staffing_critical,1151022,31,31972.8,9.8
+8129,Jhalawar,Rajasthan,48.4,Moderate,23.2,79.1,Adequate,Critical,staffing_critical,1401254,34,35929.6,10.1
+8130,Udaipur,Rajasthan,50.9,Moderate,21.8,86.4,Adequate,Critical,staffing_critical,2900816,82,33342.7,10.0
+8131,Pratapgarh,Rajasthan,36.5,Moderate,21.1,55.3,Adequate,Serious,adequate,937359,17,32322.7,9.2
+9132,Saharanpur,Uttar Pradesh,56.7,Serious,79.5,28.9,Critical,Moderate,infra_critical,2873422,26,82097.8,16.7
+9133,Muzaffarnagar,Uttar Pradesh,59.4,Serious,75.9,39.1,Critical,Moderate,infra_critical,3506607,38,74608.7,15.8
+9134,Bijnor,Uttar Pradesh,62.8,Serious,73.2,50.1,Critical,Serious,infra_critical,3377035,43,70354.9,14.7
+9135,Moradabad,Uttar Pradesh,66.5,Critical,81.0,48.8,Critical,Serious,infra_critical,3841115,46,80023.2,16.8
+9136,Rampur,Uttar Pradesh,69.5,Critical,77.6,59.6,Critical,Serious,infra_critical,2090850,29,74673.2,15.4
+9137,Jyotiba Phule Nagar,Uttar Pradesh,70.4,Critical,74.5,65.5,Critical,Critical,dual_critical,1668225,26,69509.4,14.7
+9138,Meerut,Uttar Pradesh,72.3,Critical,80.0,62.9,Critical,Serious,infra_critical,1991167,28,82965.3,20.1
+9139,Baghpat,Uttar Pradesh,56.9,Serious,77.8,31.2,Critical,Moderate,infra_critical,1235859,12,77241.2,15.2
+9140,Ghaziabad,Uttar Pradesh,60.3,Serious,74.3,43.3,Critical,Moderate,infra_critical,1700888,20,70870.3,23.5
+9141,Gautam Buddha Nagar,Uttar Pradesh,62.4,Serious,81.8,38.6,Critical,Moderate,infra_critical,672848,7,84106.0,24.1
+9142,Bulandshahr,Uttar Pradesh,63.9,Critical,77.3,47.4,Critical,Moderate,infra_critical,3189286,38,74169.4,15.2
+9143,Aligarh,Uttar Pradesh,66.9,Critical,74.2,58.0,Critical,Serious,infra_critical,3036310,43,69007.0,15.4
+9144,Mahamaya Nagar,Uttar Pradesh,68.4,Critical,80.8,53.3,Critical,Serious,infra_critical,1472419,18,81801.1,15.7
+9145,Mathura,Uttar Pradesh,70.2,Critical,74.9,64.4,Critical,Serious,infra_critical,2160384,32,74496.0,15.8
+9146,Agra,Uttar Pradesh,71.1,Critical,72.5,69.5,Critical,Critical,dual_critical,2959910,48,70474.0,17.3
+9147,Firozabad,Uttar Pradesh,59.6,Serious,82.4,31.8,Critical,Moderate,infra_critical,1988144,19,82839.3,17.2
+9148,Mainpuri,Uttar Pradesh,59.7,Serious,77.6,37.8,Critical,Moderate,infra_critical,1873436,20,74937.4,14.5
+9149,Budaun,Uttar Pradesh,62.3,Serious,74.1,47.8,Critical,Moderate,infra_critical,3675442,46,69348.0,14.0
+9150,Bareilly,Uttar Pradesh,64.8,Critical,80.8,45.2,Critical,Moderate,infra_critical,3442008,39,80046.7,17.1
+9151,Pilibhit,Uttar Pradesh,66.9,Critical,78.9,52.2,Critical,Serious,infra_critical,1993532,25,76674.3,14.9
+9152,Shahjahanpur,Uttar Pradesh,69.5,Critical,74.8,63.1,Critical,Serious,infra_critical,2909343,43,70959.6,14.4
+9153,Kheri,Uttar Pradesh,71.6,Critical,80.4,60.8,Critical,Serious,infra_critical,4287301,59,80892.5,14.7
+9154,Sitapur,Uttar Pradesh,54.3,Serious,74.4,29.6,Critical,Moderate,infra_critical,4814853,46,74074.7,14.0
+9155,Hardoi,Uttar Pradesh,56.5,Serious,72.3,37.0,Critical,Moderate,infra_critical,4320978,47,69693.2,13.7
+9156,Unnao,Uttar Pradesh,62.2,Serious,82.5,37.3,Critical,Moderate,infra_critical,3147760,32,80711.8,15.0
+9157,Lucknow,Uttar Pradesh,63.3,Serious,75.8,48.1,Critical,Moderate,infra_critical,1812457,22,75519.0,23.3
+9158,Rae Bareli,Uttar Pradesh,62.2,Serious,67.8,55.4,Critical,Serious,infra_critical,3757569,51,69584.6,13.4
+9159,Farrukhabad,Uttar Pradesh,69.4,Critical,84.2,51.3,Critical,Serious,infra_critical,1767263,21,84155.4,15.9
+9160,Kannauj,Uttar Pradesh,71.0,Critical,79.3,60.9,Critical,Serious,infra_critical,1654057,23,75184.4,14.6
+9161,Etawah,Uttar Pradesh,71.9,Critical,75.7,67.4,Critical,Critical,dual_critical,1457862,23,72893.1,15.0
+9162,Auraiya,Uttar Pradesh,59.0,Serious,81.9,31.0,Critical,Moderate,infra_critical,1368094,13,80476.1,15.2
+9163,Kanpur Dehat,Uttar Pradesh,58.7,Serious,77.8,35.4,Critical,Moderate,infra_critical,1965032,20,75578.2,14.0
+9164,Kanpur Nagar,Uttar Pradesh,61.3,Serious,76.7,42.6,Critical,Moderate,infra_critical,1939783,22,71843.8,21.9
+9165,Jalaun,Uttar Pradesh,63.6,Serious,83.7,39.0,Critical,Moderate,infra_critical,1583233,16,83328.1,15.9
+9166,Jhansi,Uttar Pradesh,65.4,Critical,80.5,46.9,Critical,Moderate,infra_critical,1492885,17,78572.9,17.3
+9167,Lalitpur,Uttar Pradesh,67.0,Critical,72.1,60.8,Critical,Serious,infra_critical,1272123,18,70673.5,13.9
+9168,Hamirpur,Uttar Pradesh,72.7,Critical,86.0,56.5,Critical,Serious,infra_critical,1106351,14,85103.9,15.5
+9169,Mahoba,Uttar Pradesh,71.5,Critical,82.7,57.9,Critical,Serious,infra_critical,857320,11,77938.2,15.0
+9170,Banda,Uttar Pradesh,56.9,Serious,75.5,34.3,Critical,Moderate,infra_critical,1859702,19,71527.0,14.0
+9171,Chitrakoot,Uttar Pradesh,63.1,Serious,83.6,37.9,Critical,Moderate,infra_critical,1084828,11,83448.3,14.7
+9172,Fatehpur,Uttar Pradesh,62.3,Serious,77.7,43.4,Critical,Moderate,infra_critical,2815592,32,76097.1,14.2
+9173,Pratapgarh,Uttar Pradesh,61.8,Serious,69.0,53.1,Critical,Serious,infra_critical,3692884,49,69677.1,13.1
+9174,Kaushambi,Uttar Pradesh,66.3,Critical,80.8,48.6,Critical,Moderate,infra_critical,1791162,21,81416.5,14.3
+9175,Allahabad,Uttar Pradesh,68.2,Critical,74.9,60.1,Critical,Serious,infra_critical,5712450,80,74187.7,14.8
+9176,Bara Banki,Uttar Pradesh,68.8,Critical,71.0,66.0,Critical,Critical,dual_critical,3532932,55,69273.2,13.4
+9177,Faizabad,Uttar Pradesh,56.3,Serious,80.3,27.0,Critical,Moderate,infra_critical,2605462,23,81420.7,14.8
+9178,Ambedkar Nagar,Uttar Pradesh,55.6,Serious,73.9,33.3,Critical,Moderate,infra_critical,2585883,26,73882.4,13.9
+9179,Sultanpur,Uttar Pradesh,55.9,Serious,66.8,42.5,Critical,Moderate,infra_critical,4366321,51,69306.7,13.1
+9180,Bahraich,Uttar Pradesh,61.6,Serious,77.3,42.3,Critical,Moderate,infra_critical,3903781,43,79669.0,14.2
+9181,Shrawasti,Uttar Pradesh,63.6,Serious,75.1,49.6,Critical,Serious,infra_critical,1316201,16,77423.6,13.6
+9182,Balrampur,Uttar Pradesh,66.3,Critical,71.5,60.0,Critical,Serious,infra_critical,2407557,34,70810.5,13.4
+9183,Gonda,Uttar Pradesh,69.0,Critical,78.0,58.0,Critical,Serious,infra_critical,3879232,52,80817.3,14.2
+9184,Siddharthnagar,Uttar Pradesh,68.3,Critical,71.6,64.2,Critical,Serious,infra_critical,2915322,43,74751.8,13.6
+9185,Basti,Uttar Pradesh,52.6,Moderate,66.8,35.1,Critical,Moderate,infra_critical,2831145,30,69052.3,13.0
+9186,Sant Kabir Nagar,Uttar Pradesh,56.8,Serious,76.4,32.8,Critical,Moderate,infra_critical,1928210,19,80342.1,14.2
+9187,Mahrajganj,Uttar Pradesh,59.0,Serious,72.5,42.4,Critical,Moderate,infra_critical,3087218,35,75298.0,13.6
+9188,Gorakhpur,Uttar Pradesh,62.4,Serious,70.9,52.1,Critical,Serious,infra_critical,4334005,56,69903.3,14.2
+9189,Kushinagar,Uttar Pradesh,64.0,Critical,77.5,47.6,Critical,Moderate,infra_critical,4105820,48,80506.3,14.1
+9190,Deoria,Uttar Pradesh,65.7,Critical,72.1,57.9,Critical,Serious,infra_critical,3392177,46,73743.0,13.8
+9191,Azamgarh,Uttar Pradesh,67.2,Critical,69.6,64.2,Critical,Serious,infra_critical,5155392,79,69667.5,13.3
+9192,Mau,Uttar Pradesh,71.9,Critical,80.0,62.0,Critical,Serious,infra_critical,2096232,29,80624.3,15.5
+9193,Ballia,Uttar Pradesh,55.1,Serious,72.8,33.5,Critical,Moderate,infra_critical,3542585,36,73803.9,13.8
+9194,Jaunpur,Uttar Pradesh,57.2,Serious,70.3,41.2,Critical,Moderate,infra_critical,5036685,58,69954.0,13.3
+9195,Ghazipur,Uttar Pradesh,61.2,Serious,78.9,39.5,Critical,Moderate,infra_critical,4054368,43,79497.4,14.2
+9196,Chandauli,Uttar Pradesh,62.7,Serious,73.0,50.1,Critical,Serious,infra_critical,2073403,26,74050.1,14.0
+9197,Varanasi,Uttar Pradesh,66.7,Critical,74.4,57.3,Critical,Serious,infra_critical,2603864,36,70374.7,16.8
+9198,Sant Ravidas Nagar (Bhadohi),Uttar Pradesh,69.4,Critical,81.3,54.8,Critical,Serious,infra_critical,1662135,21,83106.8,14.9
+9199,Mirzapur,Uttar Pradesh,68.5,Critical,73.8,61.9,Critical,Serious,infra_critical,2605213,37,74434.7,14.2
+9200,Sonbhadra,Uttar Pradesh,58.5,Serious,55.0,62.9,Serious,Serious,adequate,1786468,32,47012.3,11.8
+9201,Etah,Uttar Pradesh,58.8,Serious,83.6,28.4,Critical,Moderate,infra_critical,1797381,16,81699.1,15.1
+9202,Kanshiram Nagar,Uttar Pradesh,60.2,Serious,80.2,35.6,Critical,Moderate,infra_critical,1381124,14,76729.1,15.0
+10203,Pashchim Champaran,Bihar,69.2,Critical,57.6,83.3,Serious,Critical,staffing_critical,4369701,99,50810.5,11.4
+10204,Purba Champaran,Bihar,69.6,Critical,83.8,52.3,Critical,Serious,infra_critical,5798754,69,87859.9,14.8
+10205,Sheohar,Bihar,72.4,Critical,83.6,58.7,Critical,Serious,infra_critical,775811,10,86201.2,14.4
+10206,Sitamarhi,Bihar,72.0,Critical,75.7,67.4,Critical,Critical,dual_critical,3993570,62,76799.4,13.6
+10207,Madhubani,Bihar,74.6,Critical,82.6,64.8,Critical,Serious,infra_critical,5346115,76,89101.9,14.5
+10208,Supaul,Bihar,60.8,Serious,80.2,37.1,Critical,Moderate,infra_critical,2632244,27,82257.6,14.0
+10209,Araria,Bihar,62.1,Serious,76.8,44.1,Critical,Moderate,infra_critical,3262587,37,77680.6,13.8
+10210,Kishanganj,Bihar,66.5,Critical,85.5,43.2,Critical,Moderate,infra_critical,1889286,20,89966.0,15.1
+10211,Purnia,Bihar,68.8,Critical,81.8,53.0,Critical,Serious,infra_critical,3608395,45,82009.0,14.5
+10212,Katihar,Bihar,70.4,Critical,57.2,86.6,Serious,Critical,staffing_critical,3442913,82,51386.8,11.4
+10213,Madhepura,Bihar,72.0,Critical,85.5,55.4,Critical,Serious,infra_critical,2362123,29,90850.9,14.8
+10214,Saharsa,Bihar,74.8,Critical,82.8,65.0,Critical,Serious,infra_critical,2163283,31,83203.2,14.4
+10215,Darbhanga,Bihar,74.1,Critical,76.5,71.2,Critical,Critical,dual_critical,4410971,73,76051.2,13.9
+10216,Muzaffarpur,Bihar,61.5,Serious,83.7,34.4,Critical,Moderate,infra_critical,5303947,51,88399.1,15.0
+10217,Gopalganj,Bihar,63.8,Critical,79.8,44.2,Critical,Moderate,infra_critical,2954098,33,82058.3,14.2
+10218,Siwan,Bihar,64.8,Critical,76.2,50.9,Critical,Serious,infra_critical,3868012,48,77360.2,13.7
+10219,Saran,Bihar,68.9,Critical,84.4,50.0,Critical,Serious,infra_critical,4413303,51,88266.1,15.0
+10220,Vaishali,Bihar,70.4,Critical,80.0,58.6,Critical,Serious,infra_critical,4030933,54,82263.9,14.2
+10221,Samastipur,Bihar,70.6,Critical,74.8,65.6,Critical,Critical,dual_critical,5059726,76,76662.5,13.5
+10222,Begusarai,Bihar,75.0,Critical,86.5,60.9,Critical,Serious,infra_critical,2980134,40,90307.1,16.0
+10223,Khagaria,Bihar,74.9,Critical,82.6,65.4,Critical,Critical,dual_critical,1954187,28,84964.7,14.3
+10224,Bhagalpur,Bihar,61.5,Serious,77.8,41.6,Critical,Moderate,infra_critical,3009229,33,77159.7,14.8
+10225,Banka,Bihar,63.4,Serious,83.2,39.1,Critical,Moderate,infra_critical,2414655,24,89431.7,14.6
+10226,Munger,Bihar,66.0,Critical,84.0,44.0,Critical,Moderate,infra_critical,1222043,13,87288.8,16.6
+10227,Lakhisarai,Bihar,71.0,Critical,81.1,58.7,Critical,Serious,infra_critical,1049803,14,80754.1,14.8
+10228,Sheikhpura,Bihar,71.7,Critical,88.5,51.0,Critical,Serious,infra_critical,643331,7,91904.4,16.0
+10229,Nalanda,Bihar,74.7,Critical,82.8,64.8,Critical,Serious,infra_critical,2970880,43,82524.4,15.0
+10230,Patna,Bihar,74.2,Critical,78.5,68.9,Critical,Critical,dual_critical,3931080,62,77080.0,18.0
+10231,Bhojpur,Bihar,62.1,Serious,86.5,32.3,Critical,Moderate,infra_critical,2867888,27,89621.5,15.5
+10232,Buxar,Bihar,63.4,Serious,84.1,38.2,Critical,Moderate,infra_critical,1889374,19,85880.6,14.8
+10233,Kaimur (Bhabua),Bihar,65.1,Critical,76.5,51.2,Critical,Serious,infra_critical,1923387,24,76935.5,13.6
+10234,Rohtas,Bihar,68.2,Critical,85.3,47.4,Critical,Moderate,infra_critical,3088443,34,90836.6,15.7
+10235,Aurangabad,Bihar,70.4,Critical,81.9,56.4,Critical,Serious,infra_critical,2822337,36,83009.9,14.5
+10236,Gaya,Bihar,71.9,Critical,78.2,64.1,Critical,Serious,infra_critical,4688415,69,76859.3,14.3
+10237,Nawada,Bihar,73.1,Critical,85.5,57.9,Critical,Serious,infra_critical,2454755,31,90916.9,15.2
+10238,Jamui,Bihar,76.3,Critical,82.4,68.7,Critical,Critical,dual_critical,1991339,31,82972.5,14.4
+10239,Jehanabad,Bihar,61.7,Serious,81.8,37.1,Critical,Moderate,infra_critical,1210929,12,80728.6,14.6
+10240,Arwal,Bihar,66.6,Critical,88.2,40.2,Critical,Moderate,infra_critical,807923,8,100990.4,15.7
+11241,North  District,Sikkim,79.5,Critical,70.7,90.2,Critical,Critical,dual_critical,40710,1,40710.0,63.7
+11242,West District,Sikkim,49.4,Moderate,37.7,63.8,Moderate,Serious,adequate,141503,3,28300.6,50.3
+11243,South District,Sikkim,56.1,Serious,43.2,71.8,Moderate,Critical,staffing_critical,127760,3,31940.0,58.4
+11244,East District,Sikkim,50.9,Moderate,43.4,60.0,Moderate,Serious,adequate,154022,3,30804.4,72.6
+12245,Tawang,Arunachal Pradesh,81.2,Critical,81.9,80.4,Critical,Critical,dual_critical,48754,1,48754.0,68.1
+12246,West Kameng,Arunachal Pradesh,78.8,Critical,92.1,62.7,Critical,Serious,infra_critical,74386,1,74386.0,88.3
+12247,East Kameng,Arunachal Pradesh,79.3,Critical,89.7,66.6,Critical,Critical,dual_critical,69365,1,69365.0,85.5
+12248,Papum Pare,Arunachal Pradesh,78.8,Critical,97.3,56.1,Critical,Serious,infra_critical,85120,1,85120.0,120.0
+12249,Upper Subansiri,Arunachal Pradesh,79.0,Critical,92.9,61.9,Critical,Serious,infra_critical,75692,1,75692.0,88.0
+12250,West Siang,Arunachal Pradesh,76.5,Critical,98.3,49.8,Critical,Serious,infra_critical,97380,1,97380.0,102.1
+12251,East Siang,Arunachal Pradesh,78.6,Critical,94.5,59.1,Critical,Serious,infra_critical,79883,1,79883.0,96.0
+12252,Upper Siang,Arunachal Pradesh,75.5,Critical,58.5,96.1,Serious,Critical,staffing_critical,33738,1,33738.0,57.3
+12253,Changlang,Arunachal Pradesh,72.9,Critical,81.9,61.8,Critical,Serious,infra_critical,148729,2,49576.3,67.7
+12254,Tirap,Arunachal Pradesh,76.0,Critical,98.4,48.6,Critical,Moderate,infra_critical,99196,1,99196.0,101.9
+12255,Lower Subansiri,Arunachal Pradesh,78.9,Critical,93.2,61.4,Critical,Serious,infra_critical,76768,1,76768.0,87.8
+12256,Kurung Kumey,Arunachal Pradesh,63.6,Serious,83.5,39.2,Critical,Moderate,infra_critical,104232,1,52116.0,65.4
+12257,Dibang Valley,Arunachal Pradesh,69.7,Critical,46.6,97.9,Serious,Critical,staffing_critical,6102,1,6102.0,27.3
+12258,Lower Dibang Valley,Arunachal Pradesh,81.4,Critical,82.3,80.3,Critical,Critical,dual_critical,48762,1,48762.0,70.8
+12259,Lohit,Arunachal Pradesh,79.8,Critical,88.9,68.8,Critical,Critical,dual_critical,130485,2,65242.5,82.2
+12260,Anjaw,Arunachal Pradesh,70.1,Critical,47.9,97.2,Serious,Critical,staffing_critical,23685,1,23685.0,44.3
+13261,Mon,Nagaland,82.1,Critical,74.1,91.8,Critical,Critical,dual_critical,227259,6,45451.8,68.2
+13262,Mokokchung,Nagaland,69.1,Critical,72.2,65.2,Critical,Critical,dual_critical,140416,2,46805.3,77.6
+13263,Zunheboto,Nagaland,64.6,Critical,60.2,70.0,Serious,Critical,staffing_critical,125328,2,41776.0,66.0
+13264,Wokha,Nagaland,71.4,Critical,78.1,63.2,Critical,Serious,infra_critical,145799,2,48599.7,71.7
+13265,Dimapur,Nagaland,74.7,Critical,71.5,78.6,Critical,Critical,dual_critical,176555,4,44138.8,93.8
+13266,Phek,Nagaland,65.2,Critical,67.0,63.0,Critical,Serious,infra_critical,146215,2,48738.3,71.1
+13267,Tuensang,Nagaland,68.8,Critical,79.6,55.7,Critical,Serious,infra_critical,169511,2,56503.7,78.0
+13268,Longleng,Nagaland,80.9,Critical,77.7,84.8,Critical,Critical,dual_critical,44953,1,44953.0,68.5
+13269,Kiphire,Nagaland,80.5,Critical,88.1,71.3,Critical,Critical,dual_critical,62030,1,62030.0,82.9
+13270,Kohima,Nagaland,60.8,Serious,82.0,35.0,Critical,Moderate,infra_critical,119151,1,59575.5,111.5
+13271,Peren,Nagaland,61.3,Serious,70.9,49.6,Critical,Serious,infra_critical,84196,1,42098.0,66.5
+14272,Senapati,Manipur,59.7,Serious,52.2,68.8,Serious,Critical,staffing_critical,527392,11,37670.9,56.4
+14273,Tamenglong,Manipur,63.5,Serious,89.1,32.1,Critical,Moderate,infra_critical,138467,1,69233.5,80.8
+14274,Churachandpur,Manipur,69.8,Critical,64.2,76.6,Critical,Critical,dual_critical,289701,6,41385.9,60.3
+14275,Bishnupur,Manipur,79.1,Critical,66.7,94.3,Critical,Critical,dual_critical,170593,5,42648.3,74.2
+14276,Thoubal,Manipur,72.0,Critical,70.2,74.1,Critical,Critical,dual_critical,308095,6,44013.6,74.8
+14277,Imphal West,Manipur,57.1,Serious,67.4,44.4,Critical,Moderate,infra_critical,223004,3,44600.8,98.1
+14278,Imphal East,Manipur,59.1,Serious,55.9,63.0,Serious,Serious,adequate,305527,6,38190.9,72.7
+14279,Ukhrul,Manipur,75.3,Critical,74.2,76.6,Critical,Critical,dual_critical,182835,4,45708.8,65.3
+14280,Chandel,Manipur,71.0,Critical,78.0,62.4,Critical,Serious,infra_critical,147903,2,49301.0,66.8
+15281,Mamit,Mizoram,60.0,Serious,66.0,52.8,Critical,Serious,infra_critical,79033,1,39516.5,63.3
+15282,Kolasib,Mizoram,80.8,Critical,74.4,88.5,Critical,Critical,dual_critical,41767,1,41767.0,88.3
+15283,Aizawl,Mizoram,59.5,Serious,71.9,44.3,Critical,Moderate,infra_critical,93107,1,46553.5,120.0
+15284,Champhai,Mizoram,57.6,Serious,64.3,49.4,Critical,Serious,infra_critical,84830,1,42415.0,76.4
+15285,Serchhip,Mizoram,77.6,Critical,63.8,94.5,Critical,Critical,dual_critical,35741,1,35741.0,77.6
+15286,Lunglei,Mizoram,41.8,Moderate,52.6,28.7,Serious,Moderate,adequate,101981,1,33993.7,70.7
+15287,Lawngtlai,Mizoram,46.1,Moderate,62.7,25.8,Serious,Moderate,adequate,108504,1,36168.0,60.4
+15288,Saiha,Mizoram,77.2,Critical,62.8,94.8,Serious,Critical,staffing_critical,35443,1,35443.0,72.5
+16289,West Tripura,Tripura,57.3,Serious,49.6,66.7,Serious,Critical,staffing_critical,1113400,24,33739.4,69.7
+16290,South Tripura,Tripura,59.9,Serious,47.2,75.4,Serious,Critical,staffing_critical,820541,20,31559.3,55.9
+16291,Dhalai,Tripura,64.2,Critical,57.3,72.6,Serious,Critical,staffing_critical,368854,8,36885.4,59.2
+16292,North Tripura,Tripura,64.6,Critical,52.7,79.1,Serious,Critical,staffing_critical,611674,15,33981.9,59.8
+17293,West Garo Hills,Meghalaya,66.1,Critical,64.8,67.6,Critical,Critical,dual_critical,687660,14,40450.6,59.3
+17294,East Garo Hills,Meghalaya,67.8,Critical,74.9,59.2,Critical,Serious,infra_critical,325410,5,46487.1,64.9
+17295,South Garo Hills,Meghalaya,72.9,Critical,83.6,59.8,Critical,Serious,infra_critical,156300,2,52100.0,66.4
+17296,West Khasi Hills,Meghalaya,75.0,Critical,70.2,80.7,Critical,Critical,dual_critical,399023,9,44335.9,62.9
+17297,Ribhoi,Meghalaya,75.7,Critical,72.6,79.4,Critical,Critical,dual_critical,285382,6,47563.7,63.3
+17298,East Khasi Hills,Meghalaya,73.2,Critical,66.1,81.9,Critical,Critical,dual_critical,494310,11,44937.3,83.5
+17299,Jaintia Hills,Meghalaya,77.6,Critical,67.7,89.6,Critical,Critical,dual_critical,437728,11,43772.8,60.6
+18300,Kokrajhar,Assam,46.6,Moderate,41.2,53.1,Moderate,Serious,adequate,954861,15,41515.7,10.4
+18301,Dhubri,Assam,47.0,Moderate,65.5,24.3,Critical,Moderate,infra_critical,2009695,19,57419.9,12.6
+18302,Goalpara,Assam,46.8,Moderate,28.5,69.3,Adequate,Critical,staffing_critical,1002544,22,35805.1,10.1
+18303,Barpeta,Assam,54.3,Serious,68.1,37.5,Critical,Moderate,infra_critical,1768740,20,63169.3,13.1
+18304,Morigaon,Assam,56.9,Serious,65.4,46.6,Critical,Moderate,infra_critical,1006978,13,59234.0,12.6
+18305,Nagaon,Assam,58.1,Serious,61.2,54.5,Serious,Serious,adequate,2781464,42,53489.7,12.4
+18306,Sonitpur,Assam,60.3,Serious,40.2,84.8,Moderate,Critical,staffing_critical,1979673,49,41243.2,10.6
+18307,Lakhimpur,Assam,60.8,Serious,35.9,91.2,Moderate,Critical,staffing_critical,1086801,31,38814.3,10.3
+18308,Dhemaji,Assam,42.6,Moderate,28.5,59.7,Adequate,Serious,adequate,742339,14,35349.5,9.6
+18309,Tinsukia,Assam,48.7,Moderate,67.7,25.5,Critical,Moderate,infra_critical,1179750,11,62092.1,14.1
+18310,Dibrugarh,Assam,52.5,Moderate,65.1,37.2,Critical,Moderate,infra_critical,1230240,14,58582.9,13.4
+18311,Sivasagar,Assam,52.1,Moderate,59.4,43.1,Serious,Moderate,adequate,1193175,15,54235.2,12.2
+18312,Jorhat,Assam,59.4,Serious,68.8,47.9,Critical,Moderate,infra_critical,993416,13,62088.5,13.9
+18313,Golaghat,Assam,58.1,Serious,64.0,51.0,Critical,Serious,infra_critical,1114188,15,58641.5,12.6
+18314,Karbi Anglong,Assam,57.9,Serious,32.7,88.6,Moderate,Critical,staffing_critical,951289,26,36588.0,10.2
+18315,Dima Hasao,Assam,65.8,Critical,71.8,58.5,Critical,Serious,infra_critical,159387,2,53129.0,14.2
+18316,Cachar,Assam,47.1,Moderate,63.5,27.2,Serious,Moderate,adequate,1611404,16,57550.1,13.2
+18317,Karimganj,Assam,49.3,Moderate,59.4,37.1,Serious,Moderate,adequate,1273936,15,53080.7,12.0
+18318,Hailakandi,Assam,51.1,Moderate,66.7,31.9,Critical,Moderate,infra_critical,697880,7,63443.6,13.0
+18319,Bongaigaon,Assam,57.2,Serious,67.7,44.4,Critical,Moderate,infra_critical,711225,9,59268.8,13.2
+18320,Chirang,Assam,56.3,Serious,33.3,84.4,Moderate,Critical,staffing_critical,515882,13,36848.7,9.9
+18321,Kamrup,Assam,58.3,Serious,38.6,82.4,Moderate,Critical,staffing_critical,1591190,38,40799.7,10.5
+18322,Kamrup Metropolitan,Assam,64.5,Critical,80.4,45.0,Critical,Moderate,infra_critical,209472,2,69824.0,34.4
+18323,Nalbari,Assam,63.3,Serious,62.0,64.9,Serious,Serious,adequate,793567,13,56683.4,12.5
+18324,Baksa,Assam,49.2,Moderate,43.7,55.9,Moderate,Serious,adequate,1094580,18,42099.2,10.2
+18325,Darrang,Assam,51.6,Moderate,65.9,34.1,Critical,Moderate,infra_critical,1007131,11,59243.0,12.4
+18326,Udalguri,Assam,48.5,Moderate,27.9,73.7,Adequate,Critical,staffing_critical,922277,21,35472.2,9.5
+19327,Darjiling,West Bengal,46.2,Moderate,35.7,59.1,Moderate,Serious,adequate,1238260,23,36419.4,12.4
+19328,Jalpaiguri,West Bengal,44.8,Moderate,26.1,67.6,Adequate,Critical,staffing_critical,3173536,69,33405.6,10.7
+19329,Koch Bihar,West Bengal,48.6,Moderate,53.5,42.7,Serious,Moderate,adequate,2884801,38,47291.8,11.4
+19330,Uttar Dinajpur,West Bengal,49.6,Moderate,29.6,74.1,Adequate,Critical,staffing_critical,3032131,70,36096.8,10.1
+19331,Dakshin Dinajpur,West Bengal,35.6,Moderate,24.3,49.4,Adequate,Serious,adequate,1630837,26,33975.8,9.9
+19332,Maldah,West Bengal,35.6,Moderate,19.4,55.4,Adequate,Serious,adequate,3962281,73,31199.1,9.4
+19333,Murshidabad,West Bengal,42.5,Moderate,61.7,19.1,Serious,Adequate,adequate,6605849,56,54146.3,12.8
+19334,Birbhum,West Bengal,40.3,Moderate,23.2,61.1,Adequate,Serious,adequate,3458274,68,33575.5,9.8
+19335,Barddhaman,West Bengal,44.1,Moderate,23.4,69.5,Adequate,Critical,staffing_critical,5425940,123,31183.6,11.2
+19336,Nadia,West Bengal,50.0,Moderate,64.5,32.1,Critical,Moderate,infra_critical,4136857,45,54432.3,13.9
+19337,North Twenty Four Parganas,West Bengal,53.2,Serious,36.5,73.7,Moderate,Critical,staffing_critical,4857434,115,33499.5,14.0
+19338,Hugli,West Bengal,48.3,Moderate,21.5,80.9,Adequate,Critical,staffing_critical,3830339,103,31141.0,11.3
+19339,Bankura,West Bengal,36.4,Moderate,27.5,47.3,Adequate,Moderate,adequate,3748120,57,36039.6,9.9
+19340,Puruliya,West Bengal,37.7,Moderate,24.6,53.8,Adequate,Serious,adequate,2917558,51,33535.1,9.8
+19341,Haora,West Bengal,47.1,Moderate,64.7,25.5,Critical,Moderate,infra_critical,1988412,20,47343.1,18.1
+19342,Kolkata,West Bengal,48.3,Moderate,67.2,25.1,Critical,Moderate,infra_critical,528480,5,58720.0,37.6
+19343,South Twenty Four Parganas,West Bengal,47.3,Moderate,59.2,32.8,Serious,Moderate,adequate,6737990,75,50283.5,13.1
+19344,Paschim Medinipur,West Bengal,43.1,Moderate,17.1,74.8,Adequate,Critical,staffing_critical,5913060,145,31121.4,9.4
+19345,Purba Medinipur,West Bengal,49.9,Moderate,59.2,38.6,Serious,Moderate,adequate,5114567,61,54410.3,12.4
+20346,Garhwa,Jharkhand,71.7,Critical,52.0,95.8,Serious,Critical,staffing_critical,1497444,44,46795.1,10.8
+20347,Chatra,Jharkhand,55.1,Serious,68.9,38.2,Critical,Moderate,infra_critical,1178388,13,65466.0,12.8
+20348,Kodarma,Jharkhand,62.4,Serious,81.7,38.8,Critical,Moderate,infra_critical,668631,7,83578.9,15.9
+20349,Giridih,Jharkhand,63.0,Serious,48.9,80.2,Serious,Critical,staffing_critical,2684813,60,46289.9,10.9
+20350,Deoghar,Jharkhand,64.4,Critical,44.4,88.9,Moderate,Critical,staffing_critical,1446277,37,43826.6,11.3
+20351,Godda,Jharkhand,68.7,Critical,55.3,85.2,Serious,Critical,staffing_critical,1506626,35,50220.9,11.1
+20352,Sahibganj,Jharkhand,72.1,Critical,56.6,90.9,Serious,Critical,staffing_critical,1193510,31,47740.4,11.4
+20353,Pakur,Jharkhand,68.3,Critical,46.4,95.1,Serious,Critical,staffing_critical,1007637,29,43810.3,10.5
+20354,Dhanbad,Jharkhand,63.9,Critical,64.5,63.2,Critical,Serious,infra_critical,1267117,22,50684.7,17.4
+20355,Bokaro,Jharkhand,65.8,Critical,62.2,70.1,Serious,Critical,staffing_critical,1229380,24,47283.8,15.0
+20356,Lohardaga,Jharkhand,59.6,Serious,46.4,75.6,Serious,Critical,staffing_critical,485607,10,44146.1,10.9
+20357,Purbi Singhbhum,Jharkhand,70.9,Critical,64.9,78.2,Critical,Critical,dual_critical,1206752,26,50281.3,16.4
+20358,Palamu,Jharkhand,67.6,Critical,52.4,86.2,Serious,Critical,staffing_critical,2048578,50,46558.6,11.2
+20359,Latehar,Jharkhand,66.4,Critical,46.4,90.8,Serious,Critical,staffing_critical,803237,21,44624.3,10.7
+20360,Hazaribagh,Jharkhand,67.9,Critical,73.2,61.4,Critical,Serious,infra_critical,1722979,24,74912.1,14.6
+20361,Ramgarh,Jharkhand,75.7,Critical,60.5,94.2,Serious,Critical,staffing_critical,610488,17,46960.6,14.4
+20362,Dumka,Jharkhand,55.6,Serious,44.2,69.5,Moderate,Critical,staffing_critical,1487075,30,43737.5,10.5
+20363,Jamtara,Jharkhand,61.4,Serious,55.3,68.8,Serious,Critical,staffing_critical,854609,16,50271.1,11.5
+20364,Ranchi,Jharkhand,67.1,Critical,57.5,78.8,Serious,Critical,staffing_critical,2032345,45,46189.7,13.7
+20365,Khunti,Jharkhand,64.8,Critical,48.5,84.8,Serious,Critical,staffing_critical,585206,14,45015.8,10.8
+20366,Gumla,Jharkhand,67.2,Critical,56.4,80.5,Serious,Critical,staffing_critical,1154516,25,50196.3,11.2
+20367,Simdega,Jharkhand,68.9,Critical,54.6,86.3,Serious,Critical,staffing_critical,674460,16,48175.7,11.0
+20368,Pashchimi Singhbhum,Jharkhand,66.5,Critical,44.3,93.6,Moderate,Critical,staffing_critical,1531991,43,43771.2,11.0
+20369,Saraikela-Kharsawan,Jharkhand,72.0,Critical,57.6,89.5,Serious,Critical,staffing_critical,981297,24,51647.2,12.6
+21370,Bargarh,Odisha,40.7,Moderate,28.4,55.8,Adequate,Serious,adequate,1523925,27,36283.9,10.0
+21371,Jharsuguda,Odisha,45.7,Moderate,34.8,58.9,Moderate,Serious,adequate,387327,7,35211.5,12.2
+21372,Sambalpur,Odisha,51.2,Moderate,41.6,62.9,Moderate,Serious,adequate,835537,16,39787.5,11.8
+21373,Debagarh,Odisha,54.1,Serious,32.9,80.0,Moderate,Critical,staffing_critical,331863,8,36873.7,9.9
+21374,Sundargarh,Odisha,54.1,Serious,30.6,82.8,Adequate,Critical,staffing_critical,1507405,40,33497.9,11.5
+21375,Kendujhar,Odisha,57.0,Serious,37.4,81.1,Moderate,Critical,staffing_critical,1765960,43,39243.6,10.6
+21376,Mayurbhanj,Odisha,55.6,Serious,28.5,88.7,Adequate,Critical,staffing_critical,2643502,74,35723.0,9.8
+21377,Baleshwar,Odisha,36.3,Moderate,20.7,55.5,Adequate,Serious,adequate,2341234,42,33446.2,9.7
+21378,Bhadrak,Odisha,43.4,Moderate,61.8,20.8,Serious,Adequate,adequate,1509219,13,58046.9,12.8
+21379,Kendrapara,Odisha,45.6,Moderate,56.7,32.0,Serious,Moderate,adequate,1563910,17,53927.9,11.9
+21380,Jagatsinghapur,Odisha,49.2,Moderate,57.2,39.5,Serious,Moderate,adequate,1145236,14,52056.2,12.1
+21381,Cuttack,Odisha,54.1,Serious,65.9,39.6,Critical,Moderate,infra_critical,2207988,26,58104.9,14.0
+21382,Jajapur,Odisha,52.0,Moderate,28.0,81.4,Adequate,Critical,staffing_critical,1919935,48,36225.2,9.9
+21383,Dhenkanal,Odisha,52.7,Moderate,24.3,87.5,Adequate,Critical,staffing_critical,1224875,35,34024.3,9.7
+21384,Anugul,Odisha,60.0,Serious,38.8,85.9,Moderate,Critical,staffing_critical,1199955,30,39998.5,11.0
+21385,Nayagarh,Odisha,40.8,Moderate,59.4,17.9,Serious,Adequate,adequate,1002350,8,55686.1,12.3
+21386,Khordha,Odisha,50.4,Moderate,68.0,28.9,Critical,Moderate,infra_critical,1244652,13,51860.5,16.3
+21387,Puri,Odisha,48.1,Moderate,62.5,30.5,Serious,Moderate,adequate,1652160,17,59005.7,13.1
+21388,Ganjam,Odisha,49.5,Moderate,60.1,36.6,Serious,Moderate,adequate,3171891,37,53760.9,13.0
+21389,Gajapati,Odisha,50.6,Moderate,28.5,77.6,Adequate,Critical,staffing_critical,575675,14,35979.7,10.1
+21390,Kandhamal,Odisha,57.1,Serious,40.4,77.5,Moderate,Critical,staffing_critical,756299,17,39805.2,10.4
+21391,Baudh,Odisha,58.1,Serious,61.8,53.7,Serious,Serious,adequate,482006,7,53556.2,11.8
+21392,Subarnapur,Odisha,61.3,Serious,59.5,63.5,Serious,Serious,adequate,640086,11,53340.5,12.0
+21393,Balangir,Odisha,43.3,Moderate,35.7,52.7,Moderate,Serious,adequate,1673558,27,38920.0,10.4
+21394,Nuapada,Odisha,43.8,Moderate,31.7,58.6,Moderate,Serious,adequate,660535,12,36696.4,9.8
+21395,Kalahandi,Odisha,45.3,Moderate,24.0,71.4,Adequate,Critical,staffing_critical,1668655,38,33373.1,9.4
+21396,Rayagada,Odisha,51.9,Moderate,40.3,66.0,Moderate,Critical,staffing_critical,919781,18,39990.5,10.9
+21397,Nabarangapur,Odisha,52.5,Moderate,29.8,80.2,Adequate,Critical,staffing_critical,1290051,32,35834.8,9.8
+21398,Koraput,Odisha,53.6,Serious,27.5,85.5,Adequate,Critical,staffing_critical,1313357,36,33675.8,10.0
+21399,Malkangiri,Odisha,62.3,Serious,41.0,88.3,Moderate,Critical,staffing_critical,642853,17,40178.3,10.4
+22400,Koriya,Chhattisgarh,52.2,Moderate,43.1,63.4,Moderate,Serious,adequate,526958,10,40535.2,12.0
+22401,Surguja,Chhattisgarh,48.0,Moderate,28.7,71.5,Adequate,Critical,staffing_critical,2502623,55,37352.6,10.0
+22402,Jashpur,Chhattisgarh,55.8,Serious,43.0,71.4,Moderate,Critical,staffing_critical,922244,19,43916.4,10.7
+22403,Raigarh,Chhattisgarh,52.5,Moderate,30.9,78.8,Adequate,Critical,staffing_critical,1498857,35,40509.6,10.7
+22404,Korba,Chhattisgarh,58.9,Serious,37.8,84.7,Moderate,Critical,staffing_critical,893259,22,38837.3,12.2
+22405,Janjgir - Champa,Chhattisgarh,58.4,Serious,35.4,86.5,Moderate,Critical,staffing_critical,1662623,41,43753.2,11.0
+22406,Bilaspur,Chhattisgarh,59.6,Serious,32.7,92.4,Moderate,Critical,staffing_critical,2365207,67,40088.3,11.3
+22407,Kabeerdham,Chhattisgarh,56.3,Serious,24.4,95.3,Adequate,Critical,staffing_critical,869615,27,37809.3,10.1
+22408,Rajnandgaon,Chhattisgarh,47.3,Moderate,37.4,59.4,Moderate,Serious,adequate,1472811,26,43318.0,11.3
+22409,Durg,Chhattisgarh,52.5,Moderate,38.3,70.0,Moderate,Critical,staffing_critical,2407430,51,40123.8,12.6
+22410,Raipur,Chhattisgarh,52.8,Serious,31.3,79.1,Moderate,Critical,staffing_critical,3053290,74,37235.2,11.8
+22411,Mahasamund,Chhattisgarh,54.8,Serious,36.9,76.7,Moderate,Critical,staffing_critical,1089212,24,43568.5,10.8
+22412,Dhamtari,Chhattisgarh,55.8,Serious,30.5,86.6,Adequate,Critical,staffing_critical,764029,19,40212.1,10.9
+22413,Uttar Bastar Kanker,Chhattisgarh,58.3,Serious,29.8,93.0,Adequate,Critical,staffing_critical,778277,23,38913.8,10.3
+22414,Bastar,Chhattisgarh,64.2,Critical,41.8,91.6,Moderate,Critical,staffing_critical,1435464,39,43498.9,11.0
+22415,Narayanpur,Chhattisgarh,59.9,Serious,54.5,66.6,Serious,Critical,staffing_critical,135543,2,45181.0,11.5
+22416,Dakshin Bastar Dantewada,Chhattisgarh,53.7,Serious,42.9,66.9,Moderate,Critical,staffing_critical,491633,10,40969.4,11.2
+22417,Bijapur,Chhattisgarh,58.6,Serious,49.0,70.3,Serious,Critical,staffing_critical,262847,5,43807.8,11.0
+23418,Sheopur,Madhya Pradesh,56.7,Serious,43.3,73.0,Moderate,Critical,staffing_critical,708889,15,44305.6,11.0
+23419,Morena,Madhya Pradesh,57.8,Serious,65.9,48.0,Critical,Moderate,infra_critical,1834515,24,59177.9,13.4
+23420,Bhind,Madhya Pradesh,60.7,Serious,75.0,43.3,Critical,Moderate,infra_critical,1556221,18,70737.3,14.8
+23421,Gwalior,Madhya Pradesh,62.8,Serious,68.8,55.5,Critical,Serious,infra_critical,955833,13,63722.2,19.6
+23422,Datia,Madhya Pradesh,64.8,Critical,62.0,68.2,Serious,Critical,staffing_critical,750292,13,57714.8,13.1
+23423,Shivpuri,Madhya Pradesh,66.9,Critical,48.3,89.8,Serious,Critical,staffing_critical,1770069,45,45386.4,11.2
+23424,Tikamgarh,Madhya Pradesh,48.6,Moderate,66.5,26.8,Critical,Moderate,infra_critical,1475662,14,64159.2,13.3
+23425,Chhatarpur,Madhya Pradesh,52.6,Moderate,63.6,39.1,Serious,Moderate,adequate,1704329,20,58770.0,13.1
+23426,Panna,Madhya Pradesh,58.0,Serious,48.4,69.8,Serious,Critical,staffing_critical,1094453,22,45602.2,10.9
+23427,Sagar,Madhya Pradesh,58.0,Serious,40.9,78.9,Moderate,Critical,staffing_critical,2104862,48,42097.2,11.6
+23428,Damoh,Madhya Pradesh,57.3,Serious,32.8,87.2,Moderate,Critical,staffing_critical,1256309,33,39259.7,10.6
+23429,Satna,Madhya Pradesh,63.9,Critical,46.2,85.6,Serious,Critical,staffing_critical,2165300,53,45110.4,11.5
+23430,Rewa,Madhya Pradesh,62.1,Serious,38.6,90.8,Moderate,Critical,staffing_critical,2427736,66,41857.5,10.7
+23431,Umaria,Madhya Pradesh,47.9,Moderate,37.2,61.0,Moderate,Serious,adequate,641909,12,40119.3,10.7
+23432,Neemuch,Madhya Pradesh,49.4,Moderate,70.7,23.4,Critical,Moderate,infra_critical,720020,6,72002.0,15.3
+23433,Mandsaur,Madhya Pradesh,50.3,Moderate,62.2,35.7,Serious,Moderate,adequate,1278070,14,63903.5,13.8
+23434,Ratlam,Madhya Pradesh,54.6,Serious,34.5,79.3,Moderate,Critical,staffing_critical,1257704,30,39303.3,11.3
+23435,Ujjain,Madhya Pradesh,58.5,Serious,68.7,45.9,Critical,Moderate,infra_critical,1479282,18,67240.1,16.0
+23436,Shajapur,Madhya Pradesh,59.1,Serious,63.2,54.0,Serious,Serious,adequate,1481984,20,64434.1,13.6
+23437,Dewas,Madhya Pradesh,58.1,Serious,31.3,90.9,Moderate,Critical,staffing_critical,1385629,38,39589.4,11.2
+23438,Dhar,Madhya Pradesh,63.4,Serious,41.9,89.6,Moderate,Critical,staffing_critical,2117526,54,45053.7,11.5
+23439,Indore,Madhya Pradesh,57.4,Serious,53.0,62.7,Serious,Serious,adequate,1009096,19,42045.7,19.7
+23440,Khargone (West Nimar),Madhya Pradesh,45.8,Moderate,26.9,68.9,Adequate,Critical,staffing_critical,1891533,40,39406.9,10.5
+23441,Barwani,Madhya Pradesh,52.6,Moderate,42.5,65.0,Moderate,Serious,adequate,1404711,26,45313.3,11.2
+23442,Rajgarh,Madhya Pradesh,54.6,Serious,63.4,43.9,Serious,Moderate,adequate,1547388,19,64474.5,13.5
+23443,Vidisha,Madhya Pradesh,59.2,Serious,63.5,53.9,Serious,Serious,adequate,1373929,19,59736.0,13.4
+23444,Bhopal,Madhya Pradesh,58.0,Serious,72.8,39.8,Critical,Moderate,infra_critical,487435,5,69633.6,31.0
+23445,Sehore,Madhya Pradesh,62.4,Serious,62.8,61.8,Serious,Serious,adequate,1303396,20,65169.8,13.6
+23446,Raisen,Madhya Pradesh,59.9,Serious,31.2,94.9,Moderate,Critical,staffing_critical,1244643,39,38895.1,10.9
+23447,Betul,Madhya Pradesh,52.2,Moderate,46.2,59.6,Serious,Serious,adequate,1497060,26,45365.5,11.6
+23448,Harda,Madhya Pradesh,56.8,Serious,45.7,70.4,Moderate,Critical,staffing_critical,538919,11,44909.9,11.6
+23449,Hoshangabad,Madhya Pradesh,53.9,Serious,37.7,73.8,Moderate,Critical,staffing_critical,999760,22,39990.4,11.9
+23450,Katni,Madhya Pradesh,59.2,Serious,48.5,72.2,Serious,Critical,staffing_critical,1238575,25,45873.1,11.6
+23451,Jabalpur,Madhya Pradesh,64.4,Critical,49.0,83.2,Serious,Critical,staffing_critical,1300728,31,41959.0,15.0
+23452,Narsimhapur,Madhya Pradesh,59.9,Serious,60.5,59.2,Serious,Serious,adequate,1075501,16,59750.1,13.1
+23453,Dindori,Madhya Pradesh,64.9,Critical,46.5,87.4,Serious,Critical,staffing_critical,816982,20,45387.9,10.5
+23454,Mandla,Madhya Pradesh,45.9,Moderate,36.9,56.9,Moderate,Serious,adequate,1127878,19,41773.3,10.5
+23455,Chhindwara,Madhya Pradesh,47.4,Moderate,31.4,67.1,Moderate,Critical,staffing_critical,1889445,39,39363.4,11.1
+23456,Seoni,Madhya Pradesh,53.5,Serious,43.1,66.1,Moderate,Critical,staffing_critical,1463326,28,45728.9,11.0
+23457,Balaghat,Madhya Pradesh,52.8,Serious,35.4,74.1,Moderate,Critical,staffing_critical,1751812,38,41709.8,10.7
+23458,Guna,Madhya Pradesh,56.0,Serious,33.2,83.8,Moderate,Critical,staffing_critical,1122644,28,38711.9,11.0
+23459,Ashoknagar,Madhya Pradesh,62.7,Serious,71.4,52.2,Critical,Serious,infra_critical,839983,11,69998.6,14.1
+23460,Shahdol,Madhya Pradesh,63.8,Critical,43.3,88.9,Moderate,Critical,staffing_critical,1035281,27,43136.7,11.2
+23461,Anuppur,Madhya Pradesh,65.1,Critical,41.7,93.7,Moderate,Critical,staffing_critical,644140,19,40258.8,11.5
+23462,Sidhi,Madhya Pradesh,51.3,Moderate,46.8,56.9,Serious,Serious,adequate,1237706,20,45841.0,10.9
+23463,Singrauli,Madhya Pradesh,52.1,Moderate,43.6,62.6,Moderate,Serious,adequate,1136481,21,42091.9,11.1
+23464,Jhabua,Madhya Pradesh,51.2,Moderate,31.8,75.0,Moderate,Critical,staffing_critical,1111791,25,39706.8,10.2
+23465,Alirajpur,Madhya Pradesh,57.2,Serious,45.8,71.2,Moderate,Critical,staffing_critical,797229,16,46895.8,11.0
+23466,Khandwa (East Nimar),Madhya Pradesh,55.3,Serious,33.8,81.5,Moderate,Critical,staffing_critical,1281367,30,41334.4,10.9
+23467,Burhanpur,Madhya Pradesh,58.4,Serious,34.4,87.6,Moderate,Critical,staffing_critical,595469,15,39697.9,12.0
+24468,Kachchh,Gujarat,40.4,Moderate,48.1,31.0,Serious,Moderate,adequate,1620587,18,45016.3,12.8
+24469,Banas Kantha,Gujarat,37.8,Moderate,10.5,71.0,Adequate,Critical,staffing_critical,3033891,73,27833.9,9.0
+24470,Patan,Gujarat,21.5,Adequate,31.0,9.9,Moderate,Adequate,adequate,1175454,8,39181.8,11.3
+24471,Mahesana,Gujarat,30.0,Adequate,44.9,11.8,Moderate,Adequate,adequate,1721765,12,45309.6,12.3
+24472,Sabar Kantha,Gujarat,27.6,Adequate,6.4,53.6,Adequate,Serious,adequate,2327886,43,27712.9,9.0
+24473,Gandhinagar,Gujarat,31.0,Adequate,41.6,18.1,Moderate,Adequate,adequate,895086,8,40685.7,13.4
+24474,Ahmadabad,Gujarat,40.6,Moderate,58.7,18.5,Serious,Adequate,adequate,1358923,12,45297.4,26.1
+24475,Surendranagar,Gujarat,35.4,Moderate,41.6,27.8,Moderate,Moderate,adequate,1401991,15,42484.6,12.3
+24476,Rajkot,Gujarat,42.6,Moderate,46.4,37.9,Serious,Moderate,adequate,1735690,22,39447.5,15.6
+24477,Jamnagar,Gujarat,33.3,Adequate,54.3,7.7,Serious,Adequate,adequate,1360546,8,45351.5,14.3
+24478,Porbandar,Gujarat,37.0,Moderate,54.2,16.1,Serious,Adequate,adequate,359070,3,44883.8,14.4
+24479,Junagadh,Gujarat,25.4,Adequate,33.7,15.2,Moderate,Adequate,adequate,2026003,17,38961.6,12.2
+24480,Amreli,Gujarat,31.3,Adequate,42.9,17.1,Moderate,Adequate,adequate,1293560,11,44605.5,12.2
+24481,Bhavnagar,Gujarat,32.7,Adequate,44.3,18.5,Moderate,Adequate,adequate,1757848,16,41853.5,13.9
+24482,Anand,Gujarat,30.7,Adequate,31.9,29.2,Moderate,Moderate,adequate,1629770,18,38804.0,11.9
+24483,Kheda,Gujarat,37.1,Moderate,45.1,27.4,Moderate,Moderate,adequate,2000823,21,45473.3,12.2
+24484,Panch Mahals,Gujarat,35.7,Moderate,8.3,69.3,Adequate,Critical,staffing_critical,2288635,54,27910.2,9.1
+24485,Dohad,Gujarat,25.2,Adequate,8.2,45.9,Adequate,Moderate,adequate,2144438,34,25836.6,8.5
+24486,Vadodara,Gujarat,33.0,Adequate,23.2,44.9,Adequate,Moderate,adequate,2155841,33,29942.2,12.8
+24487,Narmada,Gujarat,27.6,Adequate,9.4,49.7,Adequate,Serious,adequate,596168,10,28389.0,8.9
+24488,Bharuch,Gujarat,30.1,Adequate,8.6,56.4,Adequate,Serious,adequate,1134575,22,26385.5,10.1
+24489,The Dangs,Gujarat,36.9,Moderate,20.6,56.8,Adequate,Serious,adequate,233950,4,33421.4,9.6
+24490,Navsari,Gujarat,34.3,Adequate,10.7,63.3,Adequate,Serious,adequate,1020297,22,27575.6,10.1
+24491,Valsad,Gujarat,40.4,Moderate,14.8,71.7,Adequate,Critical,staffing_critical,1053091,26,26327.3,11.0
+24492,Surat,Gujarat,50.2,Moderate,35.9,67.8,Moderate,Critical,staffing_critical,1388208,31,30178.4,19.3
+24493,Tapi,Gujarat,26.2,Adequate,9.9,46.2,Adequate,Moderate,adequate,832781,13,28716.6,8.9
+26494,Diu,Dadra & Nagar Haveli and Daman & Diu,67.0,Critical,42.6,96.8,Moderate,Critical,staffing_critical,30852,1,30852.0,13.8
+26495,Daman,Dadra & Nagar Haveli and Daman & Diu,72.0,Critical,51.6,96.9,Serious,Critical,staffing_critical,30706,1,30706.0,23.3
+26496,Dadra AND Nagar Haveli,Dadra & Nagar Haveli and Daman & Diu,46.1,Moderate,39.0,54.9,Moderate,Serious,adequate,173844,3,34768.8,13.9
+27497,Nandurbar,Maharashtra,34.3,Adequate,10.8,63.0,Adequate,Serious,adequate,1573988,34,27137.7,9.0
+27498,Dhule,Maharashtra,35.0,Adequate,13.6,61.1,Adequate,Serious,adequate,1721931,35,31307.8,10.3
+27499,Jalgaon,Maharashtra,36.9,Moderate,10.4,69.2,Adequate,Critical,staffing_critical,3339460,77,29038.8,10.2
+27500,Buldana,Maharashtra,21.1,Adequate,32.5,7.3,Moderate,Adequate,adequate,2370371,14,40175.8,11.1
+27501,Akola,Maharashtra,33.9,Adequate,53.9,9.4,Serious,Adequate,adequate,1285795,8,47622.0,13.8
+27502,Washim,Maharashtra,29.5,Adequate,41.9,14.3,Moderate,Adequate,adequate,1153870,9,44379.6,11.4
+27503,Amravati,Maharashtra,30.1,Adequate,7.8,57.4,Adequate,Serious,adequate,2180857,43,26924.2,10.0
+27504,Wardha,Maharashtra,35.0,Adequate,48.6,18.4,Serious,Adequate,adequate,1042127,9,47369.4,12.9
+27505,Nagpur,Maharashtra,43.9,Moderate,29.4,61.6,Adequate,Serious,adequate,1777435,37,29138.3,14.7
+27506,Bhandara,Maharashtra,36.4,Moderate,38.4,33.9,Moderate,Moderate,adequate,1108760,13,42644.6,11.4
+27507,Gondiya,Maharashtra,39.3,Moderate,16.3,67.4,Adequate,Critical,staffing_critical,1268801,28,31720.0,9.7
+27508,Gadchiroli,Maharashtra,27.4,Adequate,14.9,42.6,Adequate,Moderate,adequate,1104359,16,29062.1,8.9
+27509,Chandrapur,Maharashtra,28.3,Adequate,11.6,48.6,Adequate,Moderate,adequate,1685410,28,27184.0,10.0
+27510,Yavatmal,Maharashtra,29.8,Adequate,15.0,47.9,Adequate,Moderate,adequate,2535177,40,31298.5,9.8
+27511,Nanded,Maharashtra,31.3,Adequate,12.2,54.7,Adequate,Serious,adequate,2804750,52,28914.9,9.9
+27512,Hingoli,Maharashtra,31.0,Adequate,35.6,25.5,Moderate,Moderate,adequate,1164316,12,41582.7,10.9
+27513,Parbhani,Maharashtra,38.4,Moderate,50.9,23.1,Serious,Adequate,adequate,1462909,14,47190.6,12.9
+27514,Jalna,Maharashtra,38.7,Moderate,43.5,32.8,Moderate,Moderate,adequate,1829038,21,44610.7,11.6
+27515,Aurangabad,Maharashtra,41.8,Moderate,42.6,41.0,Moderate,Moderate,adequate,2419362,32,41006.1,13.3
+27516,Nashik,Maharashtra,30.6,Adequate,23.9,38.9,Adequate,Moderate,adequate,3839771,52,31217.7,11.9
+27517,Thane,Maharashtra,40.8,Moderate,35.5,47.2,Moderate,Moderate,adequate,2531545,40,29098.2,19.0
+27518,Mumbai Suburban,Maharashtra,35.7,Moderate,52.6,15.0,Serious,Adequate,adequate,1113893,9,41255.3,31.3
+27519,Mumbai,Maharashtra,48.5,Moderate,71.4,20.4,Critical,Adequate,infra_critical,367300,3,52471.4,35.3
+27520,Raigarh,Maharashtra,35.6,Moderate,15.4,60.3,Adequate,Serious,adequate,1853782,38,28965.3,10.8
+27521,Pune,Maharashtra,44.4,Moderate,24.5,68.7,Adequate,Critical,staffing_critical,3956468,93,26914.7,13.5
+27522,Ahmadnagar,Maharashtra,38.1,Moderate,15.4,65.8,Adequate,Critical,staffing_critical,4146646,90,30945.1,9.8
+27523,Bid,Maharashtra,39.7,Moderate,41.5,37.6,Moderate,Moderate,adequate,2416970,30,43944.9,11.5
+27524,Latur,Maharashtra,23.5,Adequate,34.8,9.6,Moderate,Adequate,adequate,2083386,14,40850.7,11.7
+27525,Osmanabad,Maharashtra,32.0,Adequate,48.4,12.0,Serious,Adequate,adequate,1586327,11,48070.5,11.9
+27526,Solapur,Maharashtra,31.7,Adequate,44.8,15.7,Moderate,Adequate,adequate,3378200,28,43310.3,12.5
+27527,Satara,Maharashtra,28.9,Adequate,33.0,23.9,Moderate,Moderate,adequate,2766297,28,40680.8,11.2
+27528,Ratnagiri,Maharashtra,36.3,Moderate,47.9,22.1,Serious,Adequate,adequate,1577892,15,47814.9,11.8
+27529,Sindhudurg,Maharashtra,36.9,Moderate,43.9,28.4,Moderate,Moderate,adequate,855419,9,45022.1,11.2
+27530,Kolhapur,Maharashtra,36.8,Moderate,34.7,39.3,Moderate,Moderate,adequate,3036371,39,40484.9,12.1
+27531,Sangli,Maharashtra,29.9,Adequate,49.2,6.2,Serious,Adequate,adequate,2403716,13,47131.7,12.5
+36532,Adilabad,Telangana,23.7,Adequate,9.0,41.7,Adequate,Moderate,adequate,2285358,33,28214.3,9.8
+36533,Nizamabad,Telangana,23.2,Adequate,3.4,47.5,Adequate,Moderate,adequate,2284158,37,26254.7,9.1
+36534,Karimnagar,Telangana,27.8,Adequate,42.7,9.6,Moderate,Adequate,adequate,3243730,21,45686.3,12.3
+36535,Medak,Telangana,26.4,Adequate,5.8,51.6,Adequate,Serious,adequate,2603708,46,27996.9,9.6
+36536,Hyderabad,Telangana,36.9,Moderate,51.9,18.4,Serious,Adequate,adequate,460478,4,41861.6,31.8
+36537,Rangareddy,Telangana,42.0,Moderate,32.4,53.7,Moderate,Serious,adequate,1672607,30,30411.0,16.5
+36538,Mahbubnagar,Telangana,30.0,Adequate,4.6,61.0,Adequate,Serious,adequate,3887194,81,27965.4,9.1
+36539,Nalgonda,Telangana,20.0,Adequate,3.0,40.7,Adequate,Moderate,adequate,3218462,46,26166.4,9.0
+36540,Warangal,Telangana,23.5,Adequate,10.3,39.5,Adequate,Moderate,adequate,2904503,40,30255.2,10.2
+36541,Khammam,Telangana,23.8,Adequate,6.0,45.5,Adequate,Moderate,adequate,2453638,38,28202.7,9.5
+28542,Srikakulam,Andhra Pradesh,27.0,Adequate,6.3,52.2,Adequate,Serious,adequate,2503264,46,25543.5,8.8
+28543,Vizianagaram,Andhra Pradesh,28.3,Adequate,10.2,50.6,Adequate,Serious,adequate,2057454,35,29818.2,9.8
+28544,Visakhapatnam,Andhra Pradesh,33.9,Adequate,15.6,56.3,Adequate,Serious,adequate,2482497,48,27280.2,11.6
+28545,East Godavari,Andhra Pradesh,30.3,Adequate,2.8,63.8,Adequate,Serious,adequate,4274313,95,25442.3,9.3
+28546,West Godavari,Andhra Pradesh,31.0,Adequate,38.0,22.6,Moderate,Adequate,adequate,3506283,34,44383.3,11.9
+28547,Krishna,Andhra Pradesh,23.6,Adequate,38.3,5.7,Moderate,Adequate,adequate,3088972,17,41186.3,13.1
+28548,Guntur,Andhra Pradesh,24.4,Adequate,5.2,47.8,Adequate,Moderate,adequate,3667559,61,25469.2,9.8
+28549,Prakasam,Andhra Pradesh,24.8,Adequate,8.7,44.5,Adequate,Moderate,adequate,3029398,46,29411.6,9.7
+28550,Sri Potti Sriramulu Nellore,Andhra Pradesh,26.7,Adequate,7.4,50.2,Adequate,Serious,adequate,2377930,41,27650.3,9.9
+28551,Y.S.R.,Andhra Pradesh,24.7,Adequate,29.7,18.5,Adequate,Adequate,adequate,2137759,20,38174.3,12.1
+28552,Kurnool,Andhra Pradesh,30.5,Adequate,41.1,17.7,Moderate,Adequate,adequate,3233766,28,44298.2,12.5
+28553,Anantapur,Andhra Pradesh,30.8,Adequate,6.2,60.9,Adequate,Serious,adequate,3287803,69,27398.4,9.8
+28554,Chittoor,Andhra Pradesh,20.1,Adequate,3.8,40.1,Adequate,Moderate,adequate,3227031,46,25409.7,9.6
+29555,Belgaum,Karnataka,24.1,Adequate,10.5,40.6,Adequate,Moderate,adequate,4024671,57,28543.8,9.8
+29556,Bagalkot,Karnataka,25.7,Adequate,36.4,12.6,Moderate,Adequate,adequate,1443063,11,40085.1,12.2
+29557,Bijapur,Karnataka,22.5,Adequate,28.3,15.4,Adequate,Adequate,adequate,1887737,16,37754.7,11.1
+29558,Bidar,Karnataka,28.9,Adequate,8.9,53.3,Adequate,Serious,adequate,1448839,26,28976.8,9.8
+29559,Raichur,Karnataka,29.8,Adequate,6.0,58.9,Adequate,Serious,adequate,1612926,33,26882.1,9.5
+29560,Koppal,Karnataka,31.0,Adequate,3.3,64.9,Adequate,Serious,adequate,1296223,29,25416.1,8.8
+29561,Gadag,Karnataka,37.8,Moderate,45.9,27.8,Moderate,Moderate,adequate,757371,8,44551.2,13.3
+29562,Dharwad,Karnataka,30.0,Adequate,49.3,6.4,Serious,Adequate,adequate,880782,5,41942.0,15.8
+29563,Uttara Kannada,Karnataka,23.8,Adequate,35.2,9.9,Moderate,Adequate,adequate,1167240,8,38908.0,11.6
+29564,Haveri,Karnataka,26.3,Adequate,38.3,11.6,Moderate,Adequate,adequate,1404117,10,43878.7,11.9
+29565,Bellary,Karnataka,28.0,Adequate,8.9,51.4,Adequate,Serious,adequate,1686272,30,26766.2,10.5
+29566,Chitradurga,Karnataka,29.0,Adequate,2.9,60.9,Adequate,Serious,adequate,1496459,32,24941.0,8.8
+29567,Davanagere,Karnataka,31.3,Adequate,11.3,55.8,Adequate,Serious,adequate,1499925,28,29410.3,10.4
+29568,Shimoga,Karnataka,32.7,Adequate,39.2,24.7,Moderate,Moderate,adequate,1286061,13,41485.8,12.6
+29569,Udupi,Karnataka,35.6,Moderate,34.6,37.0,Moderate,Moderate,adequate,950875,12,38035.0,11.5
+29570,Chikmagalur,Karnataka,26.3,Adequate,43.6,5.0,Moderate,Adequate,adequate,1042544,5,45328.0,11.8
+29571,Tumkur,Karnataka,24.3,Adequate,6.1,46.6,Adequate,Moderate,adequate,2379451,38,26735.4,9.2
+29572,Bangalore,Karnataka,41.3,Moderate,31.7,53.0,Moderate,Serious,adequate,1020860,19,24899.0,25.8
+29573,Mandya,Karnataka,25.7,Adequate,35.4,13.9,Moderate,Adequate,adequate,1699900,13,43587.2,11.4
+29574,Hassan,Karnataka,25.6,Adequate,31.6,18.3,Moderate,Adequate,adequate,1616308,15,40407.7,11.2
+29575,Dakshina Kannada,Karnataka,35.6,Moderate,40.2,30.0,Moderate,Moderate,adequate,1234092,14,37396.7,13.4
+29576,Kodagu,Karnataka,39.2,Moderate,46.1,30.8,Serious,Moderate,adequate,544187,6,45348.9,11.4
+29577,Mysore,Karnataka,22.5,Adequate,9.4,38.5,Adequate,Moderate,adequate,2032123,28,26738.5,10.6
+29578,Chamarajanagar,Karnataka,17.4,Adequate,25.2,7.8,Adequate,Adequate,adequate,966987,6,38679.5,10.7
+29579,Gulbarga,Karnataka,28.1,Adequate,43.3,9.6,Moderate,Adequate,adequate,1977076,13,43935.0,12.7
+29580,Yadgir,Karnataka,25.4,Adequate,35.9,12.6,Moderate,Adequate,adequate,1070244,8,41163.2,11.3
+29581,Kolar,Karnataka,26.4,Adequate,30.3,21.6,Adequate,Adequate,adequate,1211849,12,37870.3,11.7
+29582,Chikkaballapura,Karnataka,30.9,Adequate,10.2,56.3,Adequate,Serious,adequate,1115475,21,29354.6,9.7
+29583,Bangalore Rural,Karnataka,32.5,Adequate,39.8,23.5,Moderate,Moderate,adequate,809023,8,42580.2,12.1
+29584,Ramanagara,Karnataka,31.1,Adequate,25.8,37.6,Adequate,Moderate,adequate,947720,12,37908.8,11.1
+30585,North Goa,Goa,29.8,Adequate,53.6,0.7,Serious,Adequate,adequate,316637,1,39579.6,17.0
+30586,South Goa,Goa,31.6,Adequate,55.1,2.8,Serious,Adequate,adequate,245147,1,40857.8,17.4
+31587,Lakshadweep,Lakshadweep,64.3,Critical,37.4,97.3,Moderate,Critical,staffing_critical,16961,1,16961.0,13.8
+32588,Kasaragod,Kerala,21.7,Adequate,38.5,1.2,Moderate,Adequate,adequate,845891,3,36777.9,12.7
+32589,Kannur,Kerala,25.3,Adequate,44.2,2.2,Moderate,Adequate,adequate,951480,4,33981.4,16.0
+32590,Wayanad,Kerala,24.0,Adequate,9.2,42.1,Adequate,Moderate,adequate,840826,13,20508.0,7.5
+32591,Kozhikode,Kerala,28.3,Adequate,47.1,5.4,Serious,Adequate,adequate,1083999,6,36133.3,17.1
+32592,Malappuram,Kerala,19.9,Adequate,31.6,5.5,Moderate,Adequate,adequate,2422906,14,33651.5,12.7
+32593,Palakkad,Kerala,8.8,Adequate,15.8,0.2,Adequate,Adequate,adequate,2247546,4,31215.9,10.5
+32594,Thrissur,Kerala,26.8,Adequate,48.3,0.5,Serious,Adequate,adequate,1073427,3,37014.7,17.5
+32595,Ernakulam,Kerala,23.4,Adequate,41.6,1.2,Moderate,Adequate,adequate,1109725,4,34678.9,17.0
+32596,Idukki,Kerala,9.4,Adequate,15.1,2.5,Adequate,Adequate,adequate,1131172,5,31421.4,9.3
+32597,Kottayam,Kerala,16.4,Adequate,28.2,1.9,Adequate,Adequate,adequate,1507509,6,35893.1,11.5
+32598,Alappuzha,Kerala,20.6,Adequate,34.5,3.7,Moderate,Adequate,adequate,1047015,5,33774.7,13.9
+32599,Pathanamthitta,Kerala,11.3,Adequate,15.3,6.4,Adequate,Adequate,adequate,1128953,7,31359.8,9.7
+32600,Kollam,Kerala,19.4,Adequate,35.4,0.0,Moderate,Adequate,adequate,1602661,2,36424.1,13.0
+32601,Thiruvananthapuram,Kerala,17.3,Adequate,31.2,0.3,Moderate,Adequate,adequate,1696642,4,33267.5,13.5
+33602,Thiruvallur,Tamil Nadu,21.4,Adequate,35.6,3.9,Moderate,Adequate,adequate,1408406,7,33533.5,15.8
+33603,Chennai,Tamil Nadu,29.7,Adequate,48.5,6.6,Serious,Adequate,adequate,515388,3,39645.2,31.8
+33604,Kancheepuram,Tamil Nadu,24.1,Adequate,39.2,5.6,Moderate,Adequate,adequate,1578905,9,35884.2,16.0
+33605,Vellore,Tamil Nadu,16.1,Adequate,21.7,9.1,Adequate,Adequate,adequate,2463650,17,32848.7,12.2
+33606,Tiruvannamalai,Tamil Nadu,18.3,Adequate,24.7,10.5,Adequate,Adequate,adequate,2134448,15,38115.1,11.2
+33607,Viluppuram,Tamil Nadu,15.1,Adequate,16.9,12.8,Adequate,Adequate,adequate,3155460,25,35454.6,10.5
+33608,Salem,Tamil Nadu,15.4,Adequate,26.9,1.4,Adequate,Adequate,adequate,1861202,7,33235.8,13.3
+33609,Namakkal,Tamil Nadu,19.5,Adequate,34.3,1.4,Moderate,Adequate,adequate,1112938,4,38377.2,13.0
+33610,Erode,Tamil Nadu,21.3,Adequate,35.2,4.3,Moderate,Adequate,adequate,1198794,6,36327.1,13.9
+33611,The Nilgiris,Tamil Nadu,22.2,Adequate,35.2,6.3,Moderate,Adequate,adequate,340966,2,34096.6,14.4
+33612,Dindigul,Tamil Nadu,20.6,Adequate,33.1,5.3,Moderate,Adequate,adequate,1467085,8,38607.5,12.7
+33613,Karur,Tamil Nadu,23.1,Adequate,32.6,11.6,Moderate,Adequate,adequate,676619,5,37589.9,12.9
+33614,Tiruchirappalli,Tamil Nadu,19.4,Adequate,25.5,12.1,Adequate,Adequate,adequate,1536895,12,33410.8,12.9
+33615,Perambalur,Tamil Nadu,25.3,Adequate,34.7,13.9,Moderate,Adequate,adequate,508680,4,42390.0,11.5
+33616,Ariyalur,Tamil Nadu,11.7,Adequate,19.5,2.3,Adequate,Adequate,adequate,726107,3,36305.3,10.3
+33617,Cuddalore,Tamil Nadu,11.4,Adequate,18.9,2.4,Adequate,Adequate,adequate,1867083,8,33340.8,11.5
+33618,Nagapattinam,Tamil Nadu,16.8,Adequate,28.1,3.1,Adequate,Adequate,adequate,1360511,6,38871.7,11.4
+33619,Thiruvarur,Tamil Nadu,14.0,Adequate,21.2,5.3,Adequate,Adequate,adequate,1086940,6,36231.3,10.9
+33620,Thanjavur,Tamil Nadu,15.3,Adequate,20.9,8.3,Adequate,Adequate,adequate,1670808,11,33416.2,11.7
+33621,Pudukkottai,Tamil Nadu,19.2,Adequate,28.0,8.5,Adequate,Adequate,adequate,1401845,9,38940.1,11.3
+33622,Sivaganga,Tamil Nadu,19.6,Adequate,24.8,13.1,Adequate,Adequate,adequate,999560,8,35698.6,11.6
+33623,Madurai,Tamil Nadu,26.1,Adequate,32.6,18.1,Moderate,Adequate,adequate,1371694,13,33456.0,14.5
+33624,Theni,Tamil Nadu,26.7,Adequate,47.5,1.3,Serious,Adequate,adequate,627357,2,41823.8,15.3
+33625,Virudhunagar,Tamil Nadu,20.6,Adequate,34.6,3.6,Moderate,Adequate,adequate,1050248,5,36215.4,13.8
+33626,Ramanathapuram,Tamil Nadu,12.6,Adequate,18.1,6.0,Adequate,Adequate,adequate,1029036,6,33194.7,11.1
+33627,Thoothukkudi,Tamil Nadu,24.0,Adequate,37.8,7.3,Moderate,Adequate,adequate,1008838,6,38801.5,13.8
+33628,Tirunelveli,Tamil Nadu,21.2,Adequate,32.2,7.8,Moderate,Adequate,adequate,1729650,11,36034.4,13.5
+33629,Kanniyakumari,Tamil Nadu,30.2,Adequate,42.3,15.5,Moderate,Adequate,adequate,356079,3,35607.9,23.0
+33630,Dharmapuri,Tamil Nadu,21.4,Adequate,29.0,12.1,Adequate,Adequate,adequate,1338344,10,39363.1,11.2
+33631,Krishnagiri,Tamil Nadu,12.5,Adequate,22.0,0.8,Adequate,Adequate,adequate,1548835,5,36019.4,11.1
+33632,Coimbatore,Tamil Nadu,22.5,Adequate,38.8,2.7,Moderate,Adequate,adequate,919454,4,34053.9,19.0
+33633,Tiruppur,Tamil Nadu,27.3,Adequate,46.6,3.8,Serious,Adequate,adequate,1079687,5,39988.4,16.1
+34634,Yanam,Puducherry,64.4,Critical,37.0,97.8,Moderate,Critical,staffing_critical,6209,1,6209.0,13.8
+34635,PONDICHERRY,Puducherry,24.8,Adequate,38.6,8.0,Moderate,Adequate,adequate,313000,2,34777.8,17.3
+34636,Mahe,Puducherry,64.4,Critical,36.9,98.0,Moderate,Critical,staffing_critical,4667,1,4667.0,13.8
+34637,Karaikal,Puducherry,53.7,Serious,68.0,36.3,Critical,Moderate,infra_critical,112949,1,56474.5,16.8
+35638,Nicobars,Andaman & Nicobar Islands,71.3,Critical,54.6,91.7,Serious,Critical,staffing_critical,39360,1,39360.0,13.8
+35639,North  AND Middle Andaman,Andaman & Nicobar Islands,69.3,Critical,90.1,44.0,Critical,Moderate,infra_critical,109744,1,109744.0,17.3
+35640,South Andaman,Andaman & Nicobar Islands,56.9,Serious,71.2,39.5,Critical,Moderate,infra_critical,103815,1,51907.5,18.4

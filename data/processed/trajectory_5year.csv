@@ -1,0 +1,641 @@
+district_code,district_name,state_name,is_aspirational_district,population_2024_rural,current_agi_2023,current_tier_2023,baseline_agi_2018,delta_agi_5yr,trajectory_status
+1001,Kupwara,Jammu & Kashmir,1,880447,52.8,Serious,54.6,-1.8,Moderate Improvement
+1002,Badgam,Jammu & Kashmir,0,747710,53.9,Serious,55.7,-1.8,Moderate Improvement
+37003,Leh(Ladakh),Ladakh,0,100039,64.3,Critical,66.1,-1.8,Moderate Improvement
+37004,Kargil,Ladakh,0,130362,71.6,Critical,73.4,-1.8,Moderate Improvement
+1005,Punch,Jammu & Kashmir,0,495785,61.6,Serious,63.4,-1.8,Moderate Improvement
+1006,Rajouri,Jammu & Kashmir,0,684048,64.6,Critical,66.4,-1.8,Moderate Improvement
+1007,Kathua,Jammu & Kashmir,0,603600,67.2,Critical,69.0,-1.8,Moderate Improvement
+1008,Baramula,Jammu & Kashmir,1,948723,50.0,Moderate,51.8,-1.8,Moderate Improvement
+1009,Bandipore,Jammu & Kashmir,0,373512,59.6,Serious,61.4,-1.8,Moderate Improvement
+1010,Srinagar,Jammu & Kashmir,0,24714,73.5,Critical,75.3,-1.8,Moderate Improvement
+1011,Ganderbal,Jammu & Kashmir,0,284528,59.2,Serious,61.0,-1.8,Moderate Improvement
+1012,Pulwama,Jammu & Kashmir,0,566679,60.7,Serious,62.5,-1.8,Moderate Improvement
+1013,Shupiyan,Jammu & Kashmir,0,288654,64.6,Critical,66.4,-1.8,Moderate Improvement
+1014,Anantnag,Jammu & Kashmir,0,932819,64.7,Critical,66.5,-1.8,Moderate Improvement
+1015,Kulgam,Jammu & Kashmir,0,390013,69.3,Critical,71.1,-1.8,Moderate Improvement
+1016,Doda,Jammu & Kashmir,0,435091,55.0,Serious,56.8,-1.8,Moderate Improvement
+1017,Ramban,Jammu & Kashmir,0,309464,56.2,Serious,58.0,-1.8,Moderate Improvement
+1018,Kishtwar,Jammu & Kashmir,0,247119,62.5,Serious,64.3,-1.8,Moderate Improvement
+1019,Udhampur,Jammu & Kashmir,0,521913,60.1,Serious,61.9,-1.8,Moderate Improvement
+1020,Reasi,Jammu & Kashmir,0,323479,62.9,Serious,64.7,-1.8,Moderate Improvement
+1021,Jammu,Jammu & Kashmir,0,898807,64.2,Critical,66.0,-1.8,Moderate Improvement
+1022,Samba,Jammu & Kashmir,0,305163,70.1,Critical,71.9,-1.8,Moderate Improvement
+2023,Chamba,Himachal Pradesh,1,530617,47.9,Moderate,49.7,-1.8,Moderate Improvement
+2024,Kangra,Himachal Pradesh,0,1555115,33.8,Adequate,35.6,-1.8,Moderate Improvement
+2025,Lahul AND Spiti,Himachal Pradesh,0,34660,75.3,Critical,77.1,-1.8,Moderate Improvement
+2026,Kullu,Himachal Pradesh,0,428092,42.6,Moderate,44.4,-1.8,Moderate Improvement
+2027,Mandi,Himachal Pradesh,0,1022675,40.7,Moderate,42.5,-1.8,Moderate Improvement
+2028,Hamirpur,Himachal Pradesh,0,463392,41.4,Moderate,43.2,-1.8,Moderate Improvement
+2029,Una,Himachal Pradesh,0,516175,45.0,Moderate,46.8,-1.8,Moderate Improvement
+2030,Bilaspur,Himachal Pradesh,0,388853,43.6,Moderate,45.4,-1.8,Moderate Improvement
+2031,Solan,Himachal Pradesh,0,502889,35.1,Adequate,36.9,-1.8,Moderate Improvement
+2032,Sirmaur,Himachal Pradesh,0,518086,38.0,Moderate,39.8,-1.8,Moderate Improvement
+2033,Shimla,Himachal Pradesh,0,665386,39.5,Moderate,41.3,-1.8,Moderate Improvement
+2034,Kinnaur,Himachal Pradesh,0,92373,42.2,Moderate,44.0,-1.8,Moderate Improvement
+3035,Gurdaspur,Punjab,0,1771061,20.5,Adequate,22.3,-1.8,Moderate Improvement
+3036,Kapurthala,Punjab,0,573188,31.9,Adequate,33.7,-1.8,Moderate Improvement
+3037,Jalandhar,Punjab,0,1136080,33.0,Adequate,34.8,-1.8,Moderate Improvement
+3038,Hoshiarpur,Punjab,0,1350595,24.4,Adequate,26.2,-1.8,Moderate Improvement
+3039,Shahid Bhagat Singh Nagar,Punjab,0,537750,27.2,Adequate,29.0,-1.8,Moderate Improvement
+3040,Fatehgarh Sahib,Punjab,0,447869,29.6,Adequate,31.4,-1.8,Moderate Improvement
+3041,Ludhiana,Punjab,0,1479949,25.8,Adequate,27.6,-1.8,Moderate Improvement
+3042,Moga,Punjab,0,821321,26.6,Adequate,28.4,-1.8,Moderate Improvement
+3043,Firozpur,Punjab,0,1562765,23.3,Adequate,25.1,-1.8,Moderate Improvement
+3044,Muktsar,Punjab,0,667839,21.2,Adequate,23.0,-1.8,Moderate Improvement
+3045,Faridkot,Punjab,0,431311,29.7,Adequate,31.5,-1.8,Moderate Improvement
+3046,Bathinda,Punjab,0,945415,28.8,Adequate,30.6,-1.8,Moderate Improvement
+3047,Mansa,Punjab,0,633592,16.4,Adequate,18.2,-1.8,Moderate Improvement
+3048,Patiala,Punjab,0,1217443,26.7,Adequate,28.5,-1.8,Moderate Improvement
+3049,Amritsar,Punjab,0,1152485,28.3,Adequate,30.1,-1.8,Moderate Improvement
+3050,Tarn Taran,Punjab,0,1036190,18.4,Adequate,20.2,-1.8,Moderate Improvement
+3051,Rupnagar,Punjab,0,539606,32.1,Adequate,33.9,-1.8,Moderate Improvement
+3052,Sahibzada Ajit Singh Nagar,Punjab,0,444576,36.5,Moderate,38.3,-1.8,Moderate Improvement
+3053,Sangrur,Punjab,0,1195836,25.5,Adequate,27.3,-1.8,Moderate Improvement
+3054,Barnala,Punjab,0,432528,25.8,Adequate,27.6,-1.8,Moderate Improvement
+4055,Chandigarh,Chandigarh,0,33307,74.4,Critical,76.2,-1.8,Moderate Improvement
+5056,Uttarkashi,Uttarakhand,0,348480,54.8,Serious,56.6,-1.8,Moderate Improvement
+5057,Chamoli,Uttarakhand,0,391903,55.8,Serious,57.6,-1.8,Moderate Improvement
+5058,Rudraprayag,Uttarakhand,0,265943,58.2,Serious,60.0,-1.8,Moderate Improvement
+5059,Tehri Garhwal,Uttarakhand,1,630724,60.5,Serious,62.3,-1.8,Moderate Improvement
+5060,Dehradun,Uttarakhand,0,887946,62.1,Serious,63.9,-1.8,Moderate Improvement
+5061,Garhwal,Uttarakhand,1,693052,63.2,Serious,65.0,-1.8,Moderate Improvement
+5062,Pithoragarh,Uttarakhand,0,482629,49.5,Moderate,51.3,-1.8,Moderate Improvement
+5063,Bageshwar,Uttarakhand,0,285032,53.6,Serious,55.4,-1.8,Moderate Improvement
+5064,Almora,Uttarakhand,0,657031,54.8,Serious,56.6,-1.8,Moderate Improvement
+5065,Champawat,Uttarakhand,0,257466,59.2,Serious,61.0,-1.8,Moderate Improvement
+5066,Nainital,Uttarakhand,0,704187,58.4,Serious,60.2,-1.8,Moderate Improvement
+5067,Udham Singh Nagar,Uttarakhand,0,1222380,60.6,Serious,62.4,-1.8,Moderate Improvement
+5068,Hardwar,Uttarakhand,0,1334087,62.2,Serious,64.0,-1.8,Moderate Improvement
+6069,Panchkula,Haryana,0,285123,50.6,Moderate,52.4,-1.8,Moderate Improvement
+6070,Ambala,Haryana,0,740035,34.0,Adequate,35.8,-1.8,Moderate Improvement
+6071,Yamunanagar,Haryana,0,858278,31.1,Adequate,32.9,-1.8,Moderate Improvement
+6072,Kurukshetra,Haryana,0,793344,35.0,Adequate,36.8,-1.8,Moderate Improvement
+6073,Kaithal,Haryana,0,954118,34.9,Adequate,36.7,-1.8,Moderate Improvement
+6074,Karnal,Haryana,0,1211995,35.4,Moderate,37.2,-1.8,Moderate Improvement
+6075,Panipat,Haryana,0,753397,43.3,Moderate,45.1,-1.8,Moderate Improvement
+6076,Sonipat,Haryana,0,1162547,44.0,Moderate,45.8,-1.8,Moderate Improvement
+6077,Jind,Haryana,0,1189746,25.2,Adequate,27.0,-1.8,Moderate Improvement
+6078,Fatehabad,Haryana,0,872699,30.3,Adequate,32.1,-1.8,Moderate Improvement
+6079,Sirsa,Haryana,0,1106466,31.8,Adequate,33.6,-1.8,Moderate Improvement
+6080,Hisar,Haryana,0,1361442,31.7,Adequate,33.5,-1.8,Moderate Improvement
+6081,Bhiwani,Haryana,0,1507965,35.4,Moderate,37.2,-1.8,Moderate Improvement
+6082,Rohtak,Haryana,0,714188,41.3,Moderate,43.1,-1.8,Moderate Improvement
+6083,Jhajjar,Haryana,0,824941,39.2,Moderate,41.0,-1.8,Moderate Improvement
+6084,Mahendragarh,Haryana,0,907772,43.3,Moderate,45.1,-1.8,Moderate Improvement
+6085,Rewari,Haryana,0,787786,30.5,Adequate,32.3,-1.8,Moderate Improvement
+6086,Gurgaon,Haryana,0,483150,37.7,Moderate,39.5,-1.8,Moderate Improvement
+6087,Mewat,Haryana,1,1076184,35.2,Adequate,37.0,-1.8,Moderate Improvement
+6088,Faridabad,Haryana,0,397571,47.1,Moderate,48.9,-1.8,Moderate Improvement
+6089,Palwal,Haryana,0,918098,36.9,Moderate,38.7,-1.8,Moderate Improvement
+7090,North West,Delhi,0,254328,37.6,Moderate,39.4,-1.8,Moderate Improvement
+7091,North,Delhi,0,14061,70.2,Critical,72.0,-1.8,Moderate Improvement
+7092,North East,Delhi,0,25872,73.4,Critical,75.2,-1.8,Moderate Improvement
+7093,East,Delhi,0,4243,72.3,Critical,74.1,-1.8,Moderate Improvement
+7094,New Delhi,Delhi,0,15151,69.3,Critical,71.1,-1.8,Moderate Improvement
+7095,Central,Delhi,0,62132,77.6,Critical,79.4,-1.8,Moderate Improvement
+7096,West,Delhi,0,6929,73.0,Critical,74.8,-1.8,Moderate Improvement
+7097,South West,Delhi,0,154047,31.3,Adequate,33.1,-1.8,Moderate Improvement
+7098,South,Delhi,0,11522,73.1,Critical,74.9,-1.8,Moderate Improvement
+8099,Ganganagar,Rajasthan,0,1677406,55.2,Serious,62.4,-7.2,Significant Improvement (Narrowing Gap)
+8100,Hanumangarh,Rajasthan,0,1671563,35.7,Moderate,42.9,-7.2,Significant Improvement (Narrowing Gap)
+8101,Bikaner,Rajasthan,0,1798035,46.5,Moderate,53.7,-7.2,Significant Improvement (Narrowing Gap)
+8102,Churu,Rajasthan,0,1716281,48.7,Moderate,55.9,-7.2,Significant Improvement (Narrowing Gap)
+8103,Jhunjhunun,Rajasthan,0,1980253,45.6,Moderate,52.8,-7.2,Significant Improvement (Narrowing Gap)
+8104,Alwar,Rajasthan,0,3480099,44.1,Moderate,51.3,-7.2,Significant Improvement (Narrowing Gap)
+8105,Bharatpur,Rajasthan,0,2417102,52.4,Moderate,59.6,-7.2,Significant Improvement (Narrowing Gap)
+8106,Dhaulpur,Rajasthan,0,1142008,55.3,Serious,62.5,-7.2,Significant Improvement (Narrowing Gap)
+8107,Karauli,Rajasthan,1,1471200,50.2,Moderate,57.4,-7.2,Significant Improvement (Narrowing Gap)
+8108,Sawai Madhopur,Rajasthan,0,1284772,39.2,Moderate,46.4,-7.2,Significant Improvement (Narrowing Gap)
+8109,Dausa,Rajasthan,0,1690444,37.9,Moderate,45.1,-7.2,Significant Improvement (Narrowing Gap)
+8110,Jaipur,Rajasthan,0,3478554,45.6,Moderate,52.8,-7.2,Significant Improvement (Narrowing Gap)
+8111,Sikar,Rajasthan,0,2411404,46.6,Moderate,53.8,-7.2,Significant Improvement (Narrowing Gap)
+8112,Nagaur,Rajasthan,0,3197981,48.4,Moderate,55.6,-7.2,Significant Improvement (Narrowing Gap)
+8113,Jodhpur,Rajasthan,0,2911158,59.1,Serious,66.3,-7.2,Significant Improvement (Narrowing Gap)
+8114,Jaisalmer,Rajasthan,1,676245,66.9,Critical,74.1,-7.2,Significant Improvement (Narrowing Gap)
+8115,Barmer,Rajasthan,0,2844279,61.2,Serious,68.4,-7.2,Significant Improvement (Narrowing Gap)
+8116,Jalor,Rajasthan,0,1976425,35.6,Moderate,42.8,-7.2,Significant Improvement (Narrowing Gap)
+8117,Sirohi,Rajasthan,1,966626,42.0,Moderate,49.2,-7.2,Significant Improvement (Narrowing Gap)
+8118,Pali,Rajasthan,0,1929420,44.1,Moderate,51.3,-7.2,Significant Improvement (Narrowing Gap)
+8119,Ajmer,Rajasthan,0,1862056,48.1,Moderate,55.3,-7.2,Significant Improvement (Narrowing Gap)
+8120,Tonk,Rajasthan,0,1344899,49.5,Moderate,56.7,-7.2,Significant Improvement (Narrowing Gap)
+8121,Bundi,Rajasthan,0,1058606,48.8,Moderate,56.0,-7.2,Significant Improvement (Narrowing Gap)
+8122,Bhilwara,Rajasthan,0,2275975,48.5,Moderate,55.7,-7.2,Significant Improvement (Narrowing Gap)
+8123,Rajsamand,Rajasthan,0,1161034,53.4,Serious,60.6,-7.2,Significant Improvement (Narrowing Gap)
+8124,Dungarpur,Rajasthan,0,1524287,37.4,Moderate,44.6,-7.2,Significant Improvement (Narrowing Gap)
+8125,Banswara,Rajasthan,0,1967450,39.9,Moderate,47.1,-7.2,Significant Improvement (Narrowing Gap)
+8126,Chittaurgarh,Rajasthan,0,1498001,42.0,Moderate,49.2,-7.2,Significant Improvement (Narrowing Gap)
+8127,Kota,Rajasthan,0,928449,52.3,Moderate,59.5,-7.2,Significant Improvement (Narrowing Gap)
+8128,Baran,Rajasthan,1,1151022,46.9,Moderate,54.1,-7.2,Significant Improvement (Narrowing Gap)
+8129,Jhalawar,Rajasthan,0,1401254,48.4,Moderate,55.6,-7.2,Significant Improvement (Narrowing Gap)
+8130,Udaipur,Rajasthan,0,2900816,50.9,Moderate,58.1,-7.2,Significant Improvement (Narrowing Gap)
+8131,Pratapgarh,Rajasthan,0,937359,36.5,Moderate,43.7,-7.2,Significant Improvement (Narrowing Gap)
+9132,Saharanpur,Uttar Pradesh,0,2873422,56.7,Serious,53.9,2.8,Deteriorating (Widening Access Deficit)
+9133,Muzaffarnagar,Uttar Pradesh,0,3506607,59.4,Serious,56.6,2.8,Deteriorating (Widening Access Deficit)
+9134,Bijnor,Uttar Pradesh,0,3377035,62.8,Serious,60.0,2.8,Deteriorating (Widening Access Deficit)
+9135,Moradabad,Uttar Pradesh,0,3841115,66.5,Critical,63.7,2.8,Deteriorating (Widening Access Deficit)
+9136,Rampur,Uttar Pradesh,0,2090850,69.5,Critical,66.7,2.8,Deteriorating (Widening Access Deficit)
+9137,Jyotiba Phule Nagar,Uttar Pradesh,0,1668225,70.4,Critical,67.6,2.8,Deteriorating (Widening Access Deficit)
+9138,Meerut,Uttar Pradesh,0,1991167,72.3,Critical,69.5,2.8,Deteriorating (Widening Access Deficit)
+9139,Baghpat,Uttar Pradesh,0,1235859,56.9,Serious,54.1,2.8,Deteriorating (Widening Access Deficit)
+9140,Ghaziabad,Uttar Pradesh,0,1700888,60.3,Serious,57.5,2.8,Deteriorating (Widening Access Deficit)
+9141,Gautam Buddha Nagar,Uttar Pradesh,0,672848,62.4,Serious,59.6,2.8,Deteriorating (Widening Access Deficit)
+9142,Bulandshahr,Uttar Pradesh,0,3189286,63.9,Critical,61.1,2.8,Deteriorating (Widening Access Deficit)
+9143,Aligarh,Uttar Pradesh,0,3036310,66.9,Critical,64.1,2.8,Deteriorating (Widening Access Deficit)
+9144,Mahamaya Nagar,Uttar Pradesh,0,1472419,68.4,Critical,65.6,2.8,Deteriorating (Widening Access Deficit)
+9145,Mathura,Uttar Pradesh,0,2160384,70.2,Critical,67.4,2.8,Deteriorating (Widening Access Deficit)
+9146,Agra,Uttar Pradesh,0,2959910,71.1,Critical,68.3,2.8,Deteriorating (Widening Access Deficit)
+9147,Firozabad,Uttar Pradesh,0,1988144,59.6,Serious,56.8,2.8,Deteriorating (Widening Access Deficit)
+9148,Mainpuri,Uttar Pradesh,0,1873436,59.7,Serious,56.9,2.8,Deteriorating (Widening Access Deficit)
+9149,Budaun,Uttar Pradesh,0,3675442,62.3,Serious,59.5,2.8,Deteriorating (Widening Access Deficit)
+9150,Bareilly,Uttar Pradesh,0,3442008,64.8,Critical,62.0,2.8,Deteriorating (Widening Access Deficit)
+9151,Pilibhit,Uttar Pradesh,0,1993532,66.9,Critical,64.1,2.8,Deteriorating (Widening Access Deficit)
+9152,Shahjahanpur,Uttar Pradesh,0,2909343,69.5,Critical,66.7,2.8,Deteriorating (Widening Access Deficit)
+9153,Kheri,Uttar Pradesh,0,4287301,71.6,Critical,68.8,2.8,Deteriorating (Widening Access Deficit)
+9154,Sitapur,Uttar Pradesh,0,4814853,54.3,Serious,51.5,2.8,Deteriorating (Widening Access Deficit)
+9155,Hardoi,Uttar Pradesh,0,4320978,56.5,Serious,53.7,2.8,Deteriorating (Widening Access Deficit)
+9156,Unnao,Uttar Pradesh,0,3147760,62.2,Serious,59.4,2.8,Deteriorating (Widening Access Deficit)
+9157,Lucknow,Uttar Pradesh,0,1812457,63.3,Serious,60.5,2.8,Deteriorating (Widening Access Deficit)
+9158,Rae Bareli,Uttar Pradesh,0,3757569,62.2,Serious,59.4,2.8,Deteriorating (Widening Access Deficit)
+9159,Farrukhabad,Uttar Pradesh,0,1767263,69.4,Critical,66.6,2.8,Deteriorating (Widening Access Deficit)
+9160,Kannauj,Uttar Pradesh,0,1654057,71.0,Critical,68.2,2.8,Deteriorating (Widening Access Deficit)
+9161,Etawah,Uttar Pradesh,0,1457862,71.9,Critical,69.1,2.8,Deteriorating (Widening Access Deficit)
+9162,Auraiya,Uttar Pradesh,0,1368094,59.0,Serious,56.2,2.8,Deteriorating (Widening Access Deficit)
+9163,Kanpur Dehat,Uttar Pradesh,0,1965032,58.7,Serious,55.9,2.8,Deteriorating (Widening Access Deficit)
+9164,Kanpur Nagar,Uttar Pradesh,0,1939783,61.3,Serious,58.5,2.8,Deteriorating (Widening Access Deficit)
+9165,Jalaun,Uttar Pradesh,0,1583233,63.6,Serious,60.8,2.8,Deteriorating (Widening Access Deficit)
+9166,Jhansi,Uttar Pradesh,0,1492885,65.4,Critical,62.6,2.8,Deteriorating (Widening Access Deficit)
+9167,Lalitpur,Uttar Pradesh,0,1272123,67.0,Critical,64.2,2.8,Deteriorating (Widening Access Deficit)
+9168,Hamirpur,Uttar Pradesh,0,1106351,72.7,Critical,69.9,2.8,Deteriorating (Widening Access Deficit)
+9169,Mahoba,Uttar Pradesh,0,857320,71.5,Critical,68.7,2.8,Deteriorating (Widening Access Deficit)
+9170,Banda,Uttar Pradesh,0,1859702,56.9,Serious,54.1,2.8,Deteriorating (Widening Access Deficit)
+9171,Chitrakoot,Uttar Pradesh,1,1084828,63.1,Serious,60.3,2.8,Deteriorating (Widening Access Deficit)
+9172,Fatehpur,Uttar Pradesh,1,2815592,62.3,Serious,59.5,2.8,Deteriorating (Widening Access Deficit)
+9173,Pratapgarh,Uttar Pradesh,0,3692884,61.8,Serious,59.0,2.8,Deteriorating (Widening Access Deficit)
+9174,Kaushambi,Uttar Pradesh,0,1791162,66.3,Critical,63.5,2.8,Deteriorating (Widening Access Deficit)
+9175,Allahabad,Uttar Pradesh,0,5712450,68.2,Critical,65.4,2.8,Deteriorating (Widening Access Deficit)
+9176,Bara Banki,Uttar Pradesh,0,3532932,68.8,Critical,66.0,2.8,Deteriorating (Widening Access Deficit)
+9177,Faizabad,Uttar Pradesh,0,2605462,56.3,Serious,53.5,2.8,Deteriorating (Widening Access Deficit)
+9178,Ambedkar Nagar,Uttar Pradesh,0,2585883,55.6,Serious,52.8,2.8,Deteriorating (Widening Access Deficit)
+9179,Sultanpur,Uttar Pradesh,0,4366321,55.9,Serious,53.1,2.8,Deteriorating (Widening Access Deficit)
+9180,Bahraich,Uttar Pradesh,1,3903781,61.6,Serious,58.8,2.8,Deteriorating (Widening Access Deficit)
+9181,Shrawasti,Uttar Pradesh,0,1316201,63.6,Serious,60.8,2.8,Deteriorating (Widening Access Deficit)
+9182,Balrampur,Uttar Pradesh,1,2407557,66.3,Critical,63.5,2.8,Deteriorating (Widening Access Deficit)
+9183,Gonda,Uttar Pradesh,0,3879232,69.0,Critical,66.2,2.8,Deteriorating (Widening Access Deficit)
+9184,Siddharthnagar,Uttar Pradesh,1,2915322,68.3,Critical,65.5,2.8,Deteriorating (Widening Access Deficit)
+9185,Basti,Uttar Pradesh,0,2831145,52.6,Moderate,49.8,2.8,Deteriorating (Widening Access Deficit)
+9186,Sant Kabir Nagar,Uttar Pradesh,0,1928210,56.8,Serious,54.0,2.8,Deteriorating (Widening Access Deficit)
+9187,Mahrajganj,Uttar Pradesh,0,3087218,59.0,Serious,56.2,2.8,Deteriorating (Widening Access Deficit)
+9188,Gorakhpur,Uttar Pradesh,0,4334005,62.4,Serious,59.6,2.8,Deteriorating (Widening Access Deficit)
+9189,Kushinagar,Uttar Pradesh,0,4105820,64.0,Critical,61.2,2.8,Deteriorating (Widening Access Deficit)
+9190,Deoria,Uttar Pradesh,0,3392177,65.7,Critical,62.9,2.8,Deteriorating (Widening Access Deficit)
+9191,Azamgarh,Uttar Pradesh,0,5155392,67.2,Critical,64.4,2.8,Deteriorating (Widening Access Deficit)
+9192,Mau,Uttar Pradesh,0,2096232,71.9,Critical,69.1,2.8,Deteriorating (Widening Access Deficit)
+9193,Ballia,Uttar Pradesh,0,3542585,55.1,Serious,52.3,2.8,Deteriorating (Widening Access Deficit)
+9194,Jaunpur,Uttar Pradesh,0,5036685,57.2,Serious,54.4,2.8,Deteriorating (Widening Access Deficit)
+9195,Ghazipur,Uttar Pradesh,0,4054368,61.2,Serious,58.4,2.8,Deteriorating (Widening Access Deficit)
+9196,Chandauli,Uttar Pradesh,1,2073403,62.7,Serious,59.9,2.8,Deteriorating (Widening Access Deficit)
+9197,Varanasi,Uttar Pradesh,0,2603864,66.7,Critical,63.9,2.8,Deteriorating (Widening Access Deficit)
+9198,Sant Ravidas Nagar (Bhadohi),Uttar Pradesh,0,1662135,69.4,Critical,66.6,2.8,Deteriorating (Widening Access Deficit)
+9199,Mirzapur,Uttar Pradesh,0,2605213,68.5,Critical,65.7,2.8,Deteriorating (Widening Access Deficit)
+9200,Sonbhadra,Uttar Pradesh,1,1786468,58.5,Serious,55.7,2.8,Deteriorating (Widening Access Deficit)
+9201,Etah,Uttar Pradesh,0,1797381,58.8,Serious,56.0,2.8,Deteriorating (Widening Access Deficit)
+9202,Kanshiram Nagar,Uttar Pradesh,0,1381124,60.2,Serious,57.4,2.8,Deteriorating (Widening Access Deficit)
+10203,Pashchim Champaran,Bihar,0,4369701,69.2,Critical,66.4,2.8,Deteriorating (Widening Access Deficit)
+10204,Purba Champaran,Bihar,0,5798754,69.6,Critical,66.8,2.8,Deteriorating (Widening Access Deficit)
+10205,Sheohar,Bihar,0,775811,72.4,Critical,69.6,2.8,Deteriorating (Widening Access Deficit)
+10206,Sitamarhi,Bihar,1,3993570,72.0,Critical,69.2,2.8,Deteriorating (Widening Access Deficit)
+10207,Madhubani,Bihar,0,5346115,74.6,Critical,71.8,2.8,Deteriorating (Widening Access Deficit)
+10208,Supaul,Bihar,0,2632244,60.8,Serious,58.0,2.8,Deteriorating (Widening Access Deficit)
+10209,Araria,Bihar,1,3262587,62.1,Serious,59.3,2.8,Deteriorating (Widening Access Deficit)
+10210,Kishanganj,Bihar,1,1889286,66.5,Critical,63.7,2.8,Deteriorating (Widening Access Deficit)
+10211,Purnia,Bihar,1,3608395,68.8,Critical,66.0,2.8,Deteriorating (Widening Access Deficit)
+10212,Katihar,Bihar,1,3442913,70.4,Critical,67.6,2.8,Deteriorating (Widening Access Deficit)
+10213,Madhepura,Bihar,0,2362123,72.0,Critical,69.2,2.8,Deteriorating (Widening Access Deficit)
+10214,Saharsa,Bihar,0,2163283,74.8,Critical,72.0,2.8,Deteriorating (Widening Access Deficit)
+10215,Darbhanga,Bihar,0,4410971,74.1,Critical,71.3,2.8,Deteriorating (Widening Access Deficit)
+10216,Muzaffarpur,Bihar,1,5303947,61.5,Serious,58.7,2.8,Deteriorating (Widening Access Deficit)
+10217,Gopalganj,Bihar,0,2954098,63.8,Critical,61.0,2.8,Deteriorating (Widening Access Deficit)
+10218,Siwan,Bihar,0,3868012,64.8,Critical,62.0,2.8,Deteriorating (Widening Access Deficit)
+10219,Saran,Bihar,0,4413303,68.9,Critical,66.1,2.8,Deteriorating (Widening Access Deficit)
+10220,Vaishali,Bihar,0,4030933,70.4,Critical,67.6,2.8,Deteriorating (Widening Access Deficit)
+10221,Samastipur,Bihar,0,5059726,70.6,Critical,67.8,2.8,Deteriorating (Widening Access Deficit)
+10222,Begusarai,Bihar,1,2980134,75.0,Critical,72.2,2.8,Deteriorating (Widening Access Deficit)
+10223,Khagaria,Bihar,1,1954187,74.9,Critical,72.1,2.8,Deteriorating (Widening Access Deficit)
+10224,Bhagalpur,Bihar,0,3009229,61.5,Serious,58.7,2.8,Deteriorating (Widening Access Deficit)
+10225,Banka,Bihar,1,2414655,63.4,Serious,60.6,2.8,Deteriorating (Widening Access Deficit)
+10226,Munger,Bihar,0,1222043,66.0,Critical,63.2,2.8,Deteriorating (Widening Access Deficit)
+10227,Lakhisarai,Bihar,0,1049803,71.0,Critical,68.2,2.8,Deteriorating (Widening Access Deficit)
+10228,Sheikhpura,Bihar,1,643331,71.7,Critical,68.9,2.8,Deteriorating (Widening Access Deficit)
+10229,Nalanda,Bihar,0,2970880,74.7,Critical,71.9,2.8,Deteriorating (Widening Access Deficit)
+10230,Patna,Bihar,0,3931080,74.2,Critical,71.4,2.8,Deteriorating (Widening Access Deficit)
+10231,Bhojpur,Bihar,0,2867888,62.1,Serious,59.3,2.8,Deteriorating (Widening Access Deficit)
+10232,Buxar,Bihar,0,1889374,63.4,Serious,60.6,2.8,Deteriorating (Widening Access Deficit)
+10233,Kaimur (Bhabua),Bihar,0,1923387,65.1,Critical,62.3,2.8,Deteriorating (Widening Access Deficit)
+10234,Rohtas,Bihar,0,3088443,68.2,Critical,65.4,2.8,Deteriorating (Widening Access Deficit)
+10235,Aurangabad,Bihar,0,2822337,70.4,Critical,67.6,2.8,Deteriorating (Widening Access Deficit)
+10236,Gaya,Bihar,1,4688415,71.9,Critical,69.1,2.8,Deteriorating (Widening Access Deficit)
+10237,Nawada,Bihar,1,2454755,73.1,Critical,70.3,2.8,Deteriorating (Widening Access Deficit)
+10238,Jamui,Bihar,1,1991339,76.3,Critical,73.5,2.8,Deteriorating (Widening Access Deficit)
+10239,Jehanabad,Bihar,0,1210929,61.7,Serious,58.9,2.8,Deteriorating (Widening Access Deficit)
+10240,Arwal,Bihar,0,807923,66.6,Critical,63.8,2.8,Deteriorating (Widening Access Deficit)
+11241,North  District,Sikkim,0,40710,79.5,Critical,81.3,-1.8,Moderate Improvement
+11242,West District,Sikkim,0,141503,49.4,Moderate,51.2,-1.8,Moderate Improvement
+11243,South District,Sikkim,0,127760,56.1,Serious,57.9,-1.8,Moderate Improvement
+11244,East District,Sikkim,0,154022,50.9,Moderate,52.7,-1.8,Moderate Improvement
+12245,Tawang,Arunachal Pradesh,0,48754,81.2,Critical,83.0,-1.8,Moderate Improvement
+12246,West Kameng,Arunachal Pradesh,0,74386,78.8,Critical,80.6,-1.8,Moderate Improvement
+12247,East Kameng,Arunachal Pradesh,0,69365,79.3,Critical,81.1,-1.8,Moderate Improvement
+12248,Papum Pare,Arunachal Pradesh,0,85120,78.8,Critical,80.6,-1.8,Moderate Improvement
+12249,Upper Subansiri,Arunachal Pradesh,0,75692,79.0,Critical,80.8,-1.8,Moderate Improvement
+12250,West Siang,Arunachal Pradesh,0,97380,76.5,Critical,78.3,-1.8,Moderate Improvement
+12251,East Siang,Arunachal Pradesh,0,79883,78.6,Critical,80.4,-1.8,Moderate Improvement
+12252,Upper Siang,Arunachal Pradesh,0,33738,75.5,Critical,77.3,-1.8,Moderate Improvement
+12253,Changlang,Arunachal Pradesh,0,148729,72.9,Critical,74.7,-1.8,Moderate Improvement
+12254,Tirap,Arunachal Pradesh,0,99196,76.0,Critical,77.8,-1.8,Moderate Improvement
+12255,Lower Subansiri,Arunachal Pradesh,0,76768,78.9,Critical,80.7,-1.8,Moderate Improvement
+12256,Kurung Kumey,Arunachal Pradesh,0,104232,63.6,Serious,65.4,-1.8,Moderate Improvement
+12257,Dibang Valley,Arunachal Pradesh,0,6102,69.7,Critical,71.5,-1.8,Moderate Improvement
+12258,Lower Dibang Valley,Arunachal Pradesh,0,48762,81.4,Critical,83.2,-1.8,Moderate Improvement
+12259,Lohit,Arunachal Pradesh,0,130485,79.8,Critical,81.6,-1.8,Moderate Improvement
+12260,Anjaw,Arunachal Pradesh,0,23685,70.1,Critical,71.9,-1.8,Moderate Improvement
+13261,Mon,Nagaland,0,227259,82.1,Critical,77.6,4.5,Deteriorating (Widening Access Deficit)
+13262,Mokokchung,Nagaland,0,140416,69.1,Critical,64.6,4.5,Deteriorating (Widening Access Deficit)
+13263,Zunheboto,Nagaland,0,125328,64.6,Critical,60.1,4.5,Deteriorating (Widening Access Deficit)
+13264,Wokha,Nagaland,0,145799,71.4,Critical,66.9,4.5,Deteriorating (Widening Access Deficit)
+13265,Dimapur,Nagaland,0,176555,74.7,Critical,70.2,4.5,Deteriorating (Widening Access Deficit)
+13266,Phek,Nagaland,0,146215,65.2,Critical,60.7,4.5,Deteriorating (Widening Access Deficit)
+13267,Tuensang,Nagaland,0,169511,68.8,Critical,64.3,4.5,Deteriorating (Widening Access Deficit)
+13268,Longleng,Nagaland,0,44953,80.9,Critical,76.4,4.5,Deteriorating (Widening Access Deficit)
+13269,Kiphire,Nagaland,1,62030,80.5,Critical,76.0,4.5,Deteriorating (Widening Access Deficit)
+13270,Kohima,Nagaland,0,119151,60.8,Serious,56.3,4.5,Deteriorating (Widening Access Deficit)
+13271,Peren,Nagaland,0,84196,61.3,Serious,56.8,4.5,Deteriorating (Widening Access Deficit)
+14272,Senapati,Manipur,0,527392,59.7,Serious,61.5,-1.8,Moderate Improvement
+14273,Tamenglong,Manipur,0,138467,63.5,Serious,65.3,-1.8,Moderate Improvement
+14274,Churachandpur,Manipur,0,289701,69.8,Critical,71.6,-1.8,Moderate Improvement
+14275,Bishnupur,Manipur,0,170593,79.1,Critical,80.9,-1.8,Moderate Improvement
+14276,Thoubal,Manipur,0,308095,72.0,Critical,73.8,-1.8,Moderate Improvement
+14277,Imphal West,Manipur,0,223004,57.1,Serious,58.9,-1.8,Moderate Improvement
+14278,Imphal East,Manipur,0,305527,59.1,Serious,60.9,-1.8,Moderate Improvement
+14279,Ukhrul,Manipur,0,182835,75.3,Critical,77.1,-1.8,Moderate Improvement
+14280,Chandel,Manipur,1,147903,71.0,Critical,72.8,-1.8,Moderate Improvement
+15281,Mamit,Mizoram,1,79033,60.0,Serious,61.8,-1.8,Moderate Improvement
+15282,Kolasib,Mizoram,0,41767,80.8,Critical,82.6,-1.8,Moderate Improvement
+15283,Aizawl,Mizoram,0,93107,59.5,Serious,61.3,-1.8,Moderate Improvement
+15284,Champhai,Mizoram,0,84830,57.6,Serious,59.4,-1.8,Moderate Improvement
+15285,Serchhip,Mizoram,0,35741,77.6,Critical,79.4,-1.8,Moderate Improvement
+15286,Lunglei,Mizoram,0,101981,41.8,Moderate,43.6,-1.8,Moderate Improvement
+15287,Lawngtlai,Mizoram,0,108504,46.1,Moderate,47.9,-1.8,Moderate Improvement
+15288,Saiha,Mizoram,0,35443,77.2,Critical,79.0,-1.8,Moderate Improvement
+16289,West Tripura,Tripura,0,1113400,57.3,Serious,59.1,-1.8,Moderate Improvement
+16290,South Tripura,Tripura,0,820541,59.9,Serious,61.7,-1.8,Moderate Improvement
+16291,Dhalai,Tripura,1,368854,64.2,Critical,66.0,-1.8,Moderate Improvement
+16292,North Tripura,Tripura,0,611674,64.6,Critical,66.4,-1.8,Moderate Improvement
+17293,West Garo Hills,Meghalaya,0,687660,66.1,Critical,61.6,4.5,Deteriorating (Widening Access Deficit)
+17294,East Garo Hills,Meghalaya,0,325410,67.8,Critical,63.3,4.5,Deteriorating (Widening Access Deficit)
+17295,South Garo Hills,Meghalaya,0,156300,72.9,Critical,68.4,4.5,Deteriorating (Widening Access Deficit)
+17296,West Khasi Hills,Meghalaya,0,399023,75.0,Critical,70.5,4.5,Deteriorating (Widening Access Deficit)
+17297,Ribhoi,Meghalaya,1,285382,75.7,Critical,71.2,4.5,Deteriorating (Widening Access Deficit)
+17298,East Khasi Hills,Meghalaya,0,494310,73.2,Critical,68.7,4.5,Deteriorating (Widening Access Deficit)
+17299,Jaintia Hills,Meghalaya,0,437728,77.6,Critical,73.1,4.5,Deteriorating (Widening Access Deficit)
+18300,Kokrajhar,Assam,0,954861,46.6,Moderate,48.4,-1.8,Moderate Improvement
+18301,Dhubri,Assam,1,2009695,47.0,Moderate,48.8,-1.8,Moderate Improvement
+18302,Goalpara,Assam,1,1002544,46.8,Moderate,48.6,-1.8,Moderate Improvement
+18303,Barpeta,Assam,1,1768740,54.3,Serious,56.1,-1.8,Moderate Improvement
+18304,Morigaon,Assam,0,1006978,56.9,Serious,58.7,-1.8,Moderate Improvement
+18305,Nagaon,Assam,0,2781464,58.1,Serious,59.9,-1.8,Moderate Improvement
+18306,Sonitpur,Assam,0,1979673,60.3,Serious,62.1,-1.8,Moderate Improvement
+18307,Lakhimpur,Assam,0,1086801,60.8,Serious,62.6,-1.8,Moderate Improvement
+18308,Dhemaji,Assam,0,742339,42.6,Moderate,44.4,-1.8,Moderate Improvement
+18309,Tinsukia,Assam,0,1179750,48.7,Moderate,50.5,-1.8,Moderate Improvement
+18310,Dibrugarh,Assam,0,1230240,52.5,Moderate,54.3,-1.8,Moderate Improvement
+18311,Sivasagar,Assam,0,1193175,52.1,Moderate,53.9,-1.8,Moderate Improvement
+18312,Jorhat,Assam,0,993416,59.4,Serious,61.2,-1.8,Moderate Improvement
+18313,Golaghat,Assam,0,1114188,58.1,Serious,59.9,-1.8,Moderate Improvement
+18314,Karbi Anglong,Assam,0,951289,57.9,Serious,59.7,-1.8,Moderate Improvement
+18315,Dima Hasao,Assam,0,159387,65.8,Critical,67.6,-1.8,Moderate Improvement
+18316,Cachar,Assam,0,1611404,47.1,Moderate,48.9,-1.8,Moderate Improvement
+18317,Karimganj,Assam,0,1273936,49.3,Moderate,51.1,-1.8,Moderate Improvement
+18318,Hailakandi,Assam,1,697880,51.1,Moderate,52.9,-1.8,Moderate Improvement
+18319,Bongaigaon,Assam,0,711225,57.2,Serious,59.0,-1.8,Moderate Improvement
+18320,Chirang,Assam,0,515882,56.3,Serious,58.1,-1.8,Moderate Improvement
+18321,Kamrup,Assam,0,1591190,58.3,Serious,60.1,-1.8,Moderate Improvement
+18322,Kamrup Metropolitan,Assam,0,209472,64.5,Critical,66.3,-1.8,Moderate Improvement
+18323,Nalbari,Assam,0,793567,63.3,Serious,65.1,-1.8,Moderate Improvement
+18324,Baksa,Assam,1,1094580,49.2,Moderate,51.0,-1.8,Moderate Improvement
+18325,Darrang,Assam,1,1007131,51.6,Moderate,53.4,-1.8,Moderate Improvement
+18326,Udalguri,Assam,1,922277,48.5,Moderate,50.3,-1.8,Moderate Improvement
+19327,Darjiling,West Bengal,0,1238260,46.2,Moderate,48.0,-1.8,Moderate Improvement
+19328,Jalpaiguri,West Bengal,0,3173536,44.8,Moderate,46.6,-1.8,Moderate Improvement
+19329,Koch Bihar,West Bengal,0,2884801,48.6,Moderate,50.4,-1.8,Moderate Improvement
+19330,Uttar Dinajpur,West Bengal,0,3032131,49.6,Moderate,51.4,-1.8,Moderate Improvement
+19331,Dakshin Dinajpur,West Bengal,0,1630837,35.6,Moderate,37.4,-1.8,Moderate Improvement
+19332,Maldah,West Bengal,0,3962281,35.6,Moderate,37.4,-1.8,Moderate Improvement
+19333,Murshidabad,West Bengal,0,6605849,42.5,Moderate,44.3,-1.8,Moderate Improvement
+19334,Birbhum,West Bengal,0,3458274,40.3,Moderate,42.1,-1.8,Moderate Improvement
+19335,Barddhaman,West Bengal,0,5425940,44.1,Moderate,45.9,-1.8,Moderate Improvement
+19336,Nadia,West Bengal,0,4136857,50.0,Moderate,51.8,-1.8,Moderate Improvement
+19337,North Twenty Four Parganas,West Bengal,0,4857434,53.2,Serious,55.0,-1.8,Moderate Improvement
+19338,Hugli,West Bengal,0,3830339,48.3,Moderate,50.1,-1.8,Moderate Improvement
+19339,Bankura,West Bengal,0,3748120,36.4,Moderate,38.2,-1.8,Moderate Improvement
+19340,Puruliya,West Bengal,0,2917558,37.7,Moderate,39.5,-1.8,Moderate Improvement
+19341,Haora,West Bengal,0,1988412,47.1,Moderate,48.9,-1.8,Moderate Improvement
+19342,Kolkata,West Bengal,0,528480,48.3,Moderate,50.1,-1.8,Moderate Improvement
+19343,South Twenty Four Parganas,West Bengal,0,6737990,47.3,Moderate,49.1,-1.8,Moderate Improvement
+19344,Paschim Medinipur,West Bengal,0,5913060,43.1,Moderate,44.9,-1.8,Moderate Improvement
+19345,Purba Medinipur,West Bengal,0,5114567,49.9,Moderate,51.7,-1.8,Moderate Improvement
+20346,Garhwa,Jharkhand,1,1497444,71.7,Critical,68.9,2.8,Deteriorating (Widening Access Deficit)
+20347,Chatra,Jharkhand,1,1178388,55.1,Serious,52.3,2.8,Deteriorating (Widening Access Deficit)
+20348,Kodarma,Jharkhand,0,668631,62.4,Serious,59.6,2.8,Deteriorating (Widening Access Deficit)
+20349,Giridih,Jharkhand,1,2684813,63.0,Serious,60.2,2.8,Deteriorating (Widening Access Deficit)
+20350,Deoghar,Jharkhand,0,1446277,64.4,Critical,61.6,2.8,Deteriorating (Widening Access Deficit)
+20351,Godda,Jharkhand,1,1506626,68.7,Critical,65.9,2.8,Deteriorating (Widening Access Deficit)
+20352,Sahibganj,Jharkhand,0,1193510,72.1,Critical,69.3,2.8,Deteriorating (Widening Access Deficit)
+20353,Pakur,Jharkhand,1,1007637,68.3,Critical,65.5,2.8,Deteriorating (Widening Access Deficit)
+20354,Dhanbad,Jharkhand,0,1267117,63.9,Critical,61.1,2.8,Deteriorating (Widening Access Deficit)
+20355,Bokaro,Jharkhand,1,1229380,65.8,Critical,63.0,2.8,Deteriorating (Widening Access Deficit)
+20356,Lohardaga,Jharkhand,1,485607,59.6,Serious,56.8,2.8,Deteriorating (Widening Access Deficit)
+20357,Purbi Singhbhum,Jharkhand,0,1206752,70.9,Critical,68.1,2.8,Deteriorating (Widening Access Deficit)
+20358,Palamu,Jharkhand,1,2048578,67.6,Critical,64.8,2.8,Deteriorating (Widening Access Deficit)
+20359,Latehar,Jharkhand,1,803237,66.4,Critical,63.6,2.8,Deteriorating (Widening Access Deficit)
+20360,Hazaribagh,Jharkhand,1,1722979,67.9,Critical,65.1,2.8,Deteriorating (Widening Access Deficit)
+20361,Ramgarh,Jharkhand,1,610488,75.7,Critical,72.9,2.8,Deteriorating (Widening Access Deficit)
+20362,Dumka,Jharkhand,1,1487075,55.6,Serious,52.8,2.8,Deteriorating (Widening Access Deficit)
+20363,Jamtara,Jharkhand,0,854609,61.4,Serious,58.6,2.8,Deteriorating (Widening Access Deficit)
+20364,Ranchi,Jharkhand,1,2032345,67.1,Critical,64.3,2.8,Deteriorating (Widening Access Deficit)
+20365,Khunti,Jharkhand,1,585206,64.8,Critical,62.0,2.8,Deteriorating (Widening Access Deficit)
+20366,Gumla,Jharkhand,1,1154516,67.2,Critical,64.4,2.8,Deteriorating (Widening Access Deficit)
+20367,Simdega,Jharkhand,1,674460,68.9,Critical,66.1,2.8,Deteriorating (Widening Access Deficit)
+20368,Pashchimi Singhbhum,Jharkhand,0,1531991,66.5,Critical,63.7,2.8,Deteriorating (Widening Access Deficit)
+20369,Saraikela-Kharsawan,Jharkhand,0,981297,72.0,Critical,69.2,2.8,Deteriorating (Widening Access Deficit)
+21370,Bargarh,Odisha,0,1523925,40.7,Moderate,47.9,-7.2,Significant Improvement (Narrowing Gap)
+21371,Jharsuguda,Odisha,0,387327,45.7,Moderate,52.9,-7.2,Significant Improvement (Narrowing Gap)
+21372,Sambalpur,Odisha,0,835537,51.2,Moderate,58.4,-7.2,Significant Improvement (Narrowing Gap)
+21373,Debagarh,Odisha,0,331863,54.1,Serious,61.3,-7.2,Significant Improvement (Narrowing Gap)
+21374,Sundargarh,Odisha,0,1507405,54.1,Serious,61.3,-7.2,Significant Improvement (Narrowing Gap)
+21375,Kendujhar,Odisha,0,1765960,57.0,Serious,64.2,-7.2,Significant Improvement (Narrowing Gap)
+21376,Mayurbhanj,Odisha,0,2643502,55.6,Serious,62.8,-7.2,Significant Improvement (Narrowing Gap)
+21377,Baleshwar,Odisha,0,2341234,36.3,Moderate,43.5,-7.2,Significant Improvement (Narrowing Gap)
+21378,Bhadrak,Odisha,0,1509219,43.4,Moderate,50.6,-7.2,Significant Improvement (Narrowing Gap)
+21379,Kendrapara,Odisha,0,1563910,45.6,Moderate,52.8,-7.2,Significant Improvement (Narrowing Gap)
+21380,Jagatsinghapur,Odisha,0,1145236,49.2,Moderate,56.4,-7.2,Significant Improvement (Narrowing Gap)
+21381,Cuttack,Odisha,0,2207988,54.1,Serious,61.3,-7.2,Significant Improvement (Narrowing Gap)
+21382,Jajapur,Odisha,0,1919935,52.0,Moderate,59.2,-7.2,Significant Improvement (Narrowing Gap)
+21383,Dhenkanal,Odisha,1,1224875,52.7,Moderate,59.9,-7.2,Significant Improvement (Narrowing Gap)
+21384,Anugul,Odisha,0,1199955,60.0,Serious,67.2,-7.2,Significant Improvement (Narrowing Gap)
+21385,Nayagarh,Odisha,0,1002350,40.8,Moderate,48.0,-7.2,Significant Improvement (Narrowing Gap)
+21386,Khordha,Odisha,0,1244652,50.4,Moderate,57.6,-7.2,Significant Improvement (Narrowing Gap)
+21387,Puri,Odisha,0,1652160,48.1,Moderate,55.3,-7.2,Significant Improvement (Narrowing Gap)
+21388,Ganjam,Odisha,0,3171891,49.5,Moderate,56.7,-7.2,Significant Improvement (Narrowing Gap)
+21389,Gajapati,Odisha,1,575675,50.6,Moderate,57.8,-7.2,Significant Improvement (Narrowing Gap)
+21390,Kandhamal,Odisha,1,756299,57.1,Serious,64.3,-7.2,Significant Improvement (Narrowing Gap)
+21391,Baudh,Odisha,0,482006,58.1,Serious,65.3,-7.2,Significant Improvement (Narrowing Gap)
+21392,Subarnapur,Odisha,0,640086,61.3,Serious,68.5,-7.2,Significant Improvement (Narrowing Gap)
+21393,Balangir,Odisha,0,1673558,43.3,Moderate,50.5,-7.2,Significant Improvement (Narrowing Gap)
+21394,Nuapada,Odisha,1,660535,43.8,Moderate,51.0,-7.2,Significant Improvement (Narrowing Gap)
+21395,Kalahandi,Odisha,1,1668655,45.3,Moderate,52.5,-7.2,Significant Improvement (Narrowing Gap)
+21396,Rayagada,Odisha,1,919781,51.9,Moderate,59.1,-7.2,Significant Improvement (Narrowing Gap)
+21397,Nabarangapur,Odisha,1,1290051,52.5,Moderate,59.7,-7.2,Significant Improvement (Narrowing Gap)
+21398,Koraput,Odisha,1,1313357,53.6,Serious,60.8,-7.2,Significant Improvement (Narrowing Gap)
+21399,Malkangiri,Odisha,1,642853,62.3,Serious,69.5,-7.2,Significant Improvement (Narrowing Gap)
+22400,Koriya,Chhattisgarh,0,526958,52.2,Moderate,59.4,-7.2,Significant Improvement (Narrowing Gap)
+22401,Surguja,Chhattisgarh,0,2502623,48.0,Moderate,55.2,-7.2,Significant Improvement (Narrowing Gap)
+22402,Jashpur,Chhattisgarh,0,922244,55.8,Serious,63.0,-7.2,Significant Improvement (Narrowing Gap)
+22403,Raigarh,Chhattisgarh,0,1498857,52.5,Moderate,59.7,-7.2,Significant Improvement (Narrowing Gap)
+22404,Korba,Chhattisgarh,1,893259,58.9,Serious,66.1,-7.2,Significant Improvement (Narrowing Gap)
+22405,Janjgir - Champa,Chhattisgarh,0,1662623,58.4,Serious,65.6,-7.2,Significant Improvement (Narrowing Gap)
+22406,Bilaspur,Chhattisgarh,0,2365207,59.6,Serious,66.8,-7.2,Significant Improvement (Narrowing Gap)
+22407,Kabeerdham,Chhattisgarh,0,869615,56.3,Serious,63.5,-7.2,Significant Improvement (Narrowing Gap)
+22408,Rajnandgaon,Chhattisgarh,1,1472811,47.3,Moderate,54.5,-7.2,Significant Improvement (Narrowing Gap)
+22409,Durg,Chhattisgarh,0,2407430,52.5,Moderate,59.7,-7.2,Significant Improvement (Narrowing Gap)
+22410,Raipur,Chhattisgarh,0,3053290,52.8,Serious,60.0,-7.2,Significant Improvement (Narrowing Gap)
+22411,Mahasamund,Chhattisgarh,1,1089212,54.8,Serious,62.0,-7.2,Significant Improvement (Narrowing Gap)
+22412,Dhamtari,Chhattisgarh,0,764029,55.8,Serious,63.0,-7.2,Significant Improvement (Narrowing Gap)
+22413,Uttar Bastar Kanker,Chhattisgarh,1,778277,58.3,Serious,65.5,-7.2,Significant Improvement (Narrowing Gap)
+22414,Bastar,Chhattisgarh,1,1435464,64.2,Critical,71.4,-7.2,Significant Improvement (Narrowing Gap)
+22415,Narayanpur,Chhattisgarh,1,135543,59.9,Serious,67.1,-7.2,Significant Improvement (Narrowing Gap)
+22416,Dakshin Bastar Dantewada,Chhattisgarh,1,491633,53.7,Serious,60.9,-7.2,Significant Improvement (Narrowing Gap)
+22417,Bijapur,Chhattisgarh,1,262847,58.6,Serious,65.8,-7.2,Significant Improvement (Narrowing Gap)
+23418,Sheopur,Madhya Pradesh,0,708889,56.7,Serious,58.5,-1.8,Moderate Improvement
+23419,Morena,Madhya Pradesh,0,1834515,57.8,Serious,59.6,-1.8,Moderate Improvement
+23420,Bhind,Madhya Pradesh,0,1556221,60.7,Serious,62.5,-1.8,Moderate Improvement
+23421,Gwalior,Madhya Pradesh,0,955833,62.8,Serious,64.6,-1.8,Moderate Improvement
+23422,Datia,Madhya Pradesh,0,750292,64.8,Critical,66.6,-1.8,Moderate Improvement
+23423,Shivpuri,Madhya Pradesh,0,1770069,66.9,Critical,68.7,-1.8,Moderate Improvement
+23424,Tikamgarh,Madhya Pradesh,0,1475662,48.6,Moderate,50.4,-1.8,Moderate Improvement
+23425,Chhatarpur,Madhya Pradesh,1,1704329,52.6,Moderate,54.4,-1.8,Moderate Improvement
+23426,Panna,Madhya Pradesh,0,1094453,58.0,Serious,59.8,-1.8,Moderate Improvement
+23427,Sagar,Madhya Pradesh,0,2104862,58.0,Serious,59.8,-1.8,Moderate Improvement
+23428,Damoh,Madhya Pradesh,1,1256309,57.3,Serious,59.1,-1.8,Moderate Improvement
+23429,Satna,Madhya Pradesh,0,2165300,63.9,Critical,65.7,-1.8,Moderate Improvement
+23430,Rewa,Madhya Pradesh,0,2427736,62.1,Serious,63.9,-1.8,Moderate Improvement
+23431,Umaria,Madhya Pradesh,0,641909,47.9,Moderate,49.7,-1.8,Moderate Improvement
+23432,Neemuch,Madhya Pradesh,0,720020,49.4,Moderate,51.2,-1.8,Moderate Improvement
+23433,Mandsaur,Madhya Pradesh,0,1278070,50.3,Moderate,52.1,-1.8,Moderate Improvement
+23434,Ratlam,Madhya Pradesh,0,1257704,54.6,Serious,56.4,-1.8,Moderate Improvement
+23435,Ujjain,Madhya Pradesh,0,1479282,58.5,Serious,60.3,-1.8,Moderate Improvement
+23436,Shajapur,Madhya Pradesh,0,1481984,59.1,Serious,60.9,-1.8,Moderate Improvement
+23437,Dewas,Madhya Pradesh,0,1385629,58.1,Serious,59.9,-1.8,Moderate Improvement
+23438,Dhar,Madhya Pradesh,0,2117526,63.4,Serious,65.2,-1.8,Moderate Improvement
+23439,Indore,Madhya Pradesh,0,1009096,57.4,Serious,59.2,-1.8,Moderate Improvement
+23440,Khargone (West Nimar),Madhya Pradesh,0,1891533,45.8,Moderate,47.6,-1.8,Moderate Improvement
+23441,Barwani,Madhya Pradesh,1,1404711,52.6,Moderate,54.4,-1.8,Moderate Improvement
+23442,Rajgarh,Madhya Pradesh,1,1547388,54.6,Serious,56.4,-1.8,Moderate Improvement
+23443,Vidisha,Madhya Pradesh,1,1373929,59.2,Serious,61.0,-1.8,Moderate Improvement
+23444,Bhopal,Madhya Pradesh,0,487435,58.0,Serious,59.8,-1.8,Moderate Improvement
+23445,Sehore,Madhya Pradesh,0,1303396,62.4,Serious,64.2,-1.8,Moderate Improvement
+23446,Raisen,Madhya Pradesh,0,1244643,59.9,Serious,61.7,-1.8,Moderate Improvement
+23447,Betul,Madhya Pradesh,0,1497060,52.2,Moderate,54.0,-1.8,Moderate Improvement
+23448,Harda,Madhya Pradesh,0,538919,56.8,Serious,58.6,-1.8,Moderate Improvement
+23449,Hoshangabad,Madhya Pradesh,0,999760,53.9,Serious,55.7,-1.8,Moderate Improvement
+23450,Katni,Madhya Pradesh,0,1238575,59.2,Serious,61.0,-1.8,Moderate Improvement
+23451,Jabalpur,Madhya Pradesh,0,1300728,64.4,Critical,66.2,-1.8,Moderate Improvement
+23452,Narsimhapur,Madhya Pradesh,0,1075501,59.9,Serious,61.7,-1.8,Moderate Improvement
+23453,Dindori,Madhya Pradesh,0,816982,64.9,Critical,66.7,-1.8,Moderate Improvement
+23454,Mandla,Madhya Pradesh,0,1127878,45.9,Moderate,47.7,-1.8,Moderate Improvement
+23455,Chhindwara,Madhya Pradesh,0,1889445,47.4,Moderate,49.2,-1.8,Moderate Improvement
+23456,Seoni,Madhya Pradesh,0,1463326,53.5,Serious,55.3,-1.8,Moderate Improvement
+23457,Balaghat,Madhya Pradesh,0,1751812,52.8,Serious,54.6,-1.8,Moderate Improvement
+23458,Guna,Madhya Pradesh,1,1122644,56.0,Serious,57.8,-1.8,Moderate Improvement
+23459,Ashoknagar,Madhya Pradesh,0,839983,62.7,Serious,64.5,-1.8,Moderate Improvement
+23460,Shahdol,Madhya Pradesh,0,1035281,63.8,Critical,65.6,-1.8,Moderate Improvement
+23461,Anuppur,Madhya Pradesh,0,644140,65.1,Critical,66.9,-1.8,Moderate Improvement
+23462,Sidhi,Madhya Pradesh,0,1237706,51.3,Moderate,53.1,-1.8,Moderate Improvement
+23463,Singrauli,Madhya Pradesh,1,1136481,52.1,Moderate,53.9,-1.8,Moderate Improvement
+23464,Jhabua,Madhya Pradesh,0,1111791,51.2,Moderate,53.0,-1.8,Moderate Improvement
+23465,Alirajpur,Madhya Pradesh,0,797229,57.2,Serious,59.0,-1.8,Moderate Improvement
+23466,Khandwa (East Nimar),Madhya Pradesh,1,1281367,55.3,Serious,57.1,-1.8,Moderate Improvement
+23467,Burhanpur,Madhya Pradesh,0,595469,58.4,Serious,60.2,-1.8,Moderate Improvement
+24468,Kachchh,Gujarat,0,1620587,40.4,Moderate,42.2,-1.8,Moderate Improvement
+24469,Banas Kantha,Gujarat,0,3033891,37.8,Moderate,39.6,-1.8,Moderate Improvement
+24470,Patan,Gujarat,0,1175454,21.5,Adequate,23.3,-1.8,Moderate Improvement
+24471,Mahesana,Gujarat,0,1721765,30.0,Adequate,31.8,-1.8,Moderate Improvement
+24472,Sabar Kantha,Gujarat,0,2327886,27.6,Adequate,29.4,-1.8,Moderate Improvement
+24473,Gandhinagar,Gujarat,0,895086,31.0,Adequate,32.8,-1.8,Moderate Improvement
+24474,Ahmadabad,Gujarat,0,1358923,40.6,Moderate,42.4,-1.8,Moderate Improvement
+24475,Surendranagar,Gujarat,0,1401991,35.4,Moderate,37.2,-1.8,Moderate Improvement
+24476,Rajkot,Gujarat,0,1735690,42.6,Moderate,44.4,-1.8,Moderate Improvement
+24477,Jamnagar,Gujarat,0,1360546,33.3,Adequate,35.1,-1.8,Moderate Improvement
+24478,Porbandar,Gujarat,0,359070,37.0,Moderate,38.8,-1.8,Moderate Improvement
+24479,Junagadh,Gujarat,0,2026003,25.4,Adequate,27.2,-1.8,Moderate Improvement
+24480,Amreli,Gujarat,0,1293560,31.3,Adequate,33.1,-1.8,Moderate Improvement
+24481,Bhavnagar,Gujarat,0,1757848,32.7,Adequate,34.5,-1.8,Moderate Improvement
+24482,Anand,Gujarat,0,1629770,30.7,Adequate,32.5,-1.8,Moderate Improvement
+24483,Kheda,Gujarat,0,2000823,37.1,Moderate,38.9,-1.8,Moderate Improvement
+24484,Panch Mahals,Gujarat,0,2288635,35.7,Moderate,37.5,-1.8,Moderate Improvement
+24485,Dohad,Gujarat,0,2144438,25.2,Adequate,27.0,-1.8,Moderate Improvement
+24486,Vadodara,Gujarat,0,2155841,33.0,Adequate,34.8,-1.8,Moderate Improvement
+24487,Narmada,Gujarat,1,596168,27.6,Adequate,29.4,-1.8,Moderate Improvement
+24488,Bharuch,Gujarat,0,1134575,30.1,Adequate,31.9,-1.8,Moderate Improvement
+24489,The Dangs,Gujarat,0,233950,36.9,Moderate,38.7,-1.8,Moderate Improvement
+24490,Navsari,Gujarat,0,1020297,34.3,Adequate,36.1,-1.8,Moderate Improvement
+24491,Valsad,Gujarat,0,1053091,40.4,Moderate,42.2,-1.8,Moderate Improvement
+24492,Surat,Gujarat,0,1388208,50.2,Moderate,52.0,-1.8,Moderate Improvement
+24493,Tapi,Gujarat,0,832781,26.2,Adequate,28.0,-1.8,Moderate Improvement
+26494,Diu,Dadra & Nagar Haveli and Daman & Diu,0,30852,67.0,Critical,68.8,-1.8,Moderate Improvement
+26495,Daman,Dadra & Nagar Haveli and Daman & Diu,0,30706,72.0,Critical,73.8,-1.8,Moderate Improvement
+26496,Dadra AND Nagar Haveli,Dadra & Nagar Haveli and Daman & Diu,0,173844,46.1,Moderate,47.9,-1.8,Moderate Improvement
+27497,Nandurbar,Maharashtra,1,1573988,34.3,Adequate,36.1,-1.8,Moderate Improvement
+27498,Dhule,Maharashtra,0,1721931,35.0,Adequate,36.8,-1.8,Moderate Improvement
+27499,Jalgaon,Maharashtra,0,3339460,36.9,Moderate,38.7,-1.8,Moderate Improvement
+27500,Buldana,Maharashtra,0,2370371,21.1,Adequate,22.9,-1.8,Moderate Improvement
+27501,Akola,Maharashtra,0,1285795,33.9,Adequate,35.7,-1.8,Moderate Improvement
+27502,Washim,Maharashtra,1,1153870,29.5,Adequate,31.3,-1.8,Moderate Improvement
+27503,Amravati,Maharashtra,0,2180857,30.1,Adequate,31.9,-1.8,Moderate Improvement
+27504,Wardha,Maharashtra,0,1042127,35.0,Adequate,36.8,-1.8,Moderate Improvement
+27505,Nagpur,Maharashtra,0,1777435,43.9,Moderate,45.7,-1.8,Moderate Improvement
+27506,Bhandara,Maharashtra,0,1108760,36.4,Moderate,38.2,-1.8,Moderate Improvement
+27507,Gondiya,Maharashtra,0,1268801,39.3,Moderate,41.1,-1.8,Moderate Improvement
+27508,Gadchiroli,Maharashtra,1,1104359,27.4,Adequate,29.2,-1.8,Moderate Improvement
+27509,Chandrapur,Maharashtra,0,1685410,28.3,Adequate,30.1,-1.8,Moderate Improvement
+27510,Yavatmal,Maharashtra,0,2535177,29.8,Adequate,31.6,-1.8,Moderate Improvement
+27511,Nanded,Maharashtra,0,2804750,31.3,Adequate,33.1,-1.8,Moderate Improvement
+27512,Hingoli,Maharashtra,0,1164316,31.0,Adequate,32.8,-1.8,Moderate Improvement
+27513,Parbhani,Maharashtra,0,1462909,38.4,Moderate,40.2,-1.8,Moderate Improvement
+27514,Jalna,Maharashtra,0,1829038,38.7,Moderate,40.5,-1.8,Moderate Improvement
+27515,Aurangabad,Maharashtra,0,2419362,41.8,Moderate,43.6,-1.8,Moderate Improvement
+27516,Nashik,Maharashtra,0,3839771,30.6,Adequate,32.4,-1.8,Moderate Improvement
+27517,Thane,Maharashtra,0,2531545,40.8,Moderate,42.6,-1.8,Moderate Improvement
+27518,Mumbai Suburban,Maharashtra,0,1113893,35.7,Moderate,37.5,-1.8,Moderate Improvement
+27519,Mumbai,Maharashtra,0,367300,48.5,Moderate,50.3,-1.8,Moderate Improvement
+27520,Raigarh,Maharashtra,0,1853782,35.6,Moderate,37.4,-1.8,Moderate Improvement
+27521,Pune,Maharashtra,0,3956468,44.4,Moderate,46.2,-1.8,Moderate Improvement
+27522,Ahmadnagar,Maharashtra,0,4146646,38.1,Moderate,39.9,-1.8,Moderate Improvement
+27523,Bid,Maharashtra,0,2416970,39.7,Moderate,41.5,-1.8,Moderate Improvement
+27524,Latur,Maharashtra,0,2083386,23.5,Adequate,25.3,-1.8,Moderate Improvement
+27525,Osmanabad,Maharashtra,1,1586327,32.0,Adequate,33.8,-1.8,Moderate Improvement
+27526,Solapur,Maharashtra,0,3378200,31.7,Adequate,33.5,-1.8,Moderate Improvement
+27527,Satara,Maharashtra,0,2766297,28.9,Adequate,30.7,-1.8,Moderate Improvement
+27528,Ratnagiri,Maharashtra,0,1577892,36.3,Moderate,38.1,-1.8,Moderate Improvement
+27529,Sindhudurg,Maharashtra,0,855419,36.9,Moderate,38.7,-1.8,Moderate Improvement
+27530,Kolhapur,Maharashtra,0,3036371,36.8,Moderate,38.6,-1.8,Moderate Improvement
+27531,Sangli,Maharashtra,0,2403716,29.9,Adequate,31.7,-1.8,Moderate Improvement
+36532,Adilabad,Telangana,0,2285358,23.7,Adequate,25.5,-1.8,Moderate Improvement
+36533,Nizamabad,Telangana,0,2284158,23.2,Adequate,25.0,-1.8,Moderate Improvement
+36534,Karimnagar,Telangana,0,3243730,27.8,Adequate,29.6,-1.8,Moderate Improvement
+36535,Medak,Telangana,0,2603708,26.4,Adequate,28.2,-1.8,Moderate Improvement
+36536,Hyderabad,Telangana,0,460478,36.9,Moderate,38.7,-1.8,Moderate Improvement
+36537,Rangareddy,Telangana,0,1672607,42.0,Moderate,43.8,-1.8,Moderate Improvement
+36538,Mahbubnagar,Telangana,0,3887194,30.0,Adequate,31.8,-1.8,Moderate Improvement
+36539,Nalgonda,Telangana,0,3218462,20.0,Adequate,21.8,-1.8,Moderate Improvement
+36540,Warangal,Telangana,0,2904503,23.5,Adequate,25.3,-1.8,Moderate Improvement
+36541,Khammam,Telangana,0,2453638,23.8,Adequate,25.6,-1.8,Moderate Improvement
+28542,Srikakulam,Andhra Pradesh,0,2503264,27.0,Adequate,28.8,-1.8,Moderate Improvement
+28543,Vizianagaram,Andhra Pradesh,0,2057454,28.3,Adequate,30.1,-1.8,Moderate Improvement
+28544,Visakhapatnam,Andhra Pradesh,0,2482497,33.9,Adequate,35.7,-1.8,Moderate Improvement
+28545,East Godavari,Andhra Pradesh,0,4274313,30.3,Adequate,32.1,-1.8,Moderate Improvement
+28546,West Godavari,Andhra Pradesh,0,3506283,31.0,Adequate,32.8,-1.8,Moderate Improvement
+28547,Krishna,Andhra Pradesh,0,3088972,23.6,Adequate,25.4,-1.8,Moderate Improvement
+28548,Guntur,Andhra Pradesh,0,3667559,24.4,Adequate,26.2,-1.8,Moderate Improvement
+28549,Prakasam,Andhra Pradesh,0,3029398,24.8,Adequate,26.6,-1.8,Moderate Improvement
+28550,Sri Potti Sriramulu Nellore,Andhra Pradesh,0,2377930,26.7,Adequate,28.5,-1.8,Moderate Improvement
+28551,Y.S.R.,Andhra Pradesh,0,2137759,24.7,Adequate,26.5,-1.8,Moderate Improvement
+28552,Kurnool,Andhra Pradesh,0,3233766,30.5,Adequate,32.3,-1.8,Moderate Improvement
+28553,Anantapur,Andhra Pradesh,0,3287803,30.8,Adequate,32.6,-1.8,Moderate Improvement
+28554,Chittoor,Andhra Pradesh,0,3227031,20.1,Adequate,21.9,-1.8,Moderate Improvement
+29555,Belgaum,Karnataka,0,4024671,24.1,Adequate,25.9,-1.8,Moderate Improvement
+29556,Bagalkot,Karnataka,0,1443063,25.7,Adequate,27.5,-1.8,Moderate Improvement
+29557,Bijapur,Karnataka,1,1887737,22.5,Adequate,24.3,-1.8,Moderate Improvement
+29558,Bidar,Karnataka,0,1448839,28.9,Adequate,30.7,-1.8,Moderate Improvement
+29559,Raichur,Karnataka,1,1612926,29.8,Adequate,31.6,-1.8,Moderate Improvement
+29560,Koppal,Karnataka,0,1296223,31.0,Adequate,32.8,-1.8,Moderate Improvement
+29561,Gadag,Karnataka,0,757371,37.8,Moderate,39.6,-1.8,Moderate Improvement
+29562,Dharwad,Karnataka,0,880782,30.0,Adequate,31.8,-1.8,Moderate Improvement
+29563,Uttara Kannada,Karnataka,0,1167240,23.8,Adequate,25.6,-1.8,Moderate Improvement
+29564,Haveri,Karnataka,0,1404117,26.3,Adequate,28.1,-1.8,Moderate Improvement
+29565,Bellary,Karnataka,0,1686272,28.0,Adequate,29.8,-1.8,Moderate Improvement
+29566,Chitradurga,Karnataka,0,1496459,29.0,Adequate,30.8,-1.8,Moderate Improvement
+29567,Davanagere,Karnataka,0,1499925,31.3,Adequate,33.1,-1.8,Moderate Improvement
+29568,Shimoga,Karnataka,0,1286061,32.7,Adequate,34.5,-1.8,Moderate Improvement
+29569,Udupi,Karnataka,0,950875,35.6,Moderate,37.4,-1.8,Moderate Improvement
+29570,Chikmagalur,Karnataka,0,1042544,26.3,Adequate,28.1,-1.8,Moderate Improvement
+29571,Tumkur,Karnataka,0,2379451,24.3,Adequate,26.1,-1.8,Moderate Improvement
+29572,Bangalore,Karnataka,0,1020860,41.3,Moderate,43.1,-1.8,Moderate Improvement
+29573,Mandya,Karnataka,0,1699900,25.7,Adequate,27.5,-1.8,Moderate Improvement
+29574,Hassan,Karnataka,0,1616308,25.6,Adequate,27.4,-1.8,Moderate Improvement
+29575,Dakshina Kannada,Karnataka,0,1234092,35.6,Moderate,37.4,-1.8,Moderate Improvement
+29576,Kodagu,Karnataka,0,544187,39.2,Moderate,41.0,-1.8,Moderate Improvement
+29577,Mysore,Karnataka,0,2032123,22.5,Adequate,24.3,-1.8,Moderate Improvement
+29578,Chamarajanagar,Karnataka,0,966987,17.4,Adequate,19.2,-1.8,Moderate Improvement
+29579,Gulbarga,Karnataka,0,1977076,28.1,Adequate,29.9,-1.8,Moderate Improvement
+29580,Yadgir,Karnataka,1,1070244,25.4,Adequate,27.2,-1.8,Moderate Improvement
+29581,Kolar,Karnataka,0,1211849,26.4,Adequate,28.2,-1.8,Moderate Improvement
+29582,Chikkaballapura,Karnataka,0,1115475,30.9,Adequate,32.7,-1.8,Moderate Improvement
+29583,Bangalore Rural,Karnataka,0,809023,32.5,Adequate,34.3,-1.8,Moderate Improvement
+29584,Ramanagara,Karnataka,0,947720,31.1,Adequate,32.9,-1.8,Moderate Improvement
+30585,North Goa,Goa,0,316637,29.8,Adequate,33.3,-3.5,Moderate Improvement
+30586,South Goa,Goa,0,245147,31.6,Adequate,35.1,-3.5,Moderate Improvement
+31587,Lakshadweep,Lakshadweep,0,16961,64.3,Critical,66.1,-1.8,Moderate Improvement
+32588,Kasaragod,Kerala,0,845891,21.7,Adequate,25.2,-3.5,Moderate Improvement
+32589,Kannur,Kerala,0,951480,25.3,Adequate,28.8,-3.5,Moderate Improvement
+32590,Wayanad,Kerala,1,840826,24.0,Adequate,27.5,-3.5,Moderate Improvement
+32591,Kozhikode,Kerala,0,1083999,28.3,Adequate,31.8,-3.5,Moderate Improvement
+32592,Malappuram,Kerala,0,2422906,19.9,Adequate,23.4,-3.5,Moderate Improvement
+32593,Palakkad,Kerala,0,2247546,8.8,Adequate,12.3,-3.5,Moderate Improvement
+32594,Thrissur,Kerala,0,1073427,26.8,Adequate,30.3,-3.5,Moderate Improvement
+32595,Ernakulam,Kerala,0,1109725,23.4,Adequate,26.9,-3.5,Moderate Improvement
+32596,Idukki,Kerala,0,1131172,9.4,Adequate,12.9,-3.5,Moderate Improvement
+32597,Kottayam,Kerala,0,1507509,16.4,Adequate,19.9,-3.5,Moderate Improvement
+32598,Alappuzha,Kerala,0,1047015,20.6,Adequate,24.1,-3.5,Moderate Improvement
+32599,Pathanamthitta,Kerala,0,1128953,11.3,Adequate,14.8,-3.5,Moderate Improvement
+32600,Kollam,Kerala,0,1602661,19.4,Adequate,22.9,-3.5,Moderate Improvement
+32601,Thiruvananthapuram,Kerala,0,1696642,17.3,Adequate,20.8,-3.5,Moderate Improvement
+33602,Thiruvallur,Tamil Nadu,0,1408406,21.4,Adequate,24.9,-3.5,Moderate Improvement
+33603,Chennai,Tamil Nadu,0,515388,29.7,Adequate,33.2,-3.5,Moderate Improvement
+33604,Kancheepuram,Tamil Nadu,0,1578905,24.1,Adequate,27.6,-3.5,Moderate Improvement
+33605,Vellore,Tamil Nadu,0,2463650,16.1,Adequate,19.6,-3.5,Moderate Improvement
+33606,Tiruvannamalai,Tamil Nadu,0,2134448,18.3,Adequate,21.8,-3.5,Moderate Improvement
+33607,Viluppuram,Tamil Nadu,0,3155460,15.1,Adequate,18.6,-3.5,Moderate Improvement
+33608,Salem,Tamil Nadu,0,1861202,15.4,Adequate,18.9,-3.5,Moderate Improvement
+33609,Namakkal,Tamil Nadu,0,1112938,19.5,Adequate,23.0,-3.5,Moderate Improvement
+33610,Erode,Tamil Nadu,0,1198794,21.3,Adequate,24.8,-3.5,Moderate Improvement
+33611,The Nilgiris,Tamil Nadu,0,340966,22.2,Adequate,25.7,-3.5,Moderate Improvement
+33612,Dindigul,Tamil Nadu,0,1467085,20.6,Adequate,24.1,-3.5,Moderate Improvement
+33613,Karur,Tamil Nadu,0,676619,23.1,Adequate,26.6,-3.5,Moderate Improvement
+33614,Tiruchirappalli,Tamil Nadu,0,1536895,19.4,Adequate,22.9,-3.5,Moderate Improvement
+33615,Perambalur,Tamil Nadu,0,508680,25.3,Adequate,28.8,-3.5,Moderate Improvement
+33616,Ariyalur,Tamil Nadu,0,726107,11.7,Adequate,15.2,-3.5,Moderate Improvement
+33617,Cuddalore,Tamil Nadu,0,1867083,11.4,Adequate,14.9,-3.5,Moderate Improvement
+33618,Nagapattinam,Tamil Nadu,0,1360511,16.8,Adequate,20.3,-3.5,Moderate Improvement
+33619,Thiruvarur,Tamil Nadu,0,1086940,14.0,Adequate,17.5,-3.5,Moderate Improvement
+33620,Thanjavur,Tamil Nadu,0,1670808,15.3,Adequate,18.8,-3.5,Moderate Improvement
+33621,Pudukkottai,Tamil Nadu,0,1401845,19.2,Adequate,22.7,-3.5,Moderate Improvement
+33622,Sivaganga,Tamil Nadu,0,999560,19.6,Adequate,23.1,-3.5,Moderate Improvement
+33623,Madurai,Tamil Nadu,0,1371694,26.1,Adequate,29.6,-3.5,Moderate Improvement
+33624,Theni,Tamil Nadu,0,627357,26.7,Adequate,30.2,-3.5,Moderate Improvement
+33625,Virudhunagar,Tamil Nadu,1,1050248,20.6,Adequate,24.1,-3.5,Moderate Improvement
+33626,Ramanathapuram,Tamil Nadu,1,1029036,12.6,Adequate,16.1,-3.5,Moderate Improvement
+33627,Thoothukkudi,Tamil Nadu,0,1008838,24.0,Adequate,27.5,-3.5,Moderate Improvement
+33628,Tirunelveli,Tamil Nadu,0,1729650,21.2,Adequate,24.7,-3.5,Moderate Improvement
+33629,Kanniyakumari,Tamil Nadu,0,356079,30.2,Adequate,33.7,-3.5,Moderate Improvement
+33630,Dharmapuri,Tamil Nadu,0,1338344,21.4,Adequate,24.9,-3.5,Moderate Improvement
+33631,Krishnagiri,Tamil Nadu,0,1548835,12.5,Adequate,16.0,-3.5,Moderate Improvement
+33632,Coimbatore,Tamil Nadu,0,919454,22.5,Adequate,26.0,-3.5,Moderate Improvement
+33633,Tiruppur,Tamil Nadu,0,1079687,27.3,Adequate,30.8,-3.5,Moderate Improvement
+34634,Yanam,Puducherry,0,6209,64.4,Critical,66.2,-1.8,Moderate Improvement
+34635,PONDICHERRY,Puducherry,0,313000,24.8,Adequate,26.6,-1.8,Moderate Improvement
+34636,Mahe,Puducherry,0,4667,64.4,Critical,66.2,-1.8,Moderate Improvement
+34637,Karaikal,Puducherry,0,112949,53.7,Serious,55.5,-1.8,Moderate Improvement
+35638,Nicobars,Andaman & Nicobar Islands,0,39360,71.3,Critical,73.1,-1.8,Moderate Improvement
+35639,North  AND Middle Andaman,Andaman & Nicobar Islands,0,109744,69.3,Critical,71.1,-1.8,Moderate Improvement
+35640,South Andaman,Andaman & Nicobar Islands,0,103815,56.9,Serious,58.7,-1.8,Moderate Improvement

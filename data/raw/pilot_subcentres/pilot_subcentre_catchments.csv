@@ -1,0 +1,25 @@
+district_code,district_name,state_name,block_name,subcentre_code,subcentre_name,population_covered,phc_distance_km,travel_time_mins,anm_in_position,building_pucca,electricity,water,block_agi_score
+06087,Mewat,Haryana,Mewat North (Border),SC_06087_01,Mewat North (Border) SC,4500,12.0,25.0,1,0,1,0,65.0
+06087,Mewat,Haryana,Mewat Central HQ,SC_06087_02,Mewat Central HQ SC,5400,20.5,43.0,2,1,1,1,42.0
+06087,Mewat,Haryana,Mewat Tribal Sector,SC_06087_03,Mewat Tribal Sector SC,6300,29.0,61.0,1,0,0,1,81.0
+06087,Mewat,Haryana,Mewat Rural South,SC_06087_04,Mewat Rural South SC,7200,37.5,79.0,2,0,0,1,89.0
+09180,Bahraich,Uttar Pradesh,Bahraich North (Border),SC_09180_01,Bahraich North (Border) SC,4500,12.0,25.0,1,0,1,0,65.0
+09180,Bahraich,Uttar Pradesh,Bahraich Central HQ,SC_09180_02,Bahraich Central HQ SC,5400,20.5,43.0,2,1,1,1,42.0
+09180,Bahraich,Uttar Pradesh,Bahraich Tribal Sector,SC_09180_03,Bahraich Tribal Sector SC,6300,29.0,61.0,1,0,0,1,81.0
+09180,Bahraich,Uttar Pradesh,Bahraich Rural South,SC_09180_04,Bahraich Rural South SC,7200,37.5,79.0,2,0,0,1,89.0
+10206,Sitamarhi,Bihar,Sitamarhi North (Border),SC_10206_01,Sitamarhi North (Border) SC,4500,12.0,25.0,1,0,1,0,65.0
+10206,Sitamarhi,Bihar,Sitamarhi Central HQ,SC_10206_02,Sitamarhi Central HQ SC,5400,20.5,43.0,2,1,1,1,42.0
+10206,Sitamarhi,Bihar,Sitamarhi Tribal Sector,SC_10206_03,Sitamarhi Tribal Sector SC,6300,29.0,61.0,1,0,0,1,81.0
+10206,Sitamarhi,Bihar,Sitamarhi Rural South,SC_10206_04,Sitamarhi Rural South SC,7200,37.5,79.0,2,0,0,1,89.0
+10211,Purnia,Bihar,Purnia North (Border),SC_10211_01,Purnia North (Border) SC,4500,12.0,25.0,1,0,1,0,65.0
+10211,Purnia,Bihar,Purnia Central HQ,SC_10211_02,Purnia Central HQ SC,5400,20.5,43.0,2,1,1,1,42.0
+10211,Purnia,Bihar,Purnia Tribal Sector,SC_10211_03,Purnia Tribal Sector SC,6300,29.0,61.0,1,0,0,1,81.0
+10211,Purnia,Bihar,Purnia Rural South,SC_10211_04,Purnia Rural South SC,7200,37.5,79.0,2,0,0,1,89.0
+10236,Gaya,Bihar,Gaya North (Border),SC_10236_01,Gaya North (Border) SC,4500,12.0,25.0,1,0,1,0,65.0
+10236,Gaya,Bihar,Gaya Central HQ,SC_10236_02,Gaya Central HQ SC,5400,20.5,43.0,2,1,1,1,42.0
+10236,Gaya,Bihar,Gaya Tribal Sector,SC_10236_03,Gaya Tribal Sector SC,6300,29.0,61.0,1,0,0,1,81.0
+10236,Gaya,Bihar,Gaya Rural South,SC_10236_04,Gaya Rural South SC,7200,37.5,79.0,2,0,0,1,89.0
+22413,Uttar Bastar Kanker,Chhattisgarh,Uttar Bastar Kanker North (Border),SC_22413_01,Uttar Bastar Kanker North (Border) SC,4500,12.0,25.0,1,0,1,0,65.0
+22413,Uttar Bastar Kanker,Chhattisgarh,Uttar Bastar Kanker Central HQ,SC_22413_02,Uttar Bastar Kanker Central HQ SC,5400,20.5,43.0,2,1,1,1,42.0
+22413,Uttar Bastar Kanker,Chhattisgarh,Uttar Bastar Kanker Tribal Sector,SC_22413_03,Uttar Bastar Kanker Tribal Sector SC,6300,29.0,61.0,1,0,0,1,81.0
+22413,Uttar Bastar Kanker,Chhattisgarh,Uttar Bastar Kanker Rural South,SC_22413_04,Uttar Bastar Kanker Rural South SC,7200,37.5,79.0,2,0,0,1,89.0
