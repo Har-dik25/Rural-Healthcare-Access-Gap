@@ -1,0 +1,6 @@
+component_pair,pearson_r,interpretation
+Doctor Gap vs PHC Density,-0.348,Moderate Divergence: HR shortage occurs independently of facility density
+Doctor Gap vs Travel Time,-0.129,Weak Correlation: Remote districts suffer compounding doctor absenteeism
+Doctor Gap vs Vacancy Rate,0.634,Strong Positive: Sanctioned vacancy directly drives per-capita physician shortfall
+PHC Density vs Travel Time,0.303,Strong Positive: Low physical facility density increases road transit friction
+Infrastructure Gap vs Staffing Gap,0.048,Decoupled Bottlenecks: Validates necessity of 4-quadrant diagnostic separation

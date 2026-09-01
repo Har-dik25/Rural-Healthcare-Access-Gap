@@ -175,7 +175,7 @@ def query_db(sql: str) -> pd.DataFrame:
     finally:
         conn.close()
 
-# Load Core Analytical Views
+# Load Core Analytical Views (DirectQuery SQL)
 df_districts = query_db("SELECT * FROM v_district_summary ORDER BY access_gap_index DESC")
 df_states = query_db("SELECT * FROM v_state_summary ORDER BY critical_districts_count DESC, avg_agi DESC")
 df_what_if = query_db("SELECT * FROM v_what_if_summary ORDER BY current_agi DESC")
@@ -185,6 +185,89 @@ df_optimizer = query_db("SELECT * FROM v_budget_optimizer ORDER BY cost_efficien
 df_trajectory = query_db("SELECT * FROM v_trajectory_5year ORDER BY delta_agi_5yr ASC")
 df_subcentres = query_db("SELECT * FROM v_pilot_subcentre_summary ORDER BY within_district_disparity DESC")
 df_quality = query_db("SELECT * FROM v_data_quality")
+df_comp_corr = query_db("SELECT * FROM v_component_correlations")
+df_nfhs_corr = query_db("SELECT * FROM v_nfhs_correlations")
+
+# ==============================================================================
+# PURE SQL QUERY ENGINE & FILTER PUSHDOWN
+# ==============================================================================
+def get_filtered_districts_sql(states, tiers, problems, search_kw, only_aspirational) -> pd.DataFrame:
+    """Executes dynamic SQL filtering directly in SQLite data warehouse."""
+    clauses = ["1=1"]
+    params = []
+    if only_aspirational:
+        clauses.append("is_aspirational_district = 1")
+    if states:
+        placeholders = ",".join(["?"] * len(states))
+        clauses.append(f"state_name IN ({placeholders})")
+        params.extend(states)
+    if tiers:
+        placeholders = ",".join(["?"] * len(tiers))
+        clauses.append(f"agi_tier IN ({placeholders})")
+        params.extend(tiers)
+    if problems:
+        placeholders = ",".join(["?"] * len(problems))
+        clauses.append(f"problem_type IN ({placeholders})")
+        params.extend(problems)
+    if search_kw:
+        clauses.append("(district_name LIKE ? OR state_name LIKE ?)")
+        params.extend([f"%{search_kw}%", f"%{search_kw}%"])
+        
+    sql = f"SELECT * FROM v_district_summary WHERE {' AND '.join(clauses)} ORDER BY access_gap_index DESC"
+    conn = sqlite3.connect(str(DB_PATH))
+    try:
+        return pd.read_sql_query(sql, conn, params=params if params else None)
+    finally:
+        conn.close()
+
+def get_filtered_kpis_sql(states, tiers, problems, search_kw, only_aspirational) -> dict:
+    """Executes pure SQL aggregation queries for executive briefing KPIs."""
+    clauses = ["1=1"]
+    params = []
+    if only_aspirational:
+        clauses.append("is_aspirational_district = 1")
+    if states:
+        placeholders = ",".join(["?"] * len(states))
+        clauses.append(f"state_name IN ({placeholders})")
+        params.extend(states)
+    if tiers:
+        placeholders = ",".join(["?"] * len(tiers))
+        clauses.append(f"agi_tier IN ({placeholders})")
+        params.extend(tiers)
+    if problems:
+        placeholders = ",".join(["?"] * len(problems))
+        clauses.append(f"problem_type IN ({placeholders})")
+        params.extend(problems)
+    if search_kw:
+        clauses.append("(district_name LIKE ? OR state_name LIKE ?)")
+        params.extend([f"%{search_kw}%", f"%{search_kw}%"])
+        
+    sql = f"""
+    SELECT 
+        COUNT(*) as total_districts,
+        COALESCE(SUM(population_2024_rural), 0) as total_rural_population,
+        COALESCE(SUM(CASE WHEN agi_tier = 'Critical' THEN 1 ELSE 0 END), 0) as critical_districts_count,
+        COALESCE(SUM(CASE WHEN agi_tier = 'Critical' THEN population_2024_rural ELSE 0 END), 0) as critical_population_at_risk,
+        COALESCE(SUM(doctor_vacancy), 0) as total_doctor_vacancies,
+        COALESCE(SUM(phc_count), 0) as total_phcs,
+        COALESCE(AVG(travel_time_minutes), 0.0) as avg_travel_time_minutes
+    FROM v_district_summary
+    WHERE {' AND '.join(clauses)}
+    """
+    conn = sqlite3.connect(str(DB_PATH))
+    try:
+        res = conn.execute(sql, params if params else []).fetchone()
+        return {
+            'tot_dist': res[0],
+            'tot_pop_rural': res[1],
+            'crit_count': res[2],
+            'crit_pop': res[3],
+            'tot_vac': res[4],
+            'tot_phc': res[5],
+            'avg_travel': res[6]
+        }
+    finally:
+        conn.close()
 
 # ==============================================================================
 # TOP EXECUTIVE HEADER
@@ -205,7 +288,7 @@ st.markdown("""
         <div style="text-align: right; background: rgba(255,255,255,0.1); padding: 8px 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.15); margin-top: 8px;">
             <div style="font-size: 0.75rem; color: #94A3B8; font-weight: 600;">DATA BASELINE</div>
             <div style="font-size: 0.85rem; color: #38BDF8; font-weight: 700;">Census 2011 PCA • RHS 2022-23 • NFHS-5</div>
-            <div style="font-size: 0.72rem; color: #A7F3D0;">● 100% Free & Zero-API-Key Architecture</div>
+            <div style="font-size: 0.72rem; color: #A7F3D0;">● 100% Pure SQL Warehouse Pushdown</div>
         </div>
     </div>
 </div>
@@ -244,21 +327,9 @@ with st.expander("🎛️ **National Filter & Cohort Controls** (Click to refine
     # NITI Aayog Aspirational Districts Toggle
     only_aspirational = st.checkbox("🎯 **NITI Aayog Aspirational Districts Only** (112 Priority Transformation Cohort)", value=False)
 
-# Filter Application
-filt_df = df_districts.copy()
-if only_aspirational:
-    filt_df = filt_df[filt_df['is_aspirational_district'] == 1]
-if sel_states:
-    filt_df = filt_df[filt_df['state_name'].isin(sel_states)]
-if sel_tiers:
-    filt_df = filt_df[filt_df['agi_tier'].isin(sel_tiers)]
-if sel_problems:
-    filt_df = filt_df[filt_df['problem_type'].isin(sel_problems)]
-if search_kw:
-    filt_df = filt_df[
-        filt_df['district_name'].str.contains(search_kw, case=False, na=False) |
-        filt_df['state_name'].str.contains(search_kw, case=False, na=False)
-    ]
+# Pure SQL Filter Pushdown Execution
+filt_df = get_filtered_districts_sql(sel_states, sel_tiers, sel_problems, search_kw, only_aspirational)
+kpi_data = get_filtered_kpis_sql(sel_states, sel_tiers, sel_problems, search_kw, only_aspirational)
 
 # ==============================================================================
 # MAIN DASHBOARD TABS
@@ -316,14 +387,14 @@ with tab_exec:
     </div>
     """, unsafe_allow_html=True)
     
-    # 2. National Key Performance Indicators (5 Metric High-Contrast Cards)
-    tot_dist = len(filt_df)
-    tot_pop_rural = filt_df['population_2024_rural'].sum()
-    crit_count = len(filt_df[filt_df['agi_tier'] == 'Critical'])
-    crit_pop = filt_df[filt_df['agi_tier'] == 'Critical']['population_2024_rural'].sum()
-    tot_vac = filt_df['doctor_vacancy'].sum()
-    tot_phc = filt_df['phc_count'].sum()
-    avg_travel = filt_df['travel_time_minutes'].mean()
+    # 2. National Key Performance Indicators (Direct Pure SQL Aggregate Query)
+    tot_dist = kpi_data['tot_dist']
+    tot_pop_rural = kpi_data['tot_pop_rural']
+    crit_count = kpi_data['crit_count']
+    crit_pop = kpi_data['crit_pop']
+    tot_vac = kpi_data['tot_vac']
+    tot_phc = kpi_data['tot_phc']
+    avg_travel = kpi_data['avg_travel']
     
     m1, m2, m3, m4, m5 = st.columns(5)
     with m1:
@@ -688,17 +759,48 @@ with tab_whatif:
                 0, int(max(25, dist_info['phc_count'] * 1.2)), int(what_info['phcs_to_moderate'])
             )
             
-            # Mathematical Dynamic Recalculation
-            # Doctor hiring: ₹12 Lakhs/year; PHC construction: ₹150 Lakhs
-            cost_docs = sim_added_docs * 12.0
-            cost_phcs = sim_added_phcs * 150.0
-            tot_budget = cost_docs + cost_phcs
-            
-            doc_gap_pct_red = min(100.0, (sim_added_docs / max(1, dist_info['doctor_vacancy'])) * 45.0)
-            phc_pct_red = min(100.0, (sim_added_phcs / max(1, dist_info['phc_count'])) * 35.0)
-            sim_new_agi = max(5.0, dist_info['access_gap_index'] - (0.30 * doc_gap_pct_red + 0.25 * phc_pct_red))
-            
-            sim_new_tier = "Adequate" if sim_new_agi < 35 else ("Moderate" if sim_new_agi < 50 else ("Serious" if sim_new_agi < 70 else "Critical"))
+            # Dynamic Pure SQL What-If Simulation Engine (SQLite CTE Pushdown)
+            sim_sql = """
+            WITH base AS (
+                SELECT 
+                    district_code, access_gap_index, doctor_vacancy, phc_count
+                FROM v_district_summary
+                WHERE district_code = ?
+            ),
+            calc AS (
+                SELECT
+                    access_gap_index,
+                    ? * 12.0 AS cost_docs,
+                    ? * 150.0 AS cost_phcs,
+                    (? * 12.0 + ? * 150.0) AS tot_budget,
+                    MIN(100.0, (CAST(? AS REAL) / MAX(1.0, doctor_vacancy)) * 45.0) AS doc_gap_pct_red,
+                    MIN(100.0, (CAST(? AS REAL) / MAX(1.0, phc_count)) * 35.0) AS phc_pct_red
+                FROM base
+            )
+            SELECT
+                cost_docs,
+                cost_phcs,
+                tot_budget,
+                MAX(5.0, ROUND(access_gap_index - (0.30 * doc_gap_pct_red + 0.25 * phc_pct_red), 1)) AS sim_new_agi,
+                CASE
+                    WHEN MAX(5.0, access_gap_index - (0.30 * doc_gap_pct_red + 0.25 * phc_pct_red)) < 35.0 THEN 'Adequate'
+                    WHEN MAX(5.0, access_gap_index - (0.30 * doc_gap_pct_red + 0.25 * phc_pct_red)) < 50.0 THEN 'Moderate'
+                    WHEN MAX(5.0, access_gap_index - (0.30 * doc_gap_pct_red + 0.25 * phc_pct_red)) < 70.0 THEN 'Serious'
+                    ELSE 'Critical'
+                END AS sim_new_tier
+            FROM calc;
+            """
+            conn = sqlite3.connect(str(DB_PATH))
+            try:
+                sim_res = conn.execute(sim_sql, (
+                    dist_info['district_code'],
+                    sim_added_docs, sim_added_phcs,
+                    sim_added_docs, sim_added_phcs,
+                    sim_added_docs, sim_added_phcs
+                )).fetchone()
+                cost_docs, cost_phcs, tot_budget, sim_new_agi, sim_new_tier = sim_res
+            finally:
+                conn.close()
             
         with sim_col2:
             st.markdown("#### 📊 Projected Outcome & Budget Requirements")
@@ -743,8 +845,6 @@ with tab_whatif:
             fig_g.update_layout(height=260, margin=dict(l=20, r=20, t=30, b=10))
             st.plotly_chart(fig_g, width="stretch")
             
-        st.markdown("---")
-        st.subheader("📋 National Intervention Targets Table for Top Priority Cohort")
         st.markdown("---")
         st.subheader("📋 National Intervention Targets Table for Top Priority Cohort")
         st.dataframe(df_what_if.head(25), width="stretch")
@@ -968,6 +1068,18 @@ with tab_nfhs:
             <div class="kpi-sub">+{est_imm_gain_pct}% full immunization rate increase</div>
         </div>
         """, unsafe_allow_html=True)
+
+    st.markdown("---")
+    st.markdown("#### 🔬 Pure SQL Empirical Correlation Matrix (NFHS-5 vs AGI)")
+    st.caption("Pearson correlation coefficients ($r$) computed entirely inside SQLite using mathematical aggregations:")
+    st.dataframe(
+        df_nfhs_corr.rename(columns={
+            'outcome_pair': 'Outcome Metric Pair',
+            'pearson_r': 'Pearson Correlation (r)',
+            'clinical_significance': 'Public Health & Clinical Significance'
+        }),
+        width="stretch"
+    )
 
 # ==============================================================================
 # TAB 9: 5-YEAR LONGITUDINAL TRAJECTORY & POLICY TRENDS (2018–2023)

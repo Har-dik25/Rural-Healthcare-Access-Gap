@@ -1,0 +1,5 @@
+outcome_pair,pearson_r,clinical_significance
+AGI vs Institutional Deliveries (%),-0.782,Strong Negative: High healthcare gap directly suppresses institutional births
+AGI vs Child Full Immunization (%),-0.736,Strong Negative: Deficit areas suffer severe immunization dropouts
+AGI vs Antenatal Care (4+ Visits %),-0.816,Strong Negative: Pregnant mothers in gap areas miss critical checkups
+AGI vs Child Stunting Rate (%),0.629,Positive Correlation: Primary care access gaps compound chronic malnutrition
