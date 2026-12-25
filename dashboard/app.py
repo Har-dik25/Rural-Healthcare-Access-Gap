@@ -7,8 +7,8 @@ import plotly.express as px
 import streamlit as st
 
 st.set_page_config(page_title="Rural access | India", layout="wide")
-mode = st.sidebar.radio("Dataset", ["Government survey", "Historical model"])
-if mode == "Government survey":
+mode = st.sidebar.radio("Dataset", ["Government data", "Historical model"])
+if mode == "Government data":
     d = pd.read_csv(Path(__file__).with_name("districts.csv"))
     indicators = {
         "Institutional births": "institutional_births",
@@ -27,6 +27,10 @@ if mode == "Government survey":
     metrics = [k+"_pct" for k in indicators.values()]
     checks = [len(d)==783, d.dist_lgd.is_unique, d.roster_name.nunique()==112,
               d.roster_name.count()==112, d.district.count()==707,
+              d.facility_source.count()==76, d.mapped_sites.count()==52,
+              d.district.isna().eq(d.facility_source.notna()).all(),
+              d.loc[d.district.isna(),"phc_records"].gt(0).all(),
+              d.facility_url.dropna().str.startswith("https://").sum()==76,
               d.lat.between(6,38).all(), d.lon.between(67,98).all(),
               all(d[k].dropna().between(0,100).all() for k in metrics)]
     if not all(checks):
@@ -41,62 +45,91 @@ if mode == "Government survey":
     .mast h1{font-size:clamp(25px,3vw,39px);color:white;padding:4px 0}
     @media(max-width:640px){.block-container{padding:3.8rem 1rem 1rem}.mast{padding:14px}}
     </style>
-    <div class="mast"><small>INDIA &nbsp; / &nbsp; NFHS-5 &nbsp; / &nbsp; 2019–21</small>
+    <div class="mast"><small>INDIA &nbsp; / &nbsp; HEALTH SURVEY &amp; FACILITY RECORDS</small>
     <h1>District health indicators</h1>
-    Explore survey results across India and the 112 aspirational districts.</div>
+    707 districts with NFHS-5 results and 76 with primary health centre records.</div>
     """,unsafe_allow_html=True)
     st.caption("District-wide survey estimates include urban and rural areas. Map points identify districts, not facilities. Select Historical model in the sidebar for simulated rural access scenarios.")
     a,b,c = st.columns([1.2,1.3,1])
-    label = a.selectbox("Survey indicator",list(indicators))
-    field = indicators[label]
+    label = a.selectbox("Map layer",["Data coverage","Primary health centres",*indicators])
+    coverage = label=="Data coverage"
+    facilities = label=="Primary health centres"
+    field = indicators.get(label,"institutional_births")
     value, flag = field+"_pct", field+"_flag"
     states = b.multiselect("State or union territory",sorted(d.stname.unique()),placeholder="All states and UTs")
     search = c.text_input("Search names or LGD code",placeholder="District or alias").strip()
     only = st.checkbox("Aspirational districts only · NITI Aayog roster of 112")
     if only:
         d=d[d.roster_name.notna()]
+    if facilities:
+        d=d[d.facility_source.notna()]
     if states:
         d=d[d.stname.isin(states)]
     if search:
-        names=d[["dtname","district","roster_name","dist_lgd"]].fillna("").astype(str).agg(" | ".join,axis=1)
+        names=d[["dtname","district","roster_name","dist_lgd"]].astype("string").fillna("").agg(" | ".join,axis=1)
         d=d[names.str.contains(search,case=False,regex=False)]
     if d.empty:
         st.info("No district matches. Try clearing a filter.")
         st.stop()
     d=d.copy()
     d["District"]=d.dtname+" · "+d.stname
+    d["Source type"]="NFHS-5"
+    d.loc[d.facility_source.notna(),"Source type"]="State records"
+    d.loc[d.mapped_sites.notna(),"Source type"]="NIC map"
     d["Status"]=d[flag].astype("string").fillna("Reported").str.replace("_"," ").str.capitalize()
-    d.loc[d.district.isna(),"Status"]="No survey match"
+    d.loc[d.district.isna(),"Status"]="Facility data only"
     d.loc[d[value].isna() & d.Status.eq("Reported"),"Status"]="Unavailable"
     d["Result"]=d[value].map(lambda n: f"{n:.1f}%" if pd.notna(n) else "Unavailable")
+    d["Period"]=d.period.fillna(d.facility_period)
+    if coverage or facilities:
+        d["Result"]=d.phc_records.map(lambda n: f"{n:.0f} PHC records" if pd.notna(n) else "NFHS-5 survey")
+        d["Status"]=d.facility_scope.fillna("District survey")
+    else:
+        d.loc[d.district.isna(),"Period"]="No NFHS-5 result"
     cols=st.columns(4)
     for col,(title,count) in zip(cols,[("Mapped districts",len(d)),("Aspirational",d.roster_name.count()),
-                                    ("With survey record",d.district.count()),("With selected result",d[value].count())]):
+                                    ("NFHS-5 districts",d.district.count()),("Facility districts",d.facility_source.count())]):
         col.metric(title,int(count))
     overview,profile,records=st.tabs(["Map","District","Data & sources"])
     with overview:
-        st.subheader(label+" (%)")
-        st.caption("Darker teal indicates higher percentages. Grey marks missing results. Hover for the survey period and sample warnings.")
+        st.subheader(label if coverage or facilities else label+" (%)")
+        if coverage or facilities:
+            st.caption("Choose Primary health centres to isolate the 76 districts without separate survey results. Colours distinguish sources. Counts vary in scope and year.")
+        else:
+            st.caption(f"{d[value].count()} of {len(d)} districts have a result. Darker teal indicates higher percentages. Grey marks missing results.")
         import plotly.graph_objects as go
         fig=go.Figure()
-        for missing in [False,True]:
+        for source_name,color in ({"NFHS-5":"#107570","NIC map":"#cb630b","State records":"#7351b4"}.items() if coverage or facilities else []):
+            group=d[d["Source type"].eq(source_name)]
+            if group.empty:
+                continue
+            fig.add_trace(go.Scattermap(lat=group.lat,lon=group.lon,mode="markers",name=source_name,
+                marker=dict(size=11,color=color),customdata=group[["District","Result","Status","Period"]].values,
+                hovertemplate="<b>%{customdata[0]}</b><br>%{customdata[1]} · %{customdata[2]}<br>%{customdata[3]}<extra></extra>"))
+        for missing in ([] if coverage or facilities else [False,True]):
             group=d[d[value].isna()==missing]
             if group.empty:
                 continue
             marker=dict(size=10,color="#939da8") if missing else dict(size=12,color=group[value],
                 colorscale=["#efd598","#6ac4af","#004b50"],showscale=True,colorbar=dict(thickness=12,ticksuffix="%"))
             fig.add_trace(go.Scattermap(lat=group.lat,lon=group.lon,mode="markers",marker=marker,
-                customdata=group[["District","Result","Status","period"]].fillna("—").values,
+                customdata=group[["District","Result","Status","Period"]].fillna("—").values,
                 hovertemplate="<b>%{customdata[0]}</b><br>%{customdata[1]} · %{customdata[2]}<br>%{customdata[3]}<extra></extra>"))
         import math
         span=max(d.lat.max()-d.lat.min(),d.lon.max()-d.lon.min(),.15)
         fig.update_layout(map=dict(style="carto-positron",center=dict(lat=(d.lat.max()+d.lat.min())/2,
             lon=(d.lon.max()+d.lon.min())/2),zoom=min(9,math.log2(225/span))),height=470,
-            margin=dict(t=0,l=0,r=0,b=0),showlegend=False)
+            margin=dict(t=0,l=0,r=0,b=0),showlegend=coverage or facilities,legend=dict(orientation="h"))
         st.plotly_chart(fig,width="stretch")
         st.caption("Survey boundaries can differ from the mapped districts. Missing values stay blank. Small samples require caution.")
-        st.dataframe(d[["District","dist_lgd","district","period",value,"Status"]].rename(columns={
-            "dist_lgd":"LGD","district":"Survey name","period":"Period",value:label+" (%)"}),hide_index=True,width="stretch")
+        if coverage or facilities:
+            st.dataframe(d[["District","dist_lgd","Source type","Period","phc_records","Status","facility_url"]].rename(
+                columns={"dist_lgd":"LGD","phc_records":"PHC records","Status":"Measure"}),
+                column_config={"facility_url":st.column_config.LinkColumn("Facility source",display_text="Open")},
+                hide_index=True,width="stretch")
+        else:
+            st.dataframe(d[["District","dist_lgd","district","period",value,"Status"]].rename(columns={
+                "dist_lgd":"LGD","district":"Survey name","period":"Period",value:label+" (%)"}),hide_index=True,width="stretch")
     with profile:
         options=d.set_index("dist_lgd").District.to_dict()
         code=st.selectbox("District",list(options),format_func=options.get)
@@ -107,8 +140,18 @@ if mode == "Government survey":
             st.write("NITI Aayog listing · "+row.roster_name)
         lines=[row.District,f"LGD {code} | {row.lat:.6f} N, {row.lon:.6f} E"]
         if pd.isna(row.district):
-            st.info("No separate NFHS-5 record linked. Parent-district results have been excluded.")
-            lines.append("No separate NFHS-5 record linked.")
+            st.metric(row.facility_scope,int(row.phc_records))
+            st.write(f"{row.facility_source} · {row.facility_period}")
+            lines.extend([f"{row.facility_scope} | {int(row.phc_records)}",
+                          f"{row.facility_source} | {row.facility_period}"])
+            if pd.notna(row.mapped_sites):
+                lines.extend([f"{int(row.mapped_sites)} distinct mapped locations across all facility types.",
+                              "Archive coverage is partial. Current operating status is unknown."])
+                st.caption(" ".join(lines[-2:]))
+            if code==779:
+                st.warning("The Sanchor polygon overlaps Jalore. These locations are counted once in the supplement.")
+            st.link_button("Open facility source",row.facility_url)
+            st.info("No separate NFHS-5 record. Facility counts cannot substitute for survey percentages.")
         else:
             lines.append(f"NFHS-5 | {row.state} | {row.district} | {row.period}")
             st.write(lines[-1])
@@ -129,14 +172,29 @@ if mode == "Government survey":
         pdf.setFont("Helvetica",11)
         for i,line in enumerate(lines):
             pdf.drawString(38,740-30*i,line)
-        pdf.drawString(38,190,"NFHS-5, MoHFW and IIPS | Derived table by India Geodata, CC BY 4.0.")
+        if pd.notna(row.district):
+            pdf.drawString(38,190,"NFHS-5, MoHFW and IIPS | Derived table by India Geodata, CC BY 4.0.")
+        else:
+            pdf.drawString(38,190,"Facility records only. No separate NFHS-5 survey results.")
+            pdf.linkURL(row.facility_url,(38,212,260,232))
+            pdf.drawString(38,216,"Open source record")
         pdf.drawString(38,166,"District-wide results. Historical survey boundaries may differ from the LGD map.")
         pdf.drawString(38,142,"LGD/BharatMaps via Indian Open Maps | District point, not a facility location.")
         pdf.save()
-        st.download_button("Download district PDF",report.getvalue(),f"NFHS5-{code}.pdf","application/pdf")
+        st.download_button("Download district PDF",report.getvalue(),f"district-{code}.pdf","application/pdf")
     with records:
-        st.download_button("Download selected districts",d.to_csv(index=False),"india-district-health.csv","text/csv")
+        st.download_button("Download selected districts",d.assign(map_layer=label).to_csv(index=False),"india-district-health.csv","text/csv")
         st.markdown("""
+        **Facility supplement** · 52 districts use distinct primary health centre (PHC) coordinates in the
+        [NIC HealthGIS archive](https://github.com/yashveeeeeeer/india-geodata/blob/main/data/healthcare/facilities/metadata.json).
+        We matched state names and counted locations inside LGD boundaries. Sanchor overlaps Jalore and is counted once.
+        The archive is undated and incomplete. These figures cannot establish present operating capacity.
+
+        **State records** · 24 districts use six government sources. Manipur combines rural and urban PHCs.
+        Mizoram counts PHCs submitting medical certification of cause of death returns. Sikkim counts HWC-PHCs
+        listed under district hospital jurisdictions. Meghalaya uses the district summary. Dates and definitions
+        vary, so avoid adding or ranking counts across sources.
+
         **Survey** · [MoHFW and IIPS NFHS-5](https://www.nfhsiips.in/nfhsuser/publication.php), 2019–21 provisional fact sheets.
         [India Geodata derived table](https://github.com/yashveeeeeeer/india-geodata/tree/main/data/healthcare/nfhs5-districts)
         under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We joined 707 survey records by state and district names and reviewed aliases.
@@ -147,8 +205,10 @@ if mode == "Government survey":
         This is a boundary snapshot, not a current administrative census.
 
         **Aspirational districts** · [NITI Aayog list of 112](https://www.niti.gov.in/sites/default/files/2023-07/List-of-112-Aspirational-Districts%20%281%29.pdf).
-        98 normalized name matches and 14 aliases. Alluri Sitharama Raju, Parvathipuram Manyam and Soreng lack separate survey records.
+        98 normalized name matches and 14 aliases. Alluri Sitharama Raju, Parvathipuram Manyam and Soreng have facility records.
         """)
+        st.dataframe(d[["facility_source","facility_period","facility_scope","facility_url"]].dropna().drop_duplicates(),
+                     column_config={"facility_url":st.column_config.LinkColumn("Source",display_text="Open")},hide_index=True)
         st.dataframe(d.loc[d.roster_name.notna(),["roster_name","dist_lgd","dtname","district","lat","lon"]],hide_index=True)
     st.stop()
 source = Path(__file__).resolve().parents[1] / "data/processed/district_summary.csv"
@@ -218,7 +278,7 @@ if states:
     df = df[df.state_name.isin(states)]
 if selected:
     df = df[df.agi_tier.isin(selected)]
-if st.checkbox("Historical model only · 92 exact names. See Government survey for all 112"):
+if st.checkbox("Historical model only · 92 exact names. See Government data for all 112"):
     df = df[df.niti_name_match]
 if df.empty:
     st.info("No matching districts. Clear a filter or shorten the district name.")
@@ -318,5 +378,6 @@ with records:
     st.dataframe(df.sort_values("national_rank")[["national_rank","district_name","state_name","agi_tier",
                  "access_gap_index","doctor_vacancy","phc_count","travel_time_minutes","population_2024_rural"]],
                  hide_index=True, width="stretch")
+
 
 
