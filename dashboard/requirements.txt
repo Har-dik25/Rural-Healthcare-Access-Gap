@@ -1,0 +1,4 @@
+streamlit==1.69.0
+pandas==3.1.2
+plotly==7.3.0
+reportlab==5.2.0
