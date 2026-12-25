@@ -7,6 +7,150 @@ import plotly.express as px
 import streamlit as st
 
 st.set_page_config(page_title="Rural access | India", layout="wide")
+mode = st.sidebar.radio("Dataset", ["Government survey", "Historical model"])
+if mode == "Government survey":
+    d = pd.read_csv(Path(__file__).with_name("districts.csv"))
+    indicators = {
+        "Institutional births": "institutional_births",
+        "Full vaccination": "fully_vaccinated",
+        "Child stunting": "stunted",
+        "Child wasting": "wasted",
+        "Severe child wasting": "severely_wasted",
+        "Underweight children": "underweight",
+        "Child anaemia": "children_anaemic",
+        "Anaemia in women": "women_anaemic",
+        "Improved drinking water": "improved_drinking_water",
+        "Improved sanitation": "improved_sanitation",
+        "Electricity": "electricity",
+        "Women's literacy": "women_literate",
+    }
+    metrics = [k+"_pct" for k in indicators.values()]
+    checks = [len(d)==783, d.dist_lgd.is_unique, d.roster_name.nunique()==112,
+              d.roster_name.count()==112, d.district.count()==707,
+              d.lat.between(6,38).all(), d.lon.between(67,98).all(),
+              all(d[k].dropna().between(0,100).all() for k in metrics)]
+    if not all(checks):
+        st.error("Coverage or range check failed. Data unavailable.")
+        st.stop()
+    st.markdown("""
+    <style>
+    .block-container{max-width:1480px;padding-top:4rem}
+    [data-testid="stMetric"]{border-top:3px solid #179486;padding-top:10px}
+    .mast{padding:22px 26px;color:white;background:#103e40;border-radius:14px}
+    .mast small{letter-spacing:2px;color:#9dedce;font-weight:bold}
+    .mast h1{font-size:clamp(25px,3vw,39px);color:white;padding:4px 0}
+    @media(max-width:640px){.block-container{padding:3.8rem 1rem 1rem}.mast{padding:14px}}
+    </style>
+    <div class="mast"><small>INDIA &nbsp; / &nbsp; NFHS-5 &nbsp; / &nbsp; 2019–21</small>
+    <h1>District health indicators</h1>
+    Explore survey results across India and the 112 aspirational districts.</div>
+    """,unsafe_allow_html=True)
+    st.caption("District-wide survey estimates include urban and rural areas. Map points identify districts, not facilities. Select Historical model in the sidebar for simulated rural access scenarios.")
+    a,b,c = st.columns([1.2,1.3,1])
+    label = a.selectbox("Survey indicator",list(indicators))
+    field = indicators[label]
+    value, flag = field+"_pct", field+"_flag"
+    states = b.multiselect("State or union territory",sorted(d.stname.unique()),placeholder="All states and UTs")
+    search = c.text_input("Search names or LGD code",placeholder="District or alias").strip()
+    only = st.checkbox("Aspirational districts only · NITI Aayog roster of 112")
+    if only:
+        d=d[d.roster_name.notna()]
+    if states:
+        d=d[d.stname.isin(states)]
+    if search:
+        names=d[["dtname","district","roster_name","dist_lgd"]].fillna("").astype(str).agg(" | ".join,axis=1)
+        d=d[names.str.contains(search,case=False,regex=False)]
+    if d.empty:
+        st.info("No district matches. Try clearing a filter.")
+        st.stop()
+    d=d.copy()
+    d["District"]=d.dtname+" · "+d.stname
+    d["Status"]=d[flag].astype("string").fillna("Reported").str.replace("_"," ").str.capitalize()
+    d.loc[d.district.isna(),"Status"]="No survey match"
+    d.loc[d[value].isna() & d.Status.eq("Reported"),"Status"]="Unavailable"
+    d["Result"]=d[value].map(lambda n: f"{n:.1f}%" if pd.notna(n) else "Unavailable")
+    cols=st.columns(4)
+    for col,(title,count) in zip(cols,[("Mapped districts",len(d)),("Aspirational",d.roster_name.count()),
+                                    ("With survey record",d.district.count()),("With selected result",d[value].count())]):
+        col.metric(title,int(count))
+    overview,profile,records=st.tabs(["Map","District","Data & sources"])
+    with overview:
+        st.subheader(label+" (%)")
+        st.caption("Darker teal indicates higher percentages. Grey marks missing results. Hover for the survey period and sample warnings.")
+        import plotly.graph_objects as go
+        fig=go.Figure()
+        for missing in [False,True]:
+            group=d[d[value].isna()==missing]
+            if group.empty:
+                continue
+            marker=dict(size=10,color="#939da8") if missing else dict(size=12,color=group[value],
+                colorscale=["#efd598","#6ac4af","#004b50"],showscale=True,colorbar=dict(thickness=12,ticksuffix="%"))
+            fig.add_trace(go.Scattermap(lat=group.lat,lon=group.lon,mode="markers",marker=marker,
+                customdata=group[["District","Result","Status","period"]].fillna("—").values,
+                hovertemplate="<b>%{customdata[0]}</b><br>%{customdata[1]} · %{customdata[2]}<br>%{customdata[3]}<extra></extra>"))
+        import math
+        span=max(d.lat.max()-d.lat.min(),d.lon.max()-d.lon.min(),.15)
+        fig.update_layout(map=dict(style="carto-positron",center=dict(lat=(d.lat.max()+d.lat.min())/2,
+            lon=(d.lon.max()+d.lon.min())/2),zoom=min(9,math.log2(225/span))),height=470,
+            margin=dict(t=0,l=0,r=0,b=0),showlegend=False)
+        st.plotly_chart(fig,width="stretch")
+        st.caption("Survey boundaries can differ from the mapped districts. Missing values stay blank. Small samples require caution.")
+        st.dataframe(d[["District","dist_lgd","district","period",value,"Status"]].rename(columns={
+            "dist_lgd":"LGD","district":"Survey name","period":"Period",value:label+" (%)"}),hide_index=True,width="stretch")
+    with profile:
+        options=d.set_index("dist_lgd").District.to_dict()
+        code=st.selectbox("District",list(options),format_func=options.get)
+        row=d[d.dist_lgd==code].iloc[0]
+        st.subheader(row.District)
+        st.caption(f"LGD {code} · Interior point {row.lat:.6f}° N, {row.lon:.6f}° E")
+        if pd.notna(row.roster_name):
+            st.write("NITI Aayog listing · "+row.roster_name)
+        lines=[row.District,f"LGD {code} | {row.lat:.6f} N, {row.lon:.6f} E"]
+        if pd.isna(row.district):
+            st.info("No separate NFHS-5 record linked. Parent-district results have been excluded.")
+            lines.append("No separate NFHS-5 record linked.")
+        else:
+            lines.append(f"NFHS-5 | {row.state} | {row.district} | {row.period}")
+            st.write(lines[-1])
+            items=[]
+            for title,k in indicators.items():
+                result=row[k+"_pct"]
+                note=row[k+"_flag"]
+                items.append([title,f"{result:.1f}%" if pd.notna(result) else "—",
+                              note.replace("_"," ") if pd.notna(note) else ""])
+            st.dataframe(pd.DataFrame(items,columns=["Indicator","Result","Sample note"]),hide_index=True,width="stretch")
+            lines.extend("   ".join(item) for item in items)
+            st.link_button("Open archived district fact sheet",row.source_url)
+        report=BytesIO()
+        pdf=Canvas(report)
+        pdf.setFillColorRGB(.06,.23,.24)
+        pdf.setFont("Helvetica-Bold",19)
+        pdf.drawString(38,786,"India | District health indicators")
+        pdf.setFont("Helvetica",11)
+        for i,line in enumerate(lines):
+            pdf.drawString(38,740-30*i,line)
+        pdf.drawString(38,190,"NFHS-5, MoHFW and IIPS | Derived table by India Geodata, CC BY 4.0.")
+        pdf.drawString(38,166,"District-wide results. Historical survey boundaries may differ from the LGD map.")
+        pdf.drawString(38,142,"LGD/BharatMaps via Indian Open Maps | District point, not a facility location.")
+        pdf.save()
+        st.download_button("Download district PDF",report.getvalue(),f"NFHS5-{code}.pdf","application/pdf")
+    with records:
+        st.download_button("Download selected districts",d.to_csv(index=False),"india-district-health.csv","text/csv")
+        st.markdown("""
+        **Survey** · [MoHFW and IIPS NFHS-5](https://www.nfhsiips.in/nfhsuser/publication.php), 2019–21 provisional fact sheets.
+        [India Geodata derived table](https://github.com/yashveeeeeeer/india-geodata/tree/main/data/healthcare/nfhs5-districts)
+        under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We joined 707 survey records by state and district names and reviewed aliases.
+        Results describe the original survey geography. No estimates were copied to new districts.
+
+        **Map** · 783 distinct positive LGD codes from [BharatMaps via Indian Open Maps and DataMeet](https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/districts).
+        Each rounded point was checked inside its district polygon. Two uncoded shapes were excluded.
+        This is a boundary snapshot, not a current administrative census.
+
+        **Aspirational districts** · [NITI Aayog list of 112](https://www.niti.gov.in/sites/default/files/2023-07/List-of-112-Aspirational-Districts%20%281%29.pdf).
+        98 normalized name matches and 14 aliases. Alluri Sitharama Raju, Parvathipuram Manyam and Soreng lack separate survey records.
+        """)
+        st.dataframe(d.loc[d.roster_name.notna(),["roster_name","dist_lgd","dtname","district","lat","lon"]],hide_index=True)
+    st.stop()
 source = Path(__file__).resolve().parents[1] / "data/processed/district_summary.csv"
 data = pd.read_csv(source).drop(columns=[
     "institutional_births_pct", "full_immunization_pct", "anc_4_visits_pct",
@@ -16,6 +160,7 @@ data = pd.read_csv(source).drop(columns=[
 matched_codes = {18324, 18303, 18325, 18301, 18302, 18318, 18326, 10209, 10235, 10225, 10222, 10236, 10238, 10212, 10223, 10216, 10237, 10228, 10206, 22414, 22417, 22404, 22411, 22415, 22408, 24487, 6087, 2023, 1008, 1001, 20347, 20362, 20346, 20349, 20351, 20366, 20365, 20359, 20356, 20353, 20358, 20368, 20357, 20361, 20364, 20352, 20367, 29559, 29580, 32590, 23441, 23425, 23428, 23458, 23442, 23463, 23443, 27508, 27497, 27525, 27502, 14280, 17297, 15281, 13269, 21393, 21383, 21389, 21395, 21390, 21398, 21399, 21394, 21396, 3042, 8128, 8114, 8107, 8117, 33626, 33625, 16291, 9180, 9182, 9196, 9171, 9172, 9184, 9200, 5067, 20355, 21397}
 unmatched = "Andhra Pradesh Alluri Sitharamaraju • Andhra Pradesh Parvathipuram Manyam • Andhra Pradesh Y.S.R. Kadapa • Arunachal Pradesh Namsai • Bihar Purnea • Chhattisgarh Dantewada • Chhattisgarh Kanker • Chhattisgarh Kondagaon • Chhattisgarh Sukma • Gujarat Dahod • Jharkhand Hazaribag • Madhya Pradesh Khandwa • Punjab Ferozepur • Rajasthan Dholpur • Sikkim Soreng • Telangana Asifabad • Telangana Bhadradri-Kothagudem • Telangana Bhupalpally • Uttar Pradesh Shravasti • Uttarakhand Haridwar"
 data["niti_name_match"] = data.district_code.isin(matched_codes)
+data = data.drop(columns=["centroid_lat","centroid_lon"])
 data["data_status"] = "Model estimates, historical district boundaries"
 budget = pd.read_csv(source.with_name("budget_optimizer.csv"))
 
@@ -35,7 +180,7 @@ def validate():
         "Index within rounding tolerance": (score - data.access_gap_index).abs().le(.101).all(),
         "National ranks including ties": data.access_gap_index.rank(method="min",ascending=False).eq(data.national_rank).all(),
         "State ranks including ties": data.groupby("state_name").access_gap_index.rank(method="min",ascending=False).eq(data.state_rank).all(),
-        "Coordinate range only": (data.centroid_lat.between(6,38) & data.centroid_lon.between(67,98)).all(),
+
         "Travel model within 0.1 minute": (minutes-data.travel_time_minutes).abs().le(.101).all(),
         "Scenario costs": (costs == budget.cost_to_moderate_lakhs).all() and (costs/100-budget.cost_to_moderate_cr).abs().lt(.006).all(),
         "Efficiency ordering": (budget.population_2024_rural/costs).loc[budget.sort_values("cost_efficiency_rank").index].is_monotonic_decreasing,
@@ -73,7 +218,7 @@ if states:
     df = df[df.state_name.isin(states)]
 if selected:
     df = df[df.agi_tier.isin(selected)]
-if st.checkbox("Aspirational districts · 92 exact name matches out of 112"):
+if st.checkbox("Historical model only · 92 exact names. See Government survey for all 112"):
     df = df[df.niti_name_match]
 if df.empty:
     st.info("No matching districts. Clear a filter or shorten the district name.")
@@ -116,18 +261,6 @@ with overview:
             <div style="background:#87999933;border-radius:6px;margin-bottom:15px">
             <div style="background:{color};height:10px;border-radius:6px;width:{100*n/len(df)}%"></div></div>""", unsafe_allow_html=True)
         st.caption("Critical identifies the highest quarter of index scores nationally. It is a relative ranking, not a clinical threshold.")
-    st.subheader("Estimated district locations")
-    st.caption("Approximate points only. Locations are generated and may fall outside district boundaries. Travel time uses facility density and assumed speeds, without road routing.")
-    if checks["Coordinate range only"]:
-        geo = px.scatter_geo(df, lat="centroid_lat", lon="centroid_lon", color="agi_tier",
-                             color_discrete_map=tiers, hover_name="place", hover_data=["access_gap_index","travel_time_minutes"],
-                             labels={"agi_tier":"Tier"}, projection="mercator")
-        geo.update_geos(fitbounds="locations" if len(df)>1 else False, showland=True, landcolor="#dce9e7",
-                        showcountries=False, showcoastlines=True, showframe=False)
-        if len(df)==1:
-            geo.update_geos(center=dict(lat=df.iloc[0].centroid_lat,lon=df.iloc[0].centroid_lon), projection_scale=15)
-        geo.update_layout(margin=dict(t=0,b=0,l=0,r=0),legend=dict(orientation="h"))
-        st.plotly_chart(geo,width="stretch")
 with detail:
     code = st.selectbox("Choose a district", df.sort_values("place").district_code.tolist(),
                         format_func=df.set_index("district_code").place.to_dict().get)
@@ -185,4 +318,5 @@ with records:
     st.dataframe(df.sort_values("national_rank")[["national_rank","district_name","state_name","agi_tier",
                  "access_gap_index","doctor_vacancy","phc_count","travel_time_minutes","population_2024_rural"]],
                  hide_index=True, width="stretch")
+
 
